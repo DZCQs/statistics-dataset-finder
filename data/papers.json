@@ -88052,5 +88052,995 @@
     ],
     "bestFor": "Evaluating renewable unconditional quantile regression on successive batches of a large earnings sample.",
     "note": "The authors identify the 2011–2020 NBER MORG source and a processed sample of 941,174 observations. The linked public archive supplies the upstream annual files, not the exact filtered analysis table."
+  },
+  {
+    "id": "ijf-girolimetto-di-fonzo-coherent-combination",
+    "title": "Coherent forecast combination for linearly constrained multiple time series",
+    "authors": "Daniele Girolimetto, Tommaso Di Fonzo",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Australian daily electricity generation by energy source and aggregation level",
+    "datasetUrl": "https://github.com/danigiro/cfc-project",
+    "paperUrl": "https://doi.org/10.1016/j.ijforecast.2026.10.003",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "time series forecasting",
+      "hierarchical forecasting"
+    ],
+    "bestFor": "Combining multiple base forecasts while enforcing linear aggregation constraints.",
+    "note": "The paper links the author repository. The energy folder includes daily generation, the analysis matrix, and the aggregation matrix as CSV files."
+  },
+  {
+    "id": "ejor-wang-reconciliation-series-selection",
+    "title": "Optimal forecast reconciliation with time series selection",
+    "authors": "Xiaoqian Wang, Rob J. Hyndman, Shanika L. Wickramasuriya",
+    "year": 2025,
+    "citations": 11,
+    "dataset": "Australian labour-force and domestic overnight tourism series",
+    "datasetUrl": "https://github.com/xqnwang/hfs",
+    "paperUrl": "https://doi.org/10.1016/j.ejor.2024.12.004",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "time series forecasting",
+      "hierarchical forecasting"
+    ],
+    "bestFor": "Testing how exclusion of poorly predicted series affects grouped and hierarchical forecast reconciliation.",
+    "note": "The author repository documents both empirical inputs and supplies data/labour.csv and data/tourism.csv."
+  },
+  {
+    "id": "statcomp-zambon-probabilistic-reconciliation-carparts",
+    "title": "Efficient probabilistic reconciliation of forecasts for real-valued and count time series",
+    "authors": "Lorenzo Zambon, Dario Azzimonti, Giorgio Corani",
+    "year": 2024,
+    "citations": 9,
+    "dataset": "Monthly car-parts demand series from expsmooth::carparts",
+    "datasetUrl": "https://cran.r-project.org/web/packages/expsmooth/refman/expsmooth.html#carparts",
+    "paperUrl": "https://doi.org/10.1007/s11222-023-10343-y",
+    "access": "open",
+    "formats": [
+      "R package data"
+    ],
+    "properties": [
+      "package-data",
+      "existing-dataset",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "time series forecasting",
+      "hierarchical forecasting"
+    ],
+    "bestFor": "Evaluating bottom-up importance sampling for coherent joint forecasts under temporal aggregation.",
+    "note": "The paper names expsmooth::carparts as an empirical input. CRAN documents the object and its public package mirror contains carparts.rda. This link covers the spare-parts example."
+  },
+  {
+    "id": "ejor-zhang-discrete-forecast-reconciliation",
+    "title": "Discrete forecast reconciliation",
+    "authors": "Bohan Zhang, Anastasios Panagiotelis, Yanfei Kang",
+    "year": 2024,
+    "citations": 3,
+    "dataset": "Washington, D.C. offence count series prepared for temporal reconciliation",
+    "datasetUrl": "https://github.com/AngelPone/paper-dfr",
+    "paperUrl": "https://doi.org/10.1016/j.ejor.2024.05.024",
+    "access": "open",
+    "formats": [
+      "RDS"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "time series forecasting",
+      "hierarchical forecasting"
+    ],
+    "bestFor": "Testing coherent probability forecasts for low counts at multiple temporal aggregation levels.",
+    "note": "The publisher links the replication repository; experiment/dc_crime/data.rds contains the count-series input. The separate M5 application requires external data."
+  },
+  {
+    "id": "tas-bracher-probabilistic-time-series-challenge",
+    "title": "Learning to Forecast: The Probabilistic Time Series Forecasting Challenge",
+    "authors": "Johannes Bracher, Nils Koster, Fabian Krüger, Sebastian Lerch",
+    "year": 2024,
+    "citations": 3,
+    "dataset": "Forecast challenge dashboard data: submitted quantiles and Berlin temperature and wind observations",
+    "datasetUrl": "https://github.com/FK83/ptsfc_replication",
+    "paperUrl": "https://doi.org/10.1080/00031305.2023.2199800",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review",
+      "benchmark"
+    ],
+    "topics": [
+      "time series analysis",
+      "time series forecasting",
+      "forecasting competitions"
+    ],
+    "bestFor": "Teaching real-time probabilistic forecasting and scoring predictive quantiles against observations.",
+    "note": "The paper links this replication repository. Its dashboard data folder includes date-stamped quantile forecasts and observed weather CSVs; it is not advertised as the complete submission archive."
+  },
+  {
+    "id": "jof-shang-yang-nonstationary-functional-forecasting",
+    "title": "Nonstationary Functional Time Series Forecasting",
+    "authors": "Han Lin Shang, Yang Yang",
+    "year": 2025,
+    "citations": 2,
+    "dataset": "Human Mortality Database: Swedish age-specific death rates, study period 1751-2022",
+    "datasetUrl": "https://www.mortality.org/Country/Country?cntr=SWE",
+    "paperUrl": "https://doi.org/10.1002/for.3241",
+    "access": "credentialed",
+    "formats": [
+      "TXT"
+    ],
+    "properties": [
+      "existing-dataset",
+      "functional-data",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "high-dimensional statistics",
+      "functional data analysis",
+      "time series analysis",
+      "time series forecasting"
+    ],
+    "bestFor": "Evaluating functional factor forecasts for nonstationary age profiles over a long time span.",
+    "note": "The paper names the 1-year age and period series. The provider displays the file, but downloading requires a free account and acceptance of the data-use agreement. The live series extends beyond the study period."
+  },
+  {
+    "id": "anzjs-jimenez-varon-density-functional-panel",
+    "title": "Forecasting Density-Valued Functional Panel Data",
+    "authors": "Cristian F. Jiménez-Varón, Ying Sun, Han Lin Shang",
+    "year": 2025,
+    "citations": 5,
+    "dataset": "U.S. state life-table data prepared by age and sex for density-valued panel forecasting",
+    "datasetUrl": "https://github.com/cfjimenezv07/CoDa_life_table_death_counts",
+    "paperUrl": "https://doi.org/10.1111/anzs.70013",
+    "access": "open",
+    "formats": [
+      "RDS"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "functional-data",
+      "panel-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "high-dimensional statistics",
+      "functional data analysis",
+      "time series analysis",
+      "time series forecasting",
+      "panel data methods",
+      "longitudinal data analysis"
+    ],
+    "bestFor": "Forecasting collections of density curves using compositional transformations and a functional trend decomposition.",
+    "note": "The paper links this archive and identifies the U.S. Mortality Database. CoDa_Rcodes/datasets/USA contains the female and male input objects, separately from forecast outputs."
+  },
+  {
+    "id": "mee-carpenter-ecological-series-gap-repair",
+    "title": "Repairing gaps in ecological time series",
+    "authors": "Delia Carpenter, Ethan Deyle, Joseph Park, Erik Saberski, George Sugihara",
+    "year": 2025,
+    "citations": 2,
+    "dataset": "Lake Zurich long-term plankton observation series",
+    "datasetUrl": "https://github.com/decarpenter/Repairing-Gaps-in-Ecological-Time-Series/tree/v1.1",
+    "paperUrl": "https://doi.org/10.1111/2041-210X.14491",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "time-series-data",
+      "missing-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "missing data",
+      "time series analysis"
+    ],
+    "bestFor": "Testing gap-filling performance when measured ecological series are short, noisy, or incomplete.",
+    "note": "The article links the Zenodo v1.1 deposit. The same tagged author tree supplies LZ_data.csv with the observed series; the direct GitHub file was verified."
+  },
+  {
+    "id": "jae-haubrock-riverine-gap-imputation",
+    "title": "To fill or not to fill: Comparing imputation methods for improved riverine long-term biodiversity monitoring",
+    "authors": "Phillip J. Haubrock, Ismael Soto, Rafael L. Macêdo",
+    "year": 2025,
+    "citations": 4,
+    "dataset": "Danish riverine invertebrate monitoring time series workbook",
+    "datasetUrl": "https://github.com/IsmaSA/data_gaps/blob/HEAD/Time%20Series/Denmark.xlsx",
+    "paperUrl": "https://doi.org/10.1111/1365-2664.70110",
+    "access": "open",
+    "formats": [
+      "XLSX"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "time-series-data",
+      "missing-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "missing data",
+      "multiple imputation",
+      "time series analysis"
+    ],
+    "bestFor": "Testing how simulated data gaps and different imputation methods change estimated long-term trends.",
+    "note": "The paper cites the fixed Zenodo analysis deposit and the maintained author repository. This link covers the checked Danish workbook in the author repository; it is not the frozen analysis archive."
+  },
+  {
+    "id": "make-laeeq-environmental-series-imputation",
+    "title": "A Hybrid LSTM–Attention Model for Multivariate Time Series Imputation: Evaluation on Environmental Datasets",
+    "authors": "Ammara Laeeq, Jie Li, Usman Adeel",
+    "year": 2026,
+    "citations": 7,
+    "dataset": "Soil-temperature, meteorological, and air-quality time series with missing-data examples",
+    "datasetUrl": "https://github.com/ammara-tees/LSTM-attention-model",
+    "paperUrl": "https://doi.org/10.3390/make8010018",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "time-series-data",
+      "missing-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "missing data",
+      "time series analysis"
+    ],
+    "bestFor": "Comparing multivariate imputation across environmental sensor series with controlled missingness.",
+    "note": "The paper links the repository. The data inventory includes complete and masked weather inputs, air-quality inputs, and a masked soil-temperature input."
+  },
+  {
+    "id": "jof-lovaglio-european-employment-cross-learning",
+    "title": "Cross-Learning With Panel Data Modeling for Stacking and Forecast Time Series Employment in Europe",
+    "authors": "Pietro Giorgio Lovaglio",
+    "year": 2025,
+    "citations": 8,
+    "dataset": "Eurostat quarterly employment by occupation and economic activity (lfsq_eisn2)",
+    "datasetUrl": "https://ec.europa.eu/eurostat/databrowser/view/lfsq_eisn2/default/table?lang=en",
+    "paperUrl": "https://doi.org/10.1002/for.3224",
+    "access": "open-link",
+    "formats": [
+      "tabular data"
+    ],
+    "properties": [
+      "existing-dataset",
+      "panel-data",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "time series forecasting",
+      "longitudinal data analysis",
+      "panel data methods"
+    ],
+    "bestFor": "Testing panel estimators that pool information when stacking occupation-level forecasts.",
+    "note": "The paper links Eurostat table lfsq_eisn2 and analyzes 2010 Q1 through 2022 Q4. This is the public upstream table; the exact 2023 extraction and processed panel are not bundled."
+  },
+  {
+    "id": "iclr-wang-proximal-spectrum-imputation",
+    "title": "Optimal Transport for Time-Series Imputation",
+    "authors": "Hao Wang, Zhengnan Li, Haoxuan Li, Xu Chen, Mingming Gong, Bin Chen, Zhichao Chen",
+    "year": 2025,
+    "citations": 0,
+    "dataset": "Electricity Transformer Temperature hourly and 15-minute public series (ETT-small)",
+    "datasetUrl": "https://github.com/zhouhaoyi/ETDataset/tree/main/ETT-small",
+    "paperUrl": "https://openreview.net/forum?id=xPTzjpIQNp",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "existing-dataset",
+      "time-series-data",
+      "missing-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review",
+      "benchmark",
+      "code"
+    ],
+    "topics": [
+      "missing data",
+      "time series analysis"
+    ],
+    "bestFor": "Comparing optimal-transport imputation on time series with periodic structure under simulated masking.",
+    "note": "The ICLR paper names the ETT benchmark; its companion code documents the ETTh1 example. The original ETTh1 CSV was verified. Other benchmarks and the experiment masks are not included in this link."
+  },
+  {
+    "id": "ejs-straehl-ziegel-probabilistic-cross-calibration",
+    "title": "Cross-calibration of probabilistic forecasts",
+    "authors": "Christof Strähl, Johanna F. Ziegel",
+    "year": 2017,
+    "citations": 18,
+    "dataset": "Bank of England CPI forecast distribution parameters for 2004-2013 in fanplot::boe",
+    "datasetUrl": "https://guyabel.github.io/fanplot/articles/02_boe.html",
+    "paperUrl": "https://doi.org/10.1214/17-EJS1244",
+    "access": "open",
+    "formats": [
+      "R package data"
+    ],
+    "properties": [
+      "package-data",
+      "existing-dataset",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "time series forecasting"
+    ],
+    "bestFor": "Testing calibration across competing density forecasts on real inflation data.",
+    "note": "The package preserves publicly issued CPI forecast parameters for most of the CPI study period. The paper uses ONS series D7G7 for outcomes and separately analyzes RPIX; neither the final matched table nor the RPIX forecast sample is supplied here."
+  },
+  {
+    "id": "jrfm-almihbash-sec-xbrl-panel-forecasting",
+    "title": "Pooled Information and Model Flexibility: Decomposing Machine-Learning Gains in Corporate Budgeting and Forecasting",
+    "authors": "Muteb Ahmed Almihbash",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "SEC quarterly XBRL frames for constructing a U.S. firm-level income statement panel",
+    "datasetUrl": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
+    "paperUrl": "https://doi.org/10.3390/jrfm19100757",
+    "access": "open-link",
+    "formats": [
+      "JSON"
+    ],
+    "properties": [
+      "existing-dataset",
+      "code",
+      "panel-data",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "time series forecasting",
+      "longitudinal data analysis",
+      "panel data methods"
+    ],
+    "bestFor": "Testing panel information pooling and rolling-origin forecasts for firm-quarter financial statements.",
+    "note": "The paper names the public SEC XBRL frames API and links replication code. The repository documents source acquisition and reconstruction; the assembled study panel is not deposited."
+  },
+  {
+    "id": "econ-negi-misclassified-did",
+    "title": "Difference-in-Differences With a Misclassified Treatment",
+    "authors": "Akanksha Negi, Digvijay S. Negi",
+    "year": 2025,
+    "citations": 9,
+    "dataset": "IGNOAPS pension and Public Distribution System treatment panels",
+    "datasetUrl": "https://doi.org/10.15456/jae.2025003.0439283788",
+    "paperUrl": "https://doi.org/10.1002/jae.3116",
+    "access": "open",
+    "formats": [
+      "Stata data"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "causal inference",
+      "difference-in-differences",
+      "quasi-experimental designs",
+      "treatment effect estimation",
+      "measurement error models"
+    ],
+    "bestFor": "Testing difference-in-differences estimators when recorded treatment is misclassified.",
+    "note": "ZBW lists four Stata input files. A GET of IGNOAPS_final.dta returned HTTP 200 and a valid Stata 118 header."
+  },
+  {
+    "id": "econ-sakaguchi-panel-ate-fixed-effects",
+    "title": "Estimation of average treatment effects using panel data when treatment effect heterogeneity depends on unobserved fixed effects",
+    "authors": "Shosei Sakaguchi",
+    "year": 2020,
+    "citations": 4,
+    "dataset": "Matched U.S. birth panel, birpanel2006.csv",
+    "datasetUrl": "https://doi.org/10.15456/jae.2022327.0712721060",
+    "paperUrl": "https://doi.org/10.1002/jae.2752",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "causal inference",
+      "heterogeneous treatment effects",
+      "longitudinal data analysis",
+      "panel data methods",
+      "treatment effect estimation"
+    ],
+    "bestFor": "Estimating average treatment effects when effect heterogeneity is related to unobserved fixed effects.",
+    "note": "The journal README calls birpanel2006.csv the input data file; the public response contained the CSV header."
+  },
+  {
+    "id": "econ-hayakawa-pesaran-smith-short-panel",
+    "title": "Short T dynamic panel data models with individual, time and interactive effects",
+    "authors": "Kazuhiko Hayakawa, M. Hashem Pesaran, L. Vanessa Smith",
+    "year": 2023,
+    "citations": 10,
+    "dataset": "County crime and cross-country growth panels",
+    "datasetUrl": "https://doi.org/10.15456/jae.2023066.2112196627",
+    "paperUrl": "https://doi.org/10.1002/jae.2981",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "longitudinal data analysis",
+      "panel data methods"
+    ],
+    "bestFor": "Fitting short dynamic fixed-effects panels with common factors.",
+    "note": "Downloaded and listed hps-data-code.zip (74,912 bytes); it contains Crime.csv and Growth.csv, both described as empirical inputs in the journal README."
+  },
+  {
+    "id": "econ-kripfganz-schwarz-dynamic-invariant",
+    "title": "Estimation of linear dynamic panel data models with time-invariant regressors",
+    "authors": "Sebastian Kripfganz, Claudia Schwarz",
+    "year": 2019,
+    "citations": 144,
+    "dataset": "International trade and foreign direct investment panel",
+    "datasetUrl": "https://doi.org/10.15456/jae.2022327.0708411883",
+    "paperUrl": "https://doi.org/10.1002/jae.2681",
+    "access": "open",
+    "formats": [
+      "CSV",
+      "Stata data"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "longitudinal data analysis",
+      "panel data methods"
+    ],
+    "bestFor": "Estimating linear dynamic panels with time-invariant regressors.",
+    "note": "The journal README documents 2,767 observations and matching CSV and Stata inputs. The public data.csv download returned its data header."
+  },
+  {
+    "id": "econ-chudik-pesaran-yang-half-panel-jackknife",
+    "title": "Half-panel jackknife fixed-effects estimation of linear panels with weakly exogenous regressors",
+    "authors": "Alexander Chudik, M. Hashem Pesaran, Jui-Chung Yang",
+    "year": 2018,
+    "citations": 61,
+    "dataset": "State crime and international trade panels",
+    "datasetUrl": "https://doi.org/10.15456/jae.2022327.0706208782",
+    "paperUrl": "https://doi.org/10.1002/jae.2623",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "longitudinal data analysis",
+      "panel data methods",
+      "resampling methods"
+    ],
+    "bestFor": "Comparing fixed-effects estimates with and without half-panel jackknife bias correction.",
+    "note": "The journal README maps five input CSVs to the empirical tables; a GET of Crime.csv returned the state-, year-, and outcome-column header."
+  },
+  {
+    "id": "econ-hsu-shen-rd-monotonicity",
+    "title": "Testing monotonicity of conditional treatment effects under regression discontinuity designs",
+    "authors": "Yu-Chin Hsu, Shu Shen",
+    "year": 2021,
+    "citations": 5,
+    "dataset": "Romanian school admissions and Canadian college applications",
+    "datasetUrl": "https://doi.org/10.15456/jae.2022327.0716257874",
+    "paperUrl": "https://doi.org/10.1002/jae.2805",
+    "access": "open",
+    "formats": [
+      "CSV",
+      "Stata data"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "causal inference",
+      "heterogeneous treatment effects",
+      "quasi-experimental designs",
+      "regression discontinuity designs",
+      "treatment effect estimation"
+    ],
+    "bestFor": "Testing monotonicity of conditional treatment effects at a regression discontinuity.",
+    "note": "Downloaded and listed ss-files.zip (6,925,211 bytes). Both romanian_twoschooltown and canadiancollege are bundled in CSV and Stata form and documented as empirical inputs."
+  },
+  {
+    "id": "econ-chen-regularized-synthetic-controls",
+    "title": "Regularization of Synthetic Controls for Policy Evaluation",
+    "authors": "Yi-Ting Chen",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Basque, California smoking, and German reunification panels",
+    "datasetUrl": "https://doi.org/10.15456/jae.2026126.0235632157",
+    "paperUrl": "https://doi.org/10.1002/jae.70071",
+    "access": "open",
+    "formats": [
+      "CSV",
+      "Stata data"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "causal inference",
+      "longitudinal data analysis",
+      "panel data methods",
+      "quasi-experimental designs",
+      "synthetic control methods",
+      "treatment effect estimation"
+    ],
+    "bestFor": "Comparing shrinkage and weighting schemes for synthetic control.",
+    "note": "The article links this journal deposit. Downloaded and listed gsc_supplement.zip (96,257 bytes): Data/Basque.csv, Data/Smoking.csv, and Data/repgermany.dta."
+  },
+  {
+    "id": "econ-chen-distributional-synthetic-control",
+    "title": "A distributional synthetic control method for policy evaluation",
+    "authors": "Yi-Ting Chen",
+    "year": 2020,
+    "citations": 14,
+    "dataset": "County earnings and state policy comparison panels",
+    "datasetUrl": "https://doi.org/10.15456/jae.2022327.0713637313",
+    "paperUrl": "https://doi.org/10.1002/jae.2778",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "causal inference",
+      "longitudinal data analysis",
+      "panel data methods",
+      "quasi-experimental designs",
+      "synthetic control methods",
+      "treatment effect estimation"
+    ],
+    "bestFor": "Estimating counterfactual outcome distributions with synthetic controls.",
+    "note": "Downloaded and listed ytc-files.zip (5,397,849 bytes). The README identifies county data.csv and three US_state_comparison CSVs as empirical data."
+  },
+  {
+    "id": "econ-mackinnon-nielsen-webb-cluster-jackknife",
+    "title": "Fast and reliable jackknife and bootstrap methods for cluster-robust inference",
+    "authors": "James G. MacKinnon, Morten Ørregaard Nielsen, Matthew D. Webb",
+    "year": 2023,
+    "citations": 73,
+    "dataset": "Turnover, patronage, and minimum-wage employment datasets",
+    "datasetUrl": "https://doi.org/10.15456/jae.2023042.1653281787",
+    "paperUrl": "https://doi.org/10.1002/jae.2969",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "resampling methods",
+      "robust statistics"
+    ],
+    "bestFor": "Comparing cluster jackknife and wild bootstrap inference on three empirical examples.",
+    "note": "Downloaded and listed mnw-files.zip (4,112,129 bytes); the authors document turnover-data.csv, patronage-data.csv, and min_wage_teen_hours.csv as input data."
+  },
+  {
+    "id": "econ-hoke-kapetanios-panel-dependence",
+    "title": "Common correlated effect cross-sectional dependence corrections for nonlinear conditional mean panel models",
+    "authors": "Sinem Hacıoğlu Hoke, George Kapetanios",
+    "year": 2021,
+    "citations": 8,
+    "dataset": "Bank Tier 1 ratios and asset betas; OECD saving and investment panel",
+    "datasetUrl": "https://doi.org/10.15456/jae.2022327.0715907500",
+    "paperUrl": "https://doi.org/10.1002/jae.2799",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "longitudinal data analysis",
+      "panel data methods"
+    ],
+    "bestFor": "Testing common-correlated-effects corrections for cross-sectional panel dependence.",
+    "note": "The journal README describes both empirical inputs. Tier1AssetBeta.csv returned a CSV header and a first observed row; the archive also lists SavingInv.csv."
+  },
+  {
+    "id": "econ-de-chaisemartin-dhaultfoeuille-intertemporal-did",
+    "title": "Difference-in-Differences Estimators of Intertemporal Treatment Effects",
+    "authors": "Clément de Chaisemartin, Xavier D’Haultfœuille",
+    "year": 2026,
+    "citations": 407,
+    "dataset": "U.S. banking deregulation and home mortgage disclosure data",
+    "datasetUrl": "https://doi.org/10.7910/DVN/SQFG9J",
+    "paperUrl": "https://doi.org/10.1162/rest_a_01414",
+    "access": "open",
+    "formats": [
+      "Stata data",
+      "TSV"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "causal inference",
+      "difference-in-differences",
+      "heterogeneous treatment effects",
+      "quasi-experimental designs",
+      "treatment effect estimation"
+    ],
+    "bestFor": "Estimating dynamic treatment effects when treatment can change more than once.",
+    "note": "Harvard Dataverse lists call.tab, hmda.tab, and hp_dereg_controls.tab. An original-format ranged GET of call.tab returned HTTP 206 and a valid Stata header. The 2026 year is the final issue year."
+  },
+  {
+    "id": "econ-nevo-rosen-imperfect-instruments",
+    "title": "Identification With Imperfect Instruments",
+    "authors": "Aviv Nevo, Adam M. Rosen",
+    "year": 2012,
+    "citations": 294,
+    "dataset": "Ready-to-eat cereal sales and price data",
+    "datasetUrl": "https://doi.org/10.7910/DVN/JCICCX",
+    "paperUrl": "https://doi.org/10.1162/REST_a_00171",
+    "access": "open",
+    "formats": [
+      "CSV",
+      "Stata data",
+      "TSV"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "causal inference",
+      "instrumental variables",
+      "quasi-experimental designs",
+      "treatment effect estimation"
+    ],
+    "bestFor": "Estimating bounds when an instrument may be correlated with the structural error.",
+    "note": "A public ranged GET of Cereal_Restat_citycode.csv returned HTTP 206 and CSV columns for brand, sales, price, city, and date. The author README ties this file to the example in Section V."
+  },
+  {
+    "id": "econ-deb-norton-wooldridge-zabel-flex-did",
+    "title": "A Flexible, Heterogeneous Treatment Effects Difference-in-Differences Estimator for Repeated Cross-Sections",
+    "authors": "Partha Deb, Edward C. Norton, Jeffrey M. Wooldridge, Jeffrey E. Zabel",
+    "year": 2024,
+    "citations": 12,
+    "dataset": "Replication analysis data, dnwz-flex.tab (original Stata)",
+    "datasetUrl": "https://doi.org/10.7910/DVN/YVR9WM",
+    "paperUrl": "https://doi.org/10.3386/w33026",
+    "access": "open",
+    "formats": [
+      "Stata data",
+      "TSV"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "causal inference",
+      "difference-in-differences",
+      "heterogeneous treatment effects",
+      "quasi-experimental designs",
+      "treatment effect estimation"
+    ],
+    "bestFor": "Estimating staggered-adoption effects with pooled repeated cross-sections and flexible covariate interactions.",
+    "note": "Harvard Dataverse lists the authors’ analysis dataset. An original-format ranged GET returned HTTP 206 and a valid Stata header. The deposit lists Review of Economics and Statistics as forthcoming; the paper link is the NBER working-paper DOI."
+  },
+  {
+    "id": "econ-shen-zhang-distributional-rd",
+    "title": "Distributional Tests for Regression Discontinuity: Theory and Empirical Examples",
+    "authors": "Shu Shen, Xiaohan Zhang",
+    "year": 2016,
+    "citations": 20,
+    "dataset": "Romanian two-school and other regression-discontinuity analysis data",
+    "datasetUrl": "https://doi.org/10.7910/DVN/NI225N",
+    "paperUrl": "https://doi.org/10.1162/REST_a_00595",
+    "access": "open",
+    "formats": [
+      "Stata data",
+      "TSV"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "causal inference",
+      "quasi-experimental designs",
+      "regression discontinuity designs",
+      "treatment effect estimation"
+    ],
+    "bestFor": "Testing discontinuities in the full outcome distribution at an assignment cutoff.",
+    "note": "Harvard Dataverse lists romanian_2sch.tab and app3.tab alongside the analysis scripts. The original-format romanian_2sch download returned HTTP 206 and legacy Stata bytes."
+  },
+  {
+    "id": "econ-millimet-mcdonough-irregular-panel",
+    "title": "Dynamic Panel Data Models With Irregular Spacing: With an Application to Early Childhood Development",
+    "authors": "Daniel L. Millimet, Ian K. McDonough",
+    "year": 2017,
+    "citations": 25,
+    "dataset": "ECLS-K panel with child BMI scores and regional fast-food prices",
+    "datasetUrl": "https://doi.org/10.15456/jae.2022326.0703753341",
+    "paperUrl": "https://doi.org/10.1002/jae.2548",
+    "access": "open",
+    "formats": [
+      "Stata data",
+      "TXT"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "longitudinal data analysis",
+      "panel data methods"
+    ],
+    "bestFor": "Estimating dynamic panel models when follow-up times are unevenly spaced.",
+    "note": "The journal README identifies mm_dpd_app_data.dta and mm_dpd_app_data.txt as empirical inputs. The binary download returned HTTP 200 and a Stata 118 header."
+  },
+  {
+    "id": "econ-frandsen-leslie-mcintyre-cluster-jackknife-iv",
+    "title": "Cluster Jackknife Instrumental Variables Estimation",
+    "authors": "Brigham Frandsen, Emily Leslie, Samuel McIntyre",
+    "year": 2025,
+    "citations": 4,
+    "dataset": "Miami-Dade court replication data for clustered instrumental variables",
+    "datasetUrl": "https://doi.org/10.7910/DVN/CLPGTP",
+    "paperUrl": "https://doi.org/10.1162/rest.a.263",
+    "access": "open",
+    "formats": [
+      "Stata data",
+      "TSV",
+      "TXT"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "causal inference",
+      "instrumental variables",
+      "quasi-experimental designs",
+      "resampling methods",
+      "treatment effect estimation"
+    ],
+    "bestFor": "Comparing clustered jackknife IV estimates with conventional IV estimates when instruments and errors are clustered.",
+    "note": "The author README maps the clean Miami-Dade court inputs to the empirical tables. Dataverse inventories clean_Miami_data.dta and raw source files. An original-format ranged GET of clean_data/cluster_full.tab returned HTTP 206 and a Stata 118 header."
+  },
+  {
+    "id": "econ-gobillon-magnac-regional-policy",
+    "title": "Regional Policy Evaluation: Interactive Fixed Effects and Synthetic Controls",
+    "authors": "Laurent Gobillon, Thierry Magnac",
+    "year": 2016,
+    "citations": 353,
+    "dataset": "French enterprise-zone evaluation panel",
+    "datasetUrl": "https://doi.org/10.7910/DVN/LJGLDK",
+    "paperUrl": "https://doi.org/10.1162/rest_a_00537",
+    "access": "open",
+    "formats": [
+      "Stata data",
+      "TSV",
+      "TXT"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "causal inference",
+      "longitudinal data analysis",
+      "panel data methods",
+      "quasi-experimental designs",
+      "synthetic control methods",
+      "treatment effect estimation"
+    ],
+    "bestFor": "Comparing interactive fixed effects and synthetic controls for geographically targeted programs.",
+    "note": "Harvard Dataverse explicitly cites the journal article and lists analysis file dataR-130430.tab. An original-format ranged GET returned HTTP 206 and the legacy Stata file with original name dataR-130430.dta."
+  },
+  {
+    "id": "econ-abadie-zhao-synthetic-controls-design",
+    "title": "Synthetic Controls for Experimental Design",
+    "authors": "Alberto Abadie, Jinglong Zhao",
+    "year": 2026,
+    "citations": 2,
+    "dataset": "Walmart store-by-week sales panel",
+    "datasetUrl": "https://doi.org/10.7910/DVN/GRT5EV",
+    "paperUrl": "https://doi.org/10.1162/rest.a.1837",
+    "access": "open",
+    "formats": [
+      "CSV",
+      "TSV"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "causal inference",
+      "quasi-experimental designs",
+      "synthetic control methods",
+      "treatment effect estimation",
+      "optimal experimental design"
+    ],
+    "bestFor": "Designing synthetic treatment and comparison groups before treatment using panel outcomes.",
+    "note": "The replication README identifies Walmart.csv as the input for Table 1 and Figures 2 and 3. Dataverse displays it as Walmart.tab; its original-format ranged GET returned HTTP 206 and a CSV header plus a data row."
+  },
+  {
+    "id": "econ-cattaneo-feng-palomba-titiunik-staggered-synthetic-uncertainty",
+    "title": "Uncertainty Quantification in Synthetic Controls with Staggered Treatment Adoption",
+    "authors": "Matias D. Cattaneo, Yingjie Feng, Filippo Palomba, Rocío Titiunik",
+    "year": 2025,
+    "citations": 17,
+    "dataset": "Staggered-adoption synthetic-control replication panel (BNdata)",
+    "datasetUrl": "https://doi.org/10.7910/DVN/81II8S",
+    "paperUrl": "https://doi.org/10.1162/rest_a_01588",
+    "access": "open",
+    "formats": [
+      "CSV",
+      "Stata data"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "causal inference",
+      "longitudinal data analysis",
+      "panel data methods",
+      "quasi-experimental designs",
+      "synthetic control methods",
+      "treatment effect estimation"
+    ],
+    "bestFor": "Constructing prediction intervals for synthetic controls with multiple treated units and staggered adoption.",
+    "note": "Downloaded the unrestricted 375,588-byte replication.zip and listed replication/data/BNdata.csv and BNdata.dta. The paper DOI and 2025 online publication date match Crossref. No final issue date was used."
+  },
+  {
+    "id": "econ-pakel-weidner-discrete-choice-panel-bounds",
+    "title": "Bounds on Average Effects in Discrete Choice Panel Data Models",
+    "authors": "Cavit Pakel, Martin Weidner",
+    "year": 2023,
+    "citations": 0,
+    "dataset": "NLSY79 female labor-force participation analysis panels",
+    "datasetUrl": "https://doi.org/10.7910/DVN/GKA00U",
+    "paperUrl": "https://doi.org/10.48550/arXiv.2309.09299",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "longitudinal data analysis",
+      "panel data methods"
+    ],
+    "bestFor": "Estimating bounds on average effects in short discrete-choice panels with fixed or random coefficients.",
+    "note": "Downloaded the unrestricted 5,324,800-byte replication_files_codes.tar and listed two Table1data.csv inputs, one for each empirical specification. The paper identifies both applications as NLSY79 panels. The link and year are for the arXiv preprint; the authors list journal acceptance without a journal DOI."
   }
 ]

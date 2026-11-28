@@ -1182,7 +1182,38 @@ export const LABEL_REGISTRY = [
   }
 ];
 
-export const LABEL_CANDIDATES = [];
+export const LABEL_CANDIDATES = [
+  {
+    name: "probabilistic time series forecasting",
+    proposedLevel: "low",
+    proposedParents: ["time series forecasting"],
+    status: "watch",
+    definition: "Datasets with ordered forecast targets or forecast-observation pairs for estimating, reconciling, scoring, or calibrating predictive distributions over time.",
+    currentEvidence: [
+      {
+        paperId: "statcomp-zambon-probabilistic-reconciliation-carparts",
+        reason: "Monthly spare-parts counts support conditioning-based reconciliation of forecast distributions across temporal aggregation levels."
+      },
+      {
+        paperId: "ejor-zhang-discrete-forecast-reconciliation",
+        reason: "Count time series support scoring and reconciling joint discrete forecasts, including low counts."
+      },
+      {
+        paperId: "tas-bracher-probabilistic-time-series-challenge",
+        reason: "Dated forecast quantiles and observed weather support evaluating probabilistic forecasts against realized values."
+      },
+      {
+        paperId: "ejs-straehl-ziegel-probabilistic-cross-calibration",
+        reason: "Bank of England forecast distribution parameters support calibration tests against observed inflation and competing forecasts."
+      }
+    ],
+    admitWhen: [
+      "reviewed catalog examples distinguish distributional forecasting from point forecasts that only report auxiliary uncertainty intervals",
+      "the label separates useful nonhierarchical probabilistic datasets from hierarchical forecasting without duplicating quantile regression or conformal prediction"
+    ],
+    evidenceTerms: ["probabilistic time series forecast", "probabilistic forecast reconciliation", "joint probabilistic forecast", "cross-calibration of probabilistic forecasts"]
+  }
+];
 
 export const LABEL_RULES = {
   minLabelsPerPaper: 3,
