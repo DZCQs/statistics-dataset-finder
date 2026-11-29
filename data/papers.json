@@ -88132,7 +88132,8 @@
     "topics": [
       "time series analysis",
       "time series forecasting",
-      "hierarchical forecasting"
+      "hierarchical forecasting",
+      "probabilistic time series forecasting"
     ],
     "bestFor": "Evaluating bottom-up importance sampling for coherent joint forecasts under temporal aggregation.",
     "note": "The paper names expsmooth::carparts as an empirical input. CRAN documents the object and its public package mirror contains carparts.rda. This link covers the spare-parts example."
@@ -88160,7 +88161,8 @@
     "topics": [
       "time series analysis",
       "time series forecasting",
-      "hierarchical forecasting"
+      "hierarchical forecasting",
+      "probabilistic time series forecasting"
     ],
     "bestFor": "Testing coherent probability forecasts for low counts at multiple temporal aggregation levels.",
     "note": "The publisher links the replication repository; experiment/dc_crime/data.rds contains the count-series input. The separate M5 application requires external data."
@@ -88189,7 +88191,8 @@
     "topics": [
       "time series analysis",
       "time series forecasting",
-      "forecasting competitions"
+      "forecasting competitions",
+      "probabilistic time series forecasting"
     ],
     "bestFor": "Teaching real-time probabilistic forecasting and scoring predictive quantiles against observations.",
     "note": "The paper links this replication repository. Its dashboard data folder includes date-stamped quantile forecasts and observed weather CSVs; it is not advertised as the complete submission archive."
@@ -88425,7 +88428,8 @@
     ],
     "topics": [
       "time series analysis",
-      "time series forecasting"
+      "time series forecasting",
+      "probabilistic time series forecasting"
     ],
     "bestFor": "Testing calibration across competing density forecasts on real inflation data.",
     "note": "The package preserves publicly issued CPI forecast parameters for most of the CPI study period. The paper uses ONS series D7G7 for outcomes and separately analyzes RPIX; neither the final matched table nor the RPIX forecast sample is supplied here."
@@ -89042,5 +89046,631 @@
     ],
     "bestFor": "Estimating bounds on average effects in short discrete-choice panels with fixed or random coefficients.",
     "note": "Downloaded the unrestricted 5,324,800-byte replication_files_codes.tar and listed two Table1data.csv inputs, one for each empirical specification. The paper identifies both applications as NLSY79 panels. The link and year are for the arXiv preprint; the authors list journal acceptance without a journal DOI."
+  },
+  {
+    "id": "mlj-schulz-wind-distribution-ensembles",
+    "title": "Aggregating Distribution Forecasts from Deep Ensembles",
+    "authors": "Benedikt Schulz, Lutz Köhler, Sebastian Lerch",
+    "year": 2026,
+    "citations": 1,
+    "dataset": "Numerical weather predictors and observed wind gusts with calendar-year test splits",
+    "datasetUrl": "https://github.com/benediktschulz/ADDE",
+    "paperUrl": "https://doi.org/10.1007/s10994-025-06946-3",
+    "access": "open",
+    "formats": [
+      "TXT"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "time series forecasting",
+      "probabilistic time series forecasting",
+      "distributional regression"
+    ],
+    "bestFor": "Comparing pooling and quantile averaging of ensemble predictive distributions using proper scores.",
+    "note": "The journal names this repository. It supplies numerical weather predictors, observed gusts, and year-specific index files. data_part1.txt returned numeric observations. The fitted ensemble forecasts are not included and must be regenerated."
+  },
+  {
+    "id": "egyai-kometsi-state-adaptive-wind-recalibration",
+    "title": "State-Adaptive Forecast Error Recalibration for probabilistic wind power forecasting",
+    "authors": "Mojaesi Vincent Kometsi, Knowledge Chinhamu, Retius Chifurira",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Hourly Eskom wind generation merged with ERA5 predictors",
+    "datasetUrl": "https://github.com/VinDW/SAFER-Wind-Forecasting",
+    "paperUrl": "https://doi.org/10.1016/j.egyai.2026.100900",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "time series forecasting",
+      "conformal prediction"
+    ],
+    "bestFor": "Evaluating state-conditioned conformal recalibration of multi-horizon wind-generation intervals.",
+    "note": "The linked author repository supplies safer_wind_eskom_era5_merged.csv. A partial download returned the timestamp, wind generation, and atmospheric predictor columns."
+  },
+  {
+    "id": "natcom-terren-caiso-joint-density",
+    "title": "Probabilistic day-ahead forecasting of system-level renewable energy and electricity demand",
+    "authors": "Guillermo Terrén-Serrano, Ranjit Deshmukh, Manel Martínez-Ramón",
+    "year": 2026,
+    "citations": 8,
+    "dataset": "CAISO regional generation, electricity demand and meteorological experiment inputs",
+    "datasetUrl": "https://doi.org/10.5281/zenodo.16729434",
+    "paperUrl": "https://doi.org/10.1038/s41467-026-69015-w",
+    "access": "open-link",
+    "formats": [
+      "ZIP"
+    ],
+    "properties": [
+      "replication-data",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "time series forecasting",
+      "probabilistic time series forecasting",
+      "bayesian inference"
+    ],
+    "bestFor": "Studying joint day-ahead distributions of generation and load with proper scoring rules.",
+    "note": "The article cites the Zenodo deposit, which lists processed.zip as the experiment inputs. actuals.zip and dataset-2023.zip are separate archives. File bytes were not confirmed by the automated probe."
+  },
+  {
+    "id": "gmd-zhu-wind-nowcast-error-distributions",
+    "title": "Predicting forecast errors with diffusion model for uncertainty quantification in wind speed nowcasting",
+    "authors": "Yanwei Zhu, Aitor Atencia, Markus Dabernig, Yong Wang, Shuyan Zhou",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Gridded wind nowcasts paired with forecast errors by lead time",
+    "datasetUrl": "https://doi.org/10.5281/zenodo.19029543",
+    "paperUrl": "https://doi.org/10.5194/gmd-19-7835-2026",
+    "access": "open-link",
+    "formats": [
+      "ZIP"
+    ],
+    "properties": [
+      "replication-data",
+      "time-series-data",
+      "spatial-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "time series forecasting",
+      "probabilistic time series forecasting",
+      "spatial statistics",
+      "spatio-temporal models"
+    ],
+    "bestFor": "Testing ensemble construction and distribution scoring for spatial wind nowcasts.",
+    "note": "The paper links the exact Zenodo dataset, which describes lead-time nowcasts and corresponding errors and lists ddpm_npy.zip. The full archive was not downloaded."
+  },
+  {
+    "id": "essd-ben-bouallegue-seeps4all",
+    "title": "SEEPS4ALL: an open dataset for the verification of daily precipitation forecasts using station climate statistics",
+    "authors": "Zied Ben-Bouallègue, Ana Prieto-Nemesio, Angela Iza Wong, Florian Pinault, Marlies van der Schee, Umberto Modigliani",
+    "year": 2026,
+    "citations": 2,
+    "dataset": "SEEPS4ALL station precipitation observations and reference climatologies",
+    "datasetUrl": "https://doi.org/10.5281/zenodo.18197534",
+    "paperUrl": "https://doi.org/10.5194/essd-18-713-2026",
+    "access": "open-link",
+    "formats": [
+      "ZIP"
+    ],
+    "properties": [
+      "new-dataset",
+      "time-series-data",
+      "spatial-data",
+      "benchmark",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "time series forecasting"
+    ],
+    "bestFor": "Matching daily precipitation forecasts to observations and station-specific climatological thresholds.",
+    "note": "The article identifies the exact data DOI separately from the code release. The Zenodo inventory lists two ZIP files with observations and climatological reference statistics; full file downloads were not tested."
+  },
+  {
+    "id": "statcomp-kim-sequential-functional-registration",
+    "title": "Sequential Bayesian Registration for Functional Data",
+    "authors": "Yoonji Kim, Oksana A. Chkrebtii, Sebastian A. Kurtek",
+    "year": 2025,
+    "citations": 1,
+    "dataset": "Prepared sea-surface salinity curves grouped by ENSO state",
+    "datasetUrl": "https://github.com/yoonj2kim/Bayesian-sequential-registration",
+    "paperUrl": "https://doi.org/10.1007/s11222-025-10640-8",
+    "access": "open",
+    "formats": [
+      "matlab data"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "functional-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "bayesian inference",
+      "multilevel modeling",
+      "bayesian hierarchical models",
+      "high-dimensional statistics",
+      "functional data analysis"
+    ],
+    "bestFor": "Comparing Bayesian registration updates for successively observed functional curves.",
+    "note": "The journal links the replication project and identifies the salinity case study. The El Nino analysis MAT file returned a MATLAB data header; two other ENSO input files are listed."
+  },
+  {
+    "id": "jrssb-salomone-nested-smc-exchange-rates",
+    "title": "Unbiased and consistent nested sampling via sequential Monte Carlo",
+    "authors": "Robert Salomone, Leah F South, Christopher Drovandi, Dirk P Kroese, Adam M Johansen",
+    "year": 2025,
+    "citations": 4,
+    "dataset": "Monthly exchange-rate factor-analysis input for six currencies",
+    "datasetUrl": "https://github.com/LeahPrice/SMC-NS",
+    "paperUrl": "https://doi.org/10.1093/jrsssb/qkaf015",
+    "access": "open",
+    "formats": [
+      "matlab data"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "bayesian inference",
+      "latent variable models"
+    ],
+    "bestFor": "Testing sequential Monte Carlo evidence estimators on factor models with separated posterior modes.",
+    "note": "Section 6.2 names the exchange-rate data. The author archive supplies FA_data.mat, which returned a MATLAB data header, separately from stored posterior results."
+  },
+  {
+    "id": "aejmac-gust-short-term-planning-smc",
+    "title": "Short-Term Planning, Monetary Policy, and Macroeconomic Persistence",
+    "authors": "Christopher Gust, Edward Herbst, David López-Salido",
+    "year": 2022,
+    "citations": 6,
+    "dataset": "Prepared U.S. quarterly GDP, price deflator and policy-rate analysis series",
+    "datasetUrl": "https://github.com/eph/short-term-planning-replication",
+    "paperUrl": "https://doi.org/10.1257/mac.20200058",
+    "access": "open",
+    "formats": [
+      "TXT"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "bayesian inference",
+      "time series analysis",
+      "latent variable models"
+    ],
+    "bestFor": "Estimating latent macroeconomic state-space models from alternative historical samples using sequential Monte Carlo.",
+    "note": "The author replication README documents official source series and the analysis. data/longsample.txt returned numeric table bytes; the repository separately lists shorter samples and model outputs."
+  },
+  {
+    "id": "jocs-frommlet-fbms-spambase",
+    "title": "FBMS: An R package for flexible Bayesian model selection and averaging with nonlinear models",
+    "authors": "Florian Frommlet, Jon Lachmann, Geir Storvik, Aliaksandr Hubin",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "kernlab::spam email-feature classification table",
+    "datasetUrl": "https://cran.r-project.org/web/packages/kernlab/refman/kernlab.html#spam",
+    "paperUrl": "https://doi.org/10.1016/j.jocs.2026.102947",
+    "access": "open",
+    "formats": [
+      "R package data"
+    ],
+    "properties": [
+      "package-data",
+      "existing-dataset",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "bayesian inference",
+      "high-dimensional statistics",
+      "variable selection"
+    ],
+    "bestFor": "Demonstrating nonlinear Bayesian predictor selection with logistic regression on a labeled feature table.",
+    "note": "Section 4.1 explicitly identifies kernlab::spam. The package documentation describes 4,601 observations, and its public mirror returned the compressed R data header."
+  },
+  {
+    "id": "plosone-ghasemloo-informed-air-passengers",
+    "title": "Informed forecasting: Leveraging auxiliary knowledge to boost large language model performance on time series forecasting",
+    "authors": "Mohammadmahdi Ghasemloo, Alireza Moradi",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Prepared airline passenger counts used in forecasting and censoring experiments",
+    "datasetUrl": "https://github.com/mohammadmgh78/Informed-Forecasting/blob/main/data/air_passengers/processed/Air.pkl",
+    "paperUrl": "https://doi.org/10.1371/journal.pone.0358970",
+    "access": "open",
+    "formats": [
+      "pickle"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "time series forecasting"
+    ],
+    "bestFor": "Testing how prior task information changes forecasts and their errors on held-out passenger counts.",
+    "note": "The paper links the same repository. Air.pkl returned Python pickle bytes for the passenger-count input. Censoring is applied in the experiment; this link does not supply the saved forecast outputs."
+  },
+  {
+    "id": "ascmo-pic-multivariate-forecast-scoring",
+    "title": "Proper scoring rules for multivariate probabilistic forecasts based on aggregation and transformation",
+    "authors": "Romain Pic, Clément Dombry, Philippe Naveau, Maxime Taillardat",
+    "year": 2025,
+    "citations": 18,
+    "dataset": "ECMWF ensemble wind reforecasts with matched ERA5 verification data",
+    "datasetUrl": "https://github.com/sallen12/MultivCalibration",
+    "paperUrl": "https://doi.org/10.5194/ascmo-11-23-2025",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "existing-dataset",
+      "package-data",
+      "time-series-data",
+      "spatial-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "time series forecasting",
+      "probabilistic time series forecasting",
+      "spatial statistics",
+      "spatio-temporal models"
+    ],
+    "bestFor": "Comparing proper scores for calibrated wind forecast distributions across locations.",
+    "note": "The linked paper reproduction script loads MultivCalibration wind_dat.rda. A range request to its Git LFS media endpoint returned compressed R data rather than the pointer."
+  },
+  {
+    "id": "restat-conley-taber-small-policy-changes",
+    "title": "Inference with “Difference in Differences” with a Small Number of Policy Changes",
+    "authors": "Timothy G. Conley, Christopher R. Taber",
+    "year": 2011,
+    "citations": 534,
+    "dataset": "State merit-aid policy and college attendance regression inputs",
+    "datasetUrl": "https://doi.org/10.7910/DVN/GCBK24",
+    "paperUrl": "https://doi.org/10.1162/rest_a_00049",
+    "access": "open",
+    "formats": [
+      "TXT"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "causal inference",
+      "treatment effect estimation",
+      "quasi-experimental designs",
+      "difference-in-differences"
+    ],
+    "bestFor": "Evaluating difference-in-differences inference with only a few policy changes.",
+    "note": "The journal deposit lists reg.raw and regm.raw. The Georgia example script reads reg.raw, and its public original-format response returned numeric data."
+  },
+  {
+    "id": "restat-ferman-pinto-few-treated-heteroskedastic",
+    "title": "Inference in Differences-in-Differences with Few Treated Groups and Heteroskedasticity",
+    "authors": "Bruno Ferman, Cristine Pinto",
+    "year": 2019,
+    "citations": 164,
+    "dataset": "ACS 2015 analysis subsample for placebo inference with few treated groups",
+    "datasetUrl": "https://doi.org/10.7910/DVN/PIAZWN",
+    "paperUrl": "https://doi.org/10.1162/rest_a_00759",
+    "access": "open-link",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "causal inference",
+      "treatment effect estimation",
+      "quasi-experimental designs",
+      "difference-in-differences"
+    ],
+    "bestFor": "Checking inference sensitivity to group size and unequal variance in difference-in-differences.",
+    "note": "The Dataverse README identifies ACS2015.csv as the input for Section 6. Data_and_codes.tar.gz returned a gzip header via a ranged request; the full archive was not inspected."
+  },
+  {
+    "id": "pa-moore-multivariate-continuous-blocking",
+    "title": "Multivariate Continuous Blocking to Improve Political Science Experiments",
+    "authors": "Ryan T. Moore",
+    "year": 2012,
+    "citations": 44,
+    "dataset": "Continuous-covariate blocking examples and randomized assignment comparisons",
+    "datasetUrl": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=hdl:1902.1/18341",
+    "paperUrl": "https://doi.org/10.1093/pan/mps025",
+    "access": "open",
+    "formats": [
+      "RData",
+      "XLSX",
+      "TSV"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "dataverse",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "causal inference",
+      "randomized experiments"
+    ],
+    "bestFor": "Comparing simultaneous multivariate blocking and complete randomization using continuous baseline covariates.",
+    "note": "The paper cites Harvard Dataverse handle 1902.1/18341. The public README maps perryData.RData, pangre08.xlsx, iggy.tab and other inputs to the analyses. Downloaded perryData.RData (file 2415947). This is the 2012 simultaneous-blocking paper, not the 2013 sequential-blocking paper."
+  },
+  {
+    "id": "qe-cytrynbaum-stratified-experiments",
+    "title": "Covariate adjustment in stratified experiments",
+    "authors": "Max Cytrynbaum",
+    "year": 2024,
+    "citations": 7,
+    "dataset": "Baysan experiment analysis data for stratified randomization and covariate adjustment",
+    "datasetUrl": "https://doi.org/10.5281/zenodo.12674972",
+    "paperUrl": "https://doi.org/10.3982/QE2475",
+    "access": "open",
+    "formats": [
+      "Stata data",
+      "ZIP"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "zenodo",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "causal inference",
+      "randomized experiments",
+      "treatment effect estimation"
+    ],
+    "bestFor": "Evaluating how stratification and covariate adjustment affect precision for average treatment effect estimation.",
+    "note": "The journal links the checked replication deposit. Downloaded replication.zip and confirmed it includes replication/baysan.dta and a separate empirical replication script."
+  },
+  {
+    "id": "csda-born-goos-optimal-splitk-plot",
+    "title": "Optimal split^k-plot designs",
+    "authors": "Mathias Born, Peter Goos",
+    "year": 2025,
+    "citations": 0,
+    "dataset": "Agricultural machinery example and comparison run matrices for multistratum designs",
+    "datasetUrl": "https://github.com/mborn1/optimal_splitk/tree/f5aeda1aabcdbb6e931d3388535760a9525463de/examples",
+    "paperUrl": "https://doi.org/10.1016/j.csda.2024.108028",
+    "access": "open",
+    "formats": [
+      "XLSX",
+      "CSV"
+    ],
+    "properties": [
+      "experimental-design-data",
+      "replication-data",
+      "code",
+      "github",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "factorial experimental design",
+      "optimal experimental design"
+    ],
+    "bestFor": "Comparing optimal multistratum run plans when different factors have different degrees of difficulty to change.",
+    "note": "The paper names the authors' repository. Checked the workbook examples/assets/Grass2022_max_model.xlsx and the design-matrix CSV examples/out/ex5_paper.csv. These are planning and comparison inputs or generated designs, not experimental outcome measurements."
+  },
+  {
+    "id": "appsci-teknetzi-unreplicated-split-plot",
+    "title": "A Simple Step-by-Step Guide to the Design and Analysis of Unreplicated Split-Plot Experiments Through a Case Study on Molybdenum Recycling from CIGS Solar Cells",
+    "authors": "Ioanna Teknetzi, Hai Co Nguyen, Burçak Ebin",
+    "year": 2025,
+    "citations": 1,
+    "dataset": "32-run split-plot design and measured molybdenum recovery responses",
+    "datasetUrl": "https://www.mdpi.com/2076-3417/15/1/415#table_body_display_applsci-15-00415-t002",
+    "paperUrl": "https://doi.org/10.3390/app15010415",
+    "access": "open-link",
+    "formats": [
+      "tabular data"
+    ],
+    "properties": [
+      "experimental-data",
+      "tutorial-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "factorial experimental design"
+    ],
+    "bestFor": "Analyzing an unreplicated two-level split-plot experiment with separate whole-plot and subplot error strata.",
+    "note": "The data statement points to the article. Verified that Table 2 prints all 32 runs, with run-order or whole-plot identifiers, five coded factors, and measured and log-transformed responses. No separate downloadable table was located."
+  },
+  {
+    "id": "jss-ma-de-la-torre-gdina",
+    "title": "GDINA: An R Package for Cognitive Diagnosis Modeling",
+    "authors": "Wenchao Ma, Jimmy de la Torre",
+    "year": 2020,
+    "citations": 136,
+    "dataset": "Tatsuoka fraction subtraction item responses and skill Q-matrix",
+    "datasetUrl": "https://wenchao-ma.github.io/GDINA/reference/realdata_Tatsuoka1990.html",
+    "paperUrl": "https://doi.org/10.18637/jss.v093.i14",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "item-response-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "item response theory",
+      "mixture models"
+    ],
+    "bestFor": "Fitting latent skill-profile models to dichotomous responses using an item-to-attribute Q-matrix.",
+    "note": "Section 6 loads frac20 for the analysis of responses from 536 examinees to 20 items. Current CRAN documentation names the same example realdata_Tatsuoka1990 and describes the 20-by-8 Q-matrix. Verified data/realdata_Tatsuoka1990.rda in the authors' public repository."
+  },
+  {
+    "id": "jss-frick-psychomix-rasch-mixtures",
+    "title": "Flexible Rasch Mixture Models with Package psychomix",
+    "authors": "Hannah Frick, Carolin Strobl, Friedrich Leisch, Achim Zeileis",
+    "year": 2012,
+    "citations": 15,
+    "dataset": "VerbalAggression item responses and respondent covariates",
+    "datasetUrl": "https://github.com/cran/psychotools/blob/master/data/VerbalAggression.rda",
+    "paperUrl": "https://doi.org/10.18637/jss.v048.i07",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "item-response-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "item response theory",
+      "mixture models"
+    ],
+    "bestFor": "Checking measurement invariance and fitting covariate-dependent Rasch mixtures to dichotomized survey items.",
+    "note": "The package vignette reproduces the empirical example using the first 12 dichotomized VerbalAggression items. CRAN documents the psychotools object; the mirrored VerbalAggression.rda also returned a 7,332-byte public download."
+  },
+  {
+    "id": "epm-komboz-polytomous-rasch-trees",
+    "title": "Tree-Based Global Model Tests for Polytomous Rasch Models",
+    "authors": "Basil Komboz, Carolin Strobl, Achim Zeileis",
+    "year": 2018,
+    "citations": 57,
+    "dataset": "DIFSimPC synthetic polytomous test responses with covariates",
+    "datasetUrl": "https://github.com/cran/psychotree/blob/master/data/DIFSimPC.rda",
+    "paperUrl": "https://doi.org/10.1177/0013164416664394",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "item-response-data",
+      "synthetic-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "item response theory"
+    ],
+    "bestFor": "Testing partial-credit trees for differential item and step functioning without preselecting respondent groups.",
+    "note": "CRAN documents DIFSimPC as the paper's worked synthetic example: 500 responses to eight three-category items, with age, gender, and motivation. Downloaded DIFSimPC.rda. This link does not provide the separate empirical Freiburg sample."
+  },
+  {
+    "id": "psychometrika-strobl-rasch-trees",
+    "title": "Rasch Trees: A New Method for Detecting Differential Item Functioning in the Rasch Model",
+    "authors": "Carolin Strobl, Julia Kopf, Achim Zeileis",
+    "year": 2015,
+    "citations": 118,
+    "dataset": "SPISA student general-knowledge item responses and covariates",
+    "datasetUrl": "https://github.com/cran/psychotree/blob/master/data/SPISA.rda",
+    "paperUrl": "https://doi.org/10.1007/s11336-013-9388-3",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "item-response-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "item response theory"
+    ],
+    "bestFor": "Detecting differential item functioning across observed covariates using recursive partitioning for binary Rasch models.",
+    "note": "The CRAN raschtree documentation links the paper and specifies that its vignette replicates the SPISA analysis. The 12,932-byte SPISA.rda contains a subset of 1,075 Bavarian university students' responses to 45 quiz items. This is the SPIEGEL quiz, not the OECD PISA survey."
+  },
+  {
+    "id": "plos-jalilibal-multichannel-profile-control",
+    "title": "Phase II monitoring of process variability in multichannel profiles",
+    "authors": "Zahra Jalilibal, Amirhossein Amiri, Orod Ahmadi",
+    "year": 2025,
+    "citations": 0,
+    "dataset": "Tonnage sensor profiles from a multi-operation forging process",
+    "datasetUrl": "https://journals.plos.org/plosone/article/file?type=supplementary&id=info:doi/10.1371/journal.pone.0337707.s002",
+    "paperUrl": "https://doi.org/10.1371/journal.pone.0337707",
+    "access": "open",
+    "formats": [
+      "CSV",
+      "ZIP"
+    ],
+    "properties": [
+      "supplementary-data",
+      "functional-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "statistical process control",
+      "high-dimensional statistics",
+      "functional data analysis",
+      "dimension reduction"
+    ],
+    "bestFor": "Assessing Phase II covariance-shift control charts built from multichannel functional principal components.",
+    "note": "Downloaded the publisher's S1 Data ZIP. It contains C1Nr.csv through C4Nr.csv and C1F4r.csv through C4F4r.csv; the included readme identifies four sensors and 151 in-control versus 69 fault profiles."
   }
 ]
