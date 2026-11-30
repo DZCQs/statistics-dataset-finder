@@ -89672,5 +89672,680 @@
     ],
     "bestFor": "Assessing Phase II covariance-shift control charts built from multichannel functional principal components.",
     "note": "Downloaded the publisher's S1 Data ZIP. It contains C1Nr.csv through C4Nr.csv and C1F4r.csv through C4F4r.csv; the included readme identifies four sensors and 151 in-control versus 69 fault profiles."
+  },
+  {
+    "id": "sdata-green-gsdr-idf",
+    "title": "Global Intensity-Duration-Frequency curves based on observed sub-daily rainfall (GSDR-IDF)",
+    "authors": "Amy C. Green, Selma B. Guerreiro, Hayley J. Fowler",
+    "year": 2026,
+    "citations": 3,
+    "dataset": "GSDR-IDF station-level rainfall intensity-duration-frequency curves and return levels",
+    "datasetUrl": "https://doi.org/10.5281/zenodo.18152624",
+    "paperUrl": "https://doi.org/10.1038/s41597-026-06858-4",
+    "access": "open-link",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "new-dataset",
+      "spatial-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "extreme value analysis"
+    ],
+    "bestFor": "Comparing published single-gauge and regional-frequency rainfall return levels across durations and locations.",
+    "note": "The article identifies this exact Zenodo release and documents station-level CSV results and metadata. The archive inventory was visible, but the automated file download was blocked. The link does not promise access to all original gauge observations."
+  },
+  {
+    "id": "jhydrol-antoniadou-dmi-rainfall-spde",
+    "title": "A Bayesian spatial framework for modeling sub-hourly to daily extreme precipitation in Denmark using SPDE with INLA",
+    "authors": "Nafsika Antoniadou, Jonas W. Pedersen, Anders Stockmarr, Hjalte Jomo Danielsen Sørup, Torben Schmith, Peter Steen Mikkelsen",
+    "year": 2026,
+    "citations": 2,
+    "dataset": "Danish Meteorological Institute station rainfall observations",
+    "datasetUrl": "https://www.dmi.dk/friedata/dokumentation/meteorological-observation-api",
+    "paperUrl": "https://doi.org/10.1016/j.jhydrol.2026.135428",
+    "access": "open",
+    "formats": [
+      "GeoJSON"
+    ],
+    "properties": [
+      "existing-dataset",
+      "spatial-data",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "spatial statistics",
+      "extreme value analysis",
+      "bayesian inference",
+      "multilevel modeling",
+      "bayesian hierarchical models"
+    ],
+    "bestFor": "Testing spatial peaks-over-threshold models and Bayesian return-level estimation across aggregation durations.",
+    "note": "The published data statement identifies DMI Open Data. Historical 10-minute and current hourly precipitation queries returned station observations. The separate SVK data used in the study are not shareable."
+  },
+  {
+    "id": "statistics-burbano-moreno-mexico-temperature-curves",
+    "title": "Robust prediction of curves with spatial correlation: a Bayesian methodology applied to climate data",
+    "authors": "Alvaro Alexander Burbano-Moreno, Oscar O. Melo, Luiz Koodi Hotta",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Mexico City 2023 station temperature curves and spatial coordinates",
+    "datasetUrl": "https://github.com/aaburbano/Robust-prediction-of-spatial-functional-data/tree/HEAD/RealData",
+    "paperUrl": "https://doi.org/10.1080/02331888.2026.2748878",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "spatial-data",
+      "functional-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "spatial statistics",
+      "high-dimensional statistics",
+      "functional data analysis",
+      "bayesian inference",
+      "multilevel modeling",
+      "bayesian hierarchical models"
+    ],
+    "bestFor": "Comparing Bayesian spatial prediction of temperature curves at held-out monitoring locations.",
+    "note": "Section 4 studies 25 Mexico City stations. TMP2023_Day.RData returned compressed data bytes; the same archive supplies coordinate files."
+  },
+  {
+    "id": "jabes-lin-schwartzman-na-cordex",
+    "title": "Spatio–Temporal Modeling and Spatial Inference Using NA-CORDEX Climate Data",
+    "authors": "Wenyi Lin, Armin Schwartzman",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "NA-CORDEX historical CanRCM4/CanESM2 monthly precipitation grid",
+    "datasetUrl": "https://github.com/wendylin23/Spatial-temporal-modeling-and-testing-of-climate-data/tree/HEAD/Data/climate_data/pr",
+    "paperUrl": "https://doi.org/10.1007/s13253-025-00676-8",
+    "access": "open",
+    "formats": [
+      "NetCDF"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "spatial-data",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "spatial statistics",
+      "time series analysis",
+      "spatio-temporal models"
+    ],
+    "bestFor": "Fitting regional climate time-series models and studying spatial uncertainty in trend exceedance regions.",
+    "note": "Section 2 identifies the model pair and grid. The replication file returned a NetCDF header identifying the historical monthly precipitation grid; the paper uses additional temperature and future-scenario data not supplied by this file."
+  },
+  {
+    "id": "jcgs-song-datta-fast-variational-bayes-bcef",
+    "title": "Fast Variational Bayes for Large Spatial Data",
+    "authors": "Jiafang Song, Abhirup Datta",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Bonanza Creek Experimental Forest airborne LiDAR canopy heights and Landsat tree cover",
+    "datasetUrl": "https://cran.r-project.org/web/packages/spNNGP/refman/spNNGP.html#BCEF",
+    "paperUrl": "https://doi.org/10.1080/10618600.2026.2678345",
+    "access": "open",
+    "formats": [
+      "R package data"
+    ],
+    "properties": [
+      "existing-dataset",
+      "package-data",
+      "spatial-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "spatial statistics",
+      "bayesian inference",
+      "variational inference"
+    ],
+    "bestFor": "Comparing variational and sampling-based Bayesian inference for large nearest-neighbor Gaussian-process regressions.",
+    "note": "The article names spNNGP::BCEF and links the spVarBayes-paper analysis scripts separately. CRAN documents 188,717 observations with a prediction holdout indicator, and the public package data file returned compressed data bytes."
+  },
+  {
+    "id": "ba-pan-predictive-stacking-breeding-bird-survey",
+    "title": "Bayesian Inference for Spatial-Temporal Non-Gaussian Data Using Predictive Stacking",
+    "authors": "Soumyakanti Pan, Lu Zhang, Jonathan R. Bradley, Sudipto Banerjee",
+    "year": 2026,
+    "citations": 6,
+    "dataset": "Analyzed North American Breeding Bird Survey count subset, 2010-2019",
+    "datasetUrl": "https://github.com/SPan-18/stvcGLMstack/blob/HEAD/data/BBS10-19.csv",
+    "paperUrl": "https://doi.org/10.1214/25-ba1582",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "spatial-data",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "spatial statistics",
+      "time series analysis",
+      "spatio-temporal models",
+      "bayesian inference"
+    ],
+    "bestFor": "Fitting Bayesian spatial-temporal count regressions with predictive stacking.",
+    "note": "The paper links the author repository and the source USGS release (10.5066/P97WAZE5). BBS10-19.csv returned route, coordinate, and bird count columns."
+  },
+  {
+    "id": "jasa-zhong-precipitation-extents",
+    "title": "Spatial Modeling and Future Projection of Extreme Precipitation Extents",
+    "authors": "Peng Zhong, Manuela Brunner, Thomas Opitz, Raphaël Huser",
+    "year": 2025,
+    "citations": 12,
+    "dataset": "Prepared Mississippi and Danube basin rainfall, temperature covariates, and station geography",
+    "datasetUrl": "https://github.com/PangChung/ExtremePrecip/tree/HEAD/data",
+    "paperUrl": "https://doi.org/10.1080/01621459.2024.2408045",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "spatial-data",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "spatial statistics",
+      "extreme value analysis",
+      "distributional regression"
+    ],
+    "bestFor": "Analyzing rainfall tail dependence and the spatial extent of extremes with temperature-dependent models.",
+    "note": "The supplement paragraph links the author archive. precip.RData returned compressed data bytes; the README documents observed precipitation and temperature covariates separately from fitted outputs."
+  },
+  {
+    "id": "extremes-murphy-barltrop-nsge-returns",
+    "title": "Modelling non-stationary extremal dependence through a geometric approach",
+    "authors": "Callum J. R. Murphy-Barltrop, Jennifer L. Wadsworth, Miguel de Carvalho, Benjamin D. Youngman",
+    "year": 2026,
+    "citations": 2,
+    "dataset": "Stock-return pairs for Apple, Amazon, Google, Microsoft and Nvidia",
+    "datasetUrl": "https://github.com/callumbarltrop/NSGE",
+    "paperUrl": "https://doi.org/10.1007/s10687-026-00543-w",
+    "access": "open",
+    "formats": [
+      "RDS"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "extreme value analysis",
+      "time series analysis",
+      "quantile regression"
+    ],
+    "bestFor": "Estimating changes over time in upper- and lower-tail dependence between stock returns.",
+    "note": "The paper links the repository for Section 5. The Apple-Amazon ret_data.rds file returned compressed data bytes; the archive separates original and filtered returns, model estimates and simulations."
+  },
+  {
+    "id": "csda-farrell-conditional-extremes-danube",
+    "title": "Conditional extremes with graphical models",
+    "authors": "Aiden Farrell, Emma F. Eastoe, Clement Lee",
+    "year": 2027,
+    "citations": 1,
+    "dataset": "Danube river-flow bootstrap inputs and multivariate tail-dependence simulations",
+    "datasetUrl": "https://github.com/AidenFarrell/Graphical_Conditional_Extremes/tree/HEAD/Data",
+    "paperUrl": "https://doi.org/10.1016/j.csda.2026.108452",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "simulation-data",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "extreme value analysis",
+      "high-dimensional statistics",
+      "graphical models",
+      "resampling methods"
+    ],
+    "bestFor": "Comparing conditional extremes models with structured residual dependence on river-flow and simulated data.",
+    "note": "The institutional data statement names the author archive. Danube_Bootstrapped.RData returned compressed data bytes. This analysis file is not the raw gauge archive. Published online in 2026; assigned to a January 2027 volume."
+  },
+  {
+    "id": "extremes-bratkova-conditional-eva2025",
+    "title": "Estimating rare spatio-temporal precipitation events with conditional extremes",
+    "authors": "Kristina Bratkova, Kajal Dodhia, Aiden Farrell, Wanchen Yue, Matthew Speers",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "EVA 2025 Data Challenge: four daily CESM2-LENS2 precipitation simulations on a 5-by-5 grid",
+    "datasetUrl": "https://eva2025.unc.edu/data-challenge/",
+    "paperUrl": "https://doi.org/10.1007/s10687-026-00548-5",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "existing-dataset",
+      "spatial-data",
+      "time-series-data",
+      "simulation-data",
+      "benchmark",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "extreme value analysis",
+      "spatial statistics",
+      "time series analysis",
+      "spatio-temporal models"
+    ],
+    "bestFor": "Modeling rare spatio-temporal exceedances using conditional extremes and vine-copula residuals.",
+    "note": "The UNC organizers link a public archive listing run1.RData through run4.RData and the challenge description. A ranged download returned compressed data bytes. The archive is the four-run participant data, not the complete ensemble used for scoring. The authors offer their analysis code on request."
+  },
+  {
+    "id": "extremes-guryev-block-quantiles-eva2025",
+    "title": "Univariate modelling of multivariate precipitation extremes using the block quantiles method",
+    "authors": "Ruslan Guryev, Valentin Kuzmenko, Stepan Platinskii, Idar Saralpov, Igor Rodionov",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "EVA 2025 Data Challenge: four daily CESM2-LENS2 precipitation simulations on a 5-by-5 grid",
+    "datasetUrl": "https://eva2025.unc.edu/data-challenge/",
+    "paperUrl": "https://doi.org/10.1007/s10687-026-00549-4",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "existing-dataset",
+      "spatial-data",
+      "time-series-data",
+      "simulation-data",
+      "benchmark",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "extreme value analysis"
+    ],
+    "bestFor": "Using block quantiles and order statistics to estimate exceedance rates in a multivariate grid.",
+    "note": "The UNC organizers link a public archive listing run1.RData through run4.RData and the challenge description. A ranged download returned compressed data bytes. The archive is the four-run participant data, not the complete ensemble used for scoring. The journal explicitly cites the UNC dataset page."
+  },
+  {
+    "id": "extremes-boulin-minimum-distance-eva2025",
+    "title": "Extrapolating into the extremes with minimum distance estimation",
+    "authors": "Alexis Boulin, Erik Haufs",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "EVA 2025 Data Challenge: four daily CESM2-LENS2 precipitation simulations on a 5-by-5 grid",
+    "datasetUrl": "https://eva2025.unc.edu/data-challenge/",
+    "paperUrl": "https://doi.org/10.1007/s10687-026-00551-w",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "existing-dataset",
+      "spatial-data",
+      "time-series-data",
+      "simulation-data",
+      "benchmark",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "extreme value analysis"
+    ],
+    "bestFor": "Comparing minimum-distance estimators for generalized Pareto tail extrapolation.",
+    "note": "The UNC organizers link a public archive listing run1.RData through run4.RData and the challenge description. A ranged download returned compressed data bytes. The archive is the four-run participant data, not the complete ensemble used for scoring. The paper directs requests to the organizers; their public challenge listing exposes the four input files."
+  },
+  {
+    "id": "jecol-flint-hkk-forestgeo-point-process",
+    "title": "Spatial pattern reveals process in a species-rich seasonal tropical forest: Insights from a multi-type point process model",
+    "authors": "Ian Flint, Patrick J. Baker, Sarayudh Bunyavejchewin, Peter A. Vesk",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Mapped stem censuses from the 50-hectare Huai Kha Khaeng Forest Dynamics Plot",
+    "datasetUrl": "https://forestgeo.si.edu/explore-data/huai-kha-khaeng-termsconditionsrequest-forms",
+    "paperUrl": "https://doi.org/10.1111/1365-2745.70359",
+    "access": "request",
+    "formats": [
+      "tabular data"
+    ],
+    "properties": [
+      "existing-dataset",
+      "spatial-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "spatial statistics"
+    ],
+    "bestFor": "Fitting multi-type spatial point-process models for interactions between mapped trees.",
+    "note": "The journal names the exact ForestGEO plot and the principal investigator approval process. ForestGEO documents the dataset and site-specific request procedure. The analysis code deposit does not make the censuses open."
+  },
+  {
+    "id": "jss-mazza-flexcwm-students",
+    "title": "flexCWM: A Flexible Framework for Cluster-Weighted Models",
+    "authors": "Angelo Mazza, Antonio Punzo, Salvatore Ingrassia",
+    "year": 2018,
+    "citations": 34,
+    "dataset": "Catania students: weight, height, father's height, and gender",
+    "datasetUrl": "https://github.com/cran/flexCWM/blob/master/data/students.RData",
+    "paperUrl": "https://doi.org/10.18637/jss.v086.i02",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "mixture models",
+      "clustering"
+    ],
+    "bestFor": "Fitting cluster-weighted regression mixtures that model covariates jointly with the response.",
+    "note": "The CRAN package documents 270 University of Catania students in students.RData. The worked example regresses weight on the student's and father's heights while estimating clusters. JSS links the separate example code."
+  },
+  {
+    "id": "jss-berge-hdclassif-crabs",
+    "title": "HDclassif: An R Package for Model-Based Clustering and Discriminant Analysis of High-Dimensional Data",
+    "authors": "Laurent Bergé, Charles Bouveyron, Stéphane Girard",
+    "year": 2012,
+    "citations": 67,
+    "dataset": "Morphological measurements for 200 Western Australian rock crabs",
+    "datasetUrl": "https://github.com/cran/HDclassif/blob/master/data/Crabs.rda",
+    "paperUrl": "https://doi.org/10.18637/jss.v046.i06",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "clustering",
+      "mixture models",
+      "high-dimensional statistics",
+      "dimension reduction"
+    ],
+    "bestFor": "Demonstrating model-based clustering with Gaussian mixtures and group-specific subspaces on measurements with known group labels.",
+    "note": "Crabs.rda contains five morphological features by sex and colour form. CRAN documents the crab data as a worked clustering demonstration. The crab example is low-dimensional; high dimensionality refers to the method, not this file."
+  },
+  {
+    "id": "anzjs-tsagris-projected-cauchy-turtles",
+    "title": "Circular and spherical projected Cauchy distributions: A novel framework for directional data modelling",
+    "authors": "Michail Tsagris, Omar Alzeley",
+    "year": 2025,
+    "citations": 6,
+    "dataset": "Movement directions in degrees for 76 turtles after treatment",
+    "datasetUrl": "https://github.com/cran/circular/blob/master/data/fisherB3.rda",
+    "paperUrl": "https://doi.org/10.1111/anzs.12434",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "directional statistics",
+      "density estimation"
+    ],
+    "bestFor": "Estimating a multimodal circular density and comparing generalised projected Cauchy fits to simpler circular models.",
+    "note": "The authors' Section 5.1 names circular::fisherB3 (or its circular-class equivalent fisherB3c) and uses it in Table 7 and Figure 4. The link supplies this example, not all empirical inputs in the paper."
+  },
+  {
+    "id": "jcgs-boileau-cvcovest-allen",
+    "title": "Cross-Validated Loss-Based Covariance Matrix Estimator Selection in High Dimensions",
+    "authors": "Philippe Boileau, Nima S. Hejazi, Mark J. van der Laan, Sandrine Dudoit",
+    "year": 2023,
+    "citations": 6,
+    "dataset": "Processed Allen mouse visual-cortex single-cell transcriptomic input for covariance estimation",
+    "datasetUrl": "https://github.com/PhilBoileau/pub_cvCovEst/blob/master/analysis/allen-example/results/preprocess_data.rds",
+    "paperUrl": "https://doi.org/10.1080/10618600.2022.2110883",
+    "access": "open",
+    "formats": [
+      "RDS"
+    ],
+    "properties": [
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "high-dimensional statistics",
+      "dimension reduction"
+    ],
+    "bestFor": "Comparing shrinkage, thresholding, and factor-based covariance estimators by cross-validation and inspecting covariance eigenspaces.",
+    "note": "The author archive supplies the 31,497,863-byte Allen preprocess_data.rds used by the 1,000-highly-variable-gene workflow. It is an intermediate input, distinct from the saved fitted estimates in the same directory."
+  },
+  {
+    "id": "biom-fiksel-compositional-regression-education",
+    "title": "A Transformation-Free Linear Regression for Compositional Outcomes and Predictors",
+    "authors": "Jacob Fiksel, Scott Zeger, Abhirup Datta",
+    "year": 2022,
+    "citations": 19,
+    "dataset": "Mother and father education-level compositions for 31 European countries",
+    "datasetUrl": "https://github.com/cran/robCompositions/blob/master/data/educFM.rda",
+    "paperUrl": "https://doi.org/10.1111/biom.13465",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "compositional data analysis",
+      "resampling methods"
+    ],
+    "bestFor": "Fitting a simplex-to-simplex regression without log ratios and using a permutation test for dependence between paired compositions.",
+    "note": "Section 7.1 and the authors' educFMAnalysis.R identify robCompositions::educFM. The inputs are low, medium, and high education shares for mothers and fathers. The link does not provide the paper's separate white-cell example."
+  },
+  {
+    "id": "demo-tepegjozova-nonparametric-vines-concrete",
+    "title": "Nonparametric C- and D-vine-based quantile regression",
+    "authors": "Marija Tepegjozova, Jing Zhou, Gerda Claeskens, Claudia Czado",
+    "year": 2022,
+    "citations": 21,
+    "dataset": "Concrete compressive strength, mixture ingredients, and curing age",
+    "datasetUrl": "https://archive.ics.uci.edu/dataset/165/concrete+compressive+strength",
+    "paperUrl": "https://doi.org/10.1515/demo-2022-0100",
+    "access": "open",
+    "formats": [
+      "XLS",
+      "ZIP"
+    ],
+    "properties": [
+      "tabular-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "quantile regression",
+      "variable selection",
+      "high-dimensional statistics"
+    ],
+    "bestFor": "Comparing forward selection strategies for optional conditioning variables and estimating nonlinear conditional quantiles with nonparametric vine copulas.",
+    "note": "Section 6.1 links the 1,030-observation UCI concrete study. The download contains Concrete_Data.xls. The concrete workbook has eight predictors; Section 6.2 uses the separate riboflavin data in hdi for the high-dimensional case."
+  },
+  {
+    "id": "arxiv-schallhorn-discrete-vine-bike-sharing",
+    "title": "D-vine quantile regression with discrete variables",
+    "authors": "Niklas Schallhorn, Daniel Kraus, Thomas Nagler, Claudia Czado",
+    "year": 2017,
+    "citations": 39,
+    "dataset": "Daily Capital Bikeshare rental counts with weather, calendar, and season variables",
+    "datasetUrl": "https://github.com/tnagler/vinereg/blob/master/vignettes/day.csv",
+    "paperUrl": "https://arxiv.org/abs/1705.08310",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "code",
+      "tabular-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "quantile regression",
+      "distributional regression"
+    ],
+    "bestFor": "Estimating conditional quantiles with D-vines when the response is a count and covariates mix discrete and continuous variables.",
+    "note": "Section 5 names the UCI Bike Sharing data, and the authors' vinereg replication vignette reads the bundled day.csv. The CSV holds the daily source; the paper applies its own exclusions and selected predictors."
+  },
+  {
+    "id": "adac-murphy-moeclust-co2",
+    "title": "Gaussian parsimonious clustering models with covariates and a noise component",
+    "authors": "Keefe Murphy, Thomas Brendan Murphy",
+    "year": 2020,
+    "citations": 53,
+    "dataset": "Carbon dioxide emissions and gross national product for 28 countries",
+    "datasetUrl": "https://github.com/cran/MoEClust/blob/master/data/CO2data.rda",
+    "paperUrl": "https://doi.org/10.1007/s11634-019-00373-8",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "mixture models",
+      "clustering"
+    ],
+    "bestFor": "Comparing whether a covariate belongs in component regressions, mixture weights, both, or neither in a Gaussian mixture of experts.",
+    "note": "The paper's country example and Figure 6 use CO2 emissions and GNP. The author vignette fits this example from MoEClust::CO2data; the exact packaged R data file is linked."
+  },
+  {
+    "id": "csda-chang-joe-vine-regression-abalone",
+    "title": "Prediction based on conditional distributions of vine copulas",
+    "authors": "Bo Chang, Harry Joe",
+    "year": 2019,
+    "citations": 47,
+    "dataset": "Abalone shell ring counts and physical measurements for 4,177 specimens",
+    "datasetUrl": "https://archive.ics.uci.edu/dataset/1/abalone",
+    "paperUrl": "https://doi.org/10.1016/j.csda.2019.04.015",
+    "access": "open",
+    "formats": [
+      "CSV",
+      "ZIP"
+    ],
+    "properties": [
+      "tabular-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "distributional regression",
+      "quantile regression"
+    ],
+    "bestFor": "Predicting ordinal shell ring counts using conditional distributions from regular vine copulas with mixed predictor types.",
+    "note": "The empirical section names the UCI Abalone series and all 4,177 upstream cases. The official archive contains abalone.data, a headerless comma-separated file, and abalone.names."
+  },
+  {
+    "id": "demo-nagler-vine-density-magic",
+    "title": "Nonparametric estimation of simplified vine copula models: comparison of methods",
+    "authors": "Thomas Nagler, Christian Schellhase, Claudia Czado",
+    "year": 2017,
+    "citations": 50,
+    "dataset": "MAGIC Gamma Telescope simulated air-shower event features",
+    "datasetUrl": "https://doi.org/10.24432/C52C8B",
+    "paperUrl": "https://doi.org/10.1515/demo-2017-0007",
+    "access": "open",
+    "formats": [
+      "CSV",
+      "ZIP"
+    ],
+    "properties": [
+      "simulation-data",
+      "existing-dataset",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "density estimation"
+    ],
+    "bestFor": "Comparing nonparametric pair-copula density estimators on continuous event measurements.",
+    "note": "Section 6 uses a 2,000-event subset. UCI identifies the upstream event features as Monte Carlo data; its public ZIP contains magic04.data and magic04.names, not the article-specific subset."
+  },
+  {
+    "id": "statcomp-tsagris-spherical-cauchy-wireless",
+    "title": "Directional data analysis: spherical Cauchy or Poisson kernel-based distribution?",
+    "authors": "Michail Tsagris, Panagiotis Papastamoulis, Shogo Kato",
+    "year": 2025,
+    "citations": 3,
+    "dataset": "UCI Wireless Indoor Localization signal-strength measurements",
+    "datasetUrl": "https://doi.org/10.24432/C51880",
+    "paperUrl": "https://doi.org/10.1007/s11222-025-10583-0",
+    "access": "open",
+    "formats": [
+      "TXT",
+      "ZIP"
+    ],
+    "properties": [
+      "existing-dataset",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "directional statistics",
+      "mixture models",
+      "clustering"
+    ],
+    "bestFor": "Comparing spherical mixture models after transforming multivariate readings into directional observations.",
+    "note": "The article names the UCI dataset for its wireless clustering application, distinct from the geological example. The public ZIP contains wifi_localization.txt; the original input is not yet transformed to unit vectors."
   }
 ]

@@ -1197,7 +1197,42 @@ export const LABEL_REGISTRY = [
   }
 ];
 
-export const LABEL_CANDIDATES = [];
+export const LABEL_CANDIDATES = [
+  {
+    name: "copula models",
+    proposedLevel: "mid",
+    proposedParents: [],
+    status: "watch",
+    definition: "Datasets for estimating multivariate dependence separately from marginal distributions using copulas, including Gaussian, Archimedean, and pair-copula models.",
+    currentEvidence: [
+      {
+        paperId: "demo-tepegjozova-nonparametric-vines-concrete",
+        reason: "Concrete composition and strength data support nonparametric C- and D-vine estimates of conditional quantiles."
+      },
+      {
+        paperId: "arxiv-schallhorn-discrete-vine-bike-sharing",
+        reason: "Daily bike-share counts support D-vine quantile inference with a discrete response and mixed predictor types."
+      },
+      {
+        paperId: "csda-chang-joe-vine-regression-abalone",
+        reason: "Abalone measurements support fitted regular vine conditional distributions for ordinal ring counts."
+      },
+      {
+        paperId: "demo-nagler-vine-density-magic",
+        reason: "Simulated telescope event features support direct nonparametric estimation of vine copula densities outside a regression setting."
+      },
+      {
+        paperId: "extremes-bratkova-conditional-eva2025",
+        reason: "The simulated precipitation grid supports estimation of spatial residual dependence using vine copulas in a conditional extremes model."
+      }
+    ],
+    admitWhen: [
+      "verify dataset-bearing examples where non-vine copulas are central, so the proposed label is broader than vine regression",
+      "check that the label retrieves dependence-modeling examples beyond existing quantile regression and extreme value analysis filters"
+    ],
+    evidenceTerms: ["copula models", "copula dependence", "Gaussian copula", "Archimedean copula", "vine copula", "D-vine", "C-vine", "pair-copula"]
+  }
+];
 
 export const LABEL_RULES = {
   minLabelsPerPaper: 3,
