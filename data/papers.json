@@ -69272,7 +69272,7 @@
     ],
     "topics": [],
     "bestFor": "Modeling multivariate dependence with elliptical and Archimedean copulas, fitting copula models, and studying tail or cross-market dependence.",
-    "note": "Verified from the official JSS page and current CRAN manual, which documents gasoil, loss, uranium, and other bundled examples. No current official label captures copula dependence cleanly, so the record is intentionally left for label review rather than assigned a misleading topic."
+    "note": "The JSS page and current CRAN manual document paper example code and bundled datasets. This row remains in label review until the exact paper-to-data example is confirmed."
   },
   {
     "id": "jss-systemfit-simultaneous-equations",
@@ -73902,12 +73902,12 @@
       "network-data",
       "code",
       "auto-discovered",
-      "needs-review",
-      "needs-label-review"
+      "needs-review"
     ],
     "topics": [
       "high-dimensional statistics",
-      "graphical models"
+      "graphical models",
+      "copula models"
     ],
     "bestFor": "Benchmarking sparse copula graphical-model recovery against known graph structures and an empirical financial network.",
     "note": "Verified from the journal DOI and seven-file Harvard Dataverse archive. The resource includes simulations, the real application, and ground-truth network structures."
@@ -74638,12 +74638,12 @@
       "package-data",
       "code",
       "auto-discovered",
-      "needs-review",
-      "needs-label-review"
+      "needs-review"
     ],
     "topics": [
       "missing data",
-      "multiple imputation"
+      "multiple imputation",
+      "copula models"
     ],
     "bestFor": "Testing Gaussian-copula imputation for mixed continuous, ordinal, and categorical variables with uncertainty quantification.",
     "note": "Verified from the Journal of Statistical Software article and its first-party package and replication links."
@@ -77921,7 +77921,7 @@
       "bayesian hierarchical models",
       "bayesian inference",
       "multilevel modeling",
-      "probabilistic programming"
+      "copula models"
     ],
     "bestFor": "Reproducing Bayesian copula models for paired sensitivity and specificity evidence.",
     "note": "Verified from the 473-line JSS script; it fits multiple copulas and a Stan bivariate random-effects model with WAIC and diagnostics."
@@ -82644,7 +82644,8 @@
       "needs-review"
     ],
     "topics": [
-      "spatial statistics"
+      "spatial statistics",
+      "copula models"
     ],
     "bestFor": "Modeling and kriging spatial counts with non-Gaussian margins and copula dependence.",
     "note": "Verified from the official Journal of Statistical Software page; it directly provides r replication code."
@@ -84375,13 +84376,13 @@
     "properties": [
       "replication-data",
       "code",
-      "needs-label-review",
       "auto-discovered",
       "needs-review"
     ],
     "topics": [
       "density estimation",
-      "resampling methods"
+      "resampling methods",
+      "copula models"
     ],
     "bestFor": "Evaluating kernel estimators of bivariate copula densities and resampling from fitted dependence structures.",
     "note": "Verified from the official JSS page, which exposes two accessible R replication-code downloads for the paper."
@@ -86298,7 +86299,8 @@
     "topics": [
       "missing data",
       "bayesian inference",
-      "resampling methods"
+      "resampling methods",
+      "copula models"
     ],
     "bestFor": "Testing Gaussian copula imputation with Bayesian bootstrap marginals under several missingness rates.",
     "note": "The paper and open preprint identify the exact red-wine table and also use UCI Breast Cancer Wisconsin (Diagnostic). Both source archives returned ZIP bytes. The semiconductor data are not public."
@@ -89963,7 +89965,8 @@
       "extreme value analysis",
       "spatial statistics",
       "time series analysis",
-      "spatio-temporal models"
+      "spatio-temporal models",
+      "copula models"
     ],
     "bestFor": "Modeling rare spatio-temporal exceedances using conditional extremes and vine-copula residuals.",
     "note": "The UNC organizers link a public archive listing run1.RData through run4.RData and the challenge description. A ranged download returned compressed data bytes. The archive is the four-run participant data, not the complete ensemble used for scoring. The authors offer their analysis code on request."
@@ -90208,7 +90211,8 @@
     "topics": [
       "quantile regression",
       "variable selection",
-      "high-dimensional statistics"
+      "high-dimensional statistics",
+      "copula models"
     ],
     "bestFor": "Comparing forward selection strategies for optional conditioning variables and estimating nonlinear conditional quantiles with nonparametric vine copulas.",
     "note": "Section 6.1 links the 1,030-observation UCI concrete study. The download contains Concrete_Data.xls. The concrete workbook has eight predictors; Section 6.2 uses the separate riboflavin data in hdi for the high-dimensional case."
@@ -90230,12 +90234,12 @@
       "code",
       "tabular-data",
       "auto-discovered",
-      "needs-review",
-      "needs-label-review"
+      "needs-review"
     ],
     "topics": [
       "quantile regression",
-      "distributional regression"
+      "distributional regression",
+      "copula models"
     ],
     "bestFor": "Estimating conditional quantiles with D-vines when the response is a count and covariates mix discrete and continuous variables.",
     "note": "Section 5 names the UCI Bike Sharing data, and the authors' vinereg replication vignette reads the bundled day.csv. The CSV holds the daily source; the paper applies its own exclusions and selected predictors."
@@ -90284,12 +90288,12 @@
     "properties": [
       "tabular-data",
       "auto-discovered",
-      "needs-review",
-      "needs-label-review"
+      "needs-review"
     ],
     "topics": [
       "distributional regression",
-      "quantile regression"
+      "quantile regression",
+      "copula models"
     ],
     "bestFor": "Predicting ordinal shell ring counts using conditional distributions from regular vine copulas with mixed predictor types.",
     "note": "The empirical section names the UCI Abalone series and all 4,177 upstream cases. The official archive contains abalone.data, a headerless comma-separated file, and abalone.names."
@@ -90316,7 +90320,8 @@
       "needs-label-review"
     ],
     "topics": [
-      "density estimation"
+      "density estimation",
+      "copula models"
     ],
     "bestFor": "Comparing nonparametric pair-copula density estimators on continuous event measurements.",
     "note": "Section 6 uses a 2,000-event subset. UCI identifies the upstream event features as Monte Carlo data; its public ZIP contains magic04.data and magic04.names, not the article-specific subset."
@@ -90347,5 +90352,686 @@
     ],
     "bestFor": "Comparing spherical mixture models after transforming multivariate readings into directional observations.",
     "note": "The article names the UCI dataset for its wireless clustering application, distinct from the geological example. The public ZIP contains wifi_localization.txt; the original input is not yet transformed to unit vectors."
+  },
+  {
+    "id": "jae-brown-butts-westerlund-direct-indirect-markups",
+    "title": "Direct and Indirect Treatment Effects With Time-Varying Covariates",
+    "authors": "Nicholas L. Brown, Kyle Butts, Joakim Westerlund",
+    "year": 2026,
+    "citations": 1,
+    "dataset": "China industry markup and productivity panel for WTO entry analysis",
+    "datasetUrl": "https://doi.org/10.15456/jae.2026082.1708825718",
+    "paperUrl": "https://doi.org/10.1002/jae.70055",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "Stata data"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "causal inference",
+      "treatment effect estimation",
+      "quasi-experimental designs",
+      "difference-in-differences",
+      "causal mediation analysis"
+    ],
+    "bestFor": "Estimating direct and mediated policy effects in short panels with interactive fixed effects.",
+    "note": "The ZBW ZIP contains data/raw/AEJ_ind_DID_3-digit.dta from the trade-liberalization replication. The README ties it to the industry markup analysis and separates simulation results."
+  },
+  {
+    "id": "jae-pan-marginal-treatment-effects-head-start",
+    "title": "Marginal Treatment Effects in the Absence of Instrumental Variables",
+    "authors": "Zhewen Pan, Zhengxin Wang, Junsen Zhang, Yahong Zhou",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "NLSY79 Head Start education-analysis extract",
+    "datasetUrl": "https://doi.org/10.15456/jae.2026048.1556428144",
+    "paperUrl": "https://doi.org/10.1002/jae.70052",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "Stata data"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "causal inference",
+      "treatment effect estimation",
+      "heterogeneous treatment effects"
+    ],
+    "bestFor": "Estimating how treatment effects vary with selection without an excluded instrument.",
+    "note": "ZBW documents NLSY79_analysis_ed.dta as the empirical input reused from De Haan and Leuven. The downloaded ZIP includes that file and a separate simulation script."
+  },
+  {
+    "id": "jae-carriero-macro-quantile-specifications",
+    "title": "Specification Choices in Quantile Regression for Empirical Macroeconomics",
+    "authors": "Andrea Carriero, Todd E. Clark, Massimiliano Marcellino",
+    "year": 2025,
+    "citations": 5,
+    "dataset": "Macroeconomic series and prepared GDP, inflation, and unemployment quantile-forecast inputs",
+    "datasetUrl": "https://doi.org/10.15456/jae.2024282.1843663616",
+    "paperUrl": "https://doi.org/10.1002/jae.3099",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "XLSX",
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "time series forecasting",
+      "probabilistic time series forecasting",
+      "quantile regression",
+      "high-dimensional statistics",
+      "variable selection"
+    ],
+    "bestFor": "Comparing variables, regularization, and lags in macroeconomic quantile and distribution forecasts.",
+    "note": "The downloaded journal archive contains data/currentdata.xlsx and multiple horizon-specific input CSVs. The paper uses quantile scores and quantile-weighted CRPS for evaluation."
+  },
+  {
+    "id": "jae-wei-factor-quantile-synthetic-news",
+    "title": "Factor-Based Quantile Forecasting With Textual Data",
+    "authors": "Jie Wei, Luiz Renato Lima, Lucas Lúcio Godeiro",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Dated synthetic USD/CAD financial news for a quantile-forecast stress test",
+    "datasetUrl": "https://doi.org/10.15456/jae.2026033.2340557504",
+    "paperUrl": "https://doi.org/10.1002/jae.70047",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "PDF"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "simulation-data",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "time series forecasting",
+      "quantile regression",
+      "high-dimensional statistics",
+      "dimension reduction"
+    ],
+    "bestFor": "Testing how synthetic news affects factor-based exchange-rate quantile forecasts.",
+    "note": "The author ZIP contains dated synthetic-news PDFs for the stress test. It is not a download of the underlying historical Reuters articles or all exchange-rate inputs."
+  },
+  {
+    "id": "jae-christelis-messina-pisa-selection-bounds",
+    "title": "Partial Identification of Population Average and Quantile Treatment Effects in Observational Data Under Sample Selection",
+    "authors": "Dimitris Christelis, Julián Messina",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Brazil PISA 2015 and PNAD in-school and out-of-school samples",
+    "datasetUrl": "https://doi.org/10.15456/jae.2026235.1756206415",
+    "paperUrl": "https://doi.org/10.1002/jae.70093",
+    "access": "open",
+    "formats": [
+      "Stata data"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "causal inference",
+      "treatment effect estimation",
+      "quantile regression",
+      "missing data",
+      "nonignorable missing data"
+    ],
+    "bestFor": "Bounding average and quantile treatment effects under nonrandom school attendance.",
+    "note": "ZBW lists original and processed PISA and PNAD files and the prepared attendance samples. In_School_Sample.dta returned a Stata release-118 header."
+  },
+  {
+    "id": "jae-korolev-semiparametric-engel-curves",
+    "title": "A Consistent Heteroskedasticity-Robust LM-Type Specification Test for Semiparametric Models",
+    "authors": "Ivan Korolev",
+    "year": 2026,
+    "citations": 1,
+    "dataset": "Sager environmental Engel curve household income and carbon consumption inputs",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/a-consistent-lm-type-specification-test-for-semiparametric-models-replication-data",
+    "paperUrl": "https://doi.org/10.1002/jae.70039",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "Stata data"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "existing-dataset",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "robust statistics"
+    ],
+    "bestFor": "Testing semiparametric regression specifications under heteroskedasticity.",
+    "note": "The journal replication README identifies the separate SAGER_EEC_DATA.dta in the Energy Economics supplement. Its public ZIP returned an archive header naming the exact file; the ZBW ZIP supplies the test scripts."
+  },
+  {
+    "id": "jae-okamoto-rd-local-external-validity",
+    "title": "Joint Inference for the Regression Discontinuity Effect and Its External Validity",
+    "authors": "Yuta Okamoto",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Regression discontinuity applications with scholarship eligibility and other cutoff examples",
+    "datasetUrl": "https://doi.org/10.15456/jae.2026111.0735130985",
+    "paperUrl": "https://doi.org/10.1002/jae.70063",
+    "access": "open-link",
+    "formats": [
+      "ZIP"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "causal inference",
+      "treatment effect estimation",
+      "quasi-experimental designs",
+      "regression discontinuity designs"
+    ],
+    "bestFor": "Checking local external validity through joint inference on a cutoff effect and its derivative.",
+    "note": "The paper explicitly links the ZBW archive for both applications, including Colombia Ser Pilo Paga in Section 4.1. The public ZIP returned bytes but its file list was not confirmed."
+  },
+  {
+    "id": "jae-ballinari-bearth-swiss-almp-calibration",
+    "title": "Improving the Finite Sample Estimation of Average Treatment Effects Using Double/Debiased Machine Learning With Propensity Score Calibration",
+    "authors": "Daniele Ballinari, Nora Bearth",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Swiss active labor-market program language course and employment observations",
+    "datasetUrl": "https://doi.org/10.15456/jae.2026094.0852649451",
+    "paperUrl": "https://doi.org/10.1002/jae.70057",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "CSV",
+      "Stata data"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "causal inference",
+      "treatment effect estimation",
+      "propensity score methods"
+    ],
+    "bestFor": "Comparing calibrated propensity scores for finite-sample average treatment effect estimation.",
+    "note": "Section 6 identifies the Swiss language course example. The downloaded ZIP contains 1203_ALMP_Data_E_v1.0.0.csv, the Stata copy, and the codebook."
+  },
+  {
+    "id": "jae-athey-triply-robust-panel-inputs",
+    "title": "Triply Robust Panel Estimators",
+    "authors": "Susan Athey, Guido Imbens, Zhaonan Qu, Davide Viviano",
+    "year": 2026,
+    "citations": 1,
+    "dataset": "Six economic panels used to parameterize causal simulations",
+    "datasetUrl": "https://doi.org/10.15456/jae.2026099.2216021072",
+    "paperUrl": "https://doi.org/10.1002/jae.70061",
+    "access": "open-link",
+    "formats": [
+      "ZIP"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "causal inference",
+      "treatment effect estimation",
+      "quasi-experimental designs",
+      "synthetic control methods",
+      "longitudinal data analysis",
+      "panel data methods"
+    ],
+    "bestFor": "Comparing panel causal estimators on simulation designs grounded in GDP, wages, and policy series.",
+    "note": "The repository README identifies six input datasets in the data subfolder, including PWT GDP and California Proposition 99. The public ZIP returned bytes; the full member list was not confirmed."
+  },
+  {
+    "id": "survgeophys-gobron-sea-level-trend-covariance",
+    "title": "A Unified Framework for Trend Uncertainty Assessment in Climate Data Records: Demonstration on Global Mean Sea Level",
+    "authors": "Kevin Gobron, Roland Hohensinn, Xavier Loizeau, Claire E. Bulgin, Christopher J. Merchant, Emma R. Woolliams, Maurice G. Cox, Wouter Dorigo, Thomas Howard, Mary Langsdale, Adam C. Povey, Michaël Ablain, Janusz Bogusz, Alexander Gruber, Anna Klos, Jonathan Mittaz",
+    "year": 2026,
+    "citations": 5,
+    "dataset": "Global mean sea-level altimetry series and error covariance matrix",
+    "datasetUrl": "https://doi.org/10.17882/58344",
+    "paperUrl": "https://doi.org/10.1007/s10712-025-09922-7",
+    "access": "open",
+    "formats": [
+      "NetCDF"
+    ],
+    "properties": [
+      "existing-dataset",
+      "time-series-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "measurement error models"
+    ],
+    "bestFor": "Propagating temporally correlated measurement uncertainty into estimated sea-level trends.",
+    "note": "The journal names this exact SEANOE release. The repository lists 60898.nc with a NetCDF MIME type; a ranged download returned its HDF5 header. The paper puts code at a separate Zenodo DOI."
+  },
+  {
+    "id": "essd-ablain-altimetry-error-covariance",
+    "title": "Uncertainty in satellite estimates of global mean sea-level changes, trend and acceleration",
+    "authors": "Michaël Ablain, Benoît Meyssignac, Lionel Zawadzki, Rémi Jugier, Aurélien Ribes, Giorgio Spada, Jerôme Benveniste, Anny Cazenave, Nicolas Picot",
+    "year": 2019,
+    "citations": 151,
+    "dataset": "Ten-day satellite altimetry global mean sea-level series and error covariance",
+    "datasetUrl": "https://doi.org/10.17882/58344",
+    "paperUrl": "https://doi.org/10.5194/essd-11-1189-2019",
+    "access": "open",
+    "formats": [
+      "NetCDF"
+    ],
+    "properties": [
+      "new-dataset",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "measurement error models"
+    ],
+    "bestFor": "Modeling drift, correlated noise, and instrument offsets in sea-level trend and acceleration estimation.",
+    "note": "This earlier paper constructs the error covariance reused by later studies. Its data statement points to the exact SEANOE record; a partial download returned the HDF5 header of 60898.nc."
+  },
+  {
+    "id": "cee-yamuza-mesocosm-carbon-deming",
+    "title": "Temperature-driven decline in recalcitrant dissolved organic carbon weakens coastal macrophyte’s blue carbon storage potential",
+    "authors": "Alba Yamuza-Magdaleno, Tomás Azcárate-García, Luis Gonzalo Egea, Xosé Antón Álvarez-Salgado, Hauke Reuter, Fernando Guillermo Brun, Pedro Beca-Carretero",
+    "year": 2026,
+    "citations": 2,
+    "dataset": "Mesocosm carbon-flux and respiration measurements under controlled temperatures",
+    "datasetUrl": "https://doi.org/10.5281/zenodo.18861550",
+    "paperUrl": "https://doi.org/10.1038/s43247-026-03417-y",
+    "access": "open-link",
+    "formats": [
+      "tabular data"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "new-dataset",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "measurement error models"
+    ],
+    "bestFor": "Applying Deming regression to carbon measurements with errors in both variables.",
+    "note": "The publisher names this exact release and the University of Cadiz lists it as open data supporting this study. Automated file requests were blocked; the archived file format was not independently confirmed."
+  },
+  {
+    "id": "joss-caldwell-simplyagree-ferritin",
+    "title": "SimplyAgree: An R package and jamovi Module for Simplifying Agreement and Reliability Analyses",
+    "authors": "Aaron R. Caldwell",
+    "year": 2022,
+    "citations": 160,
+    "dataset": "Repeated ferritin measurements from two assay methods",
+    "datasetUrl": "https://cran.r-project.org/web/packages/SimplyAgree/vignettes/Deming.html",
+    "paperUrl": "https://doi.org/10.21105/joss.04148",
+    "access": "open",
+    "formats": [
+      "R package data"
+    ],
+    "properties": [
+      "package-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "measurement error models"
+    ],
+    "bestFor": "Estimating measurement agreement using replicate observations and errors-in-variables regression.",
+    "note": "The package paper introduces agreement and reliability analyses. Its official Deming vignette names deming::ferritin; the public package mirror returned compressed ferritin.rda bytes. The link covers this worked example."
+  },
+  {
+    "id": "jss-kirkby-pymle-euro-dollar",
+    "title": "pymle: A Python Package for Maximum Likelihood Estimation and Simulation of Stochastic Differential Equations",
+    "authors": "Justin L. Kirkby, Dang H. Nguyen, Duy Nguyen, Nhu Nguyen",
+    "year": 2025,
+    "citations": 2,
+    "dataset": "Packaged daily EUR/USD exchange-rate series",
+    "datasetUrl": "https://github.com/jkirkby3/pymle/tree/HEAD/pymle/data",
+    "paperUrl": "https://doi.org/10.18637/jss.v113.i04",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "package-data",
+      "code",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "time series analysis"
+    ],
+    "bestFor": "Comparing likelihood approximations for diffusion models fitted to financial time series.",
+    "note": "The JSS paper uses load_FX_USD_EUR() in its exchange-rate fitting example. The author package contains FX_EUR_USD.csv alongside separate interest-rate and volatility series."
+  },
+  {
+    "id": "jbes-kolesar-plagborg-nonlinear-dynamic-shocks",
+    "title": "Dynamic Causal Effects in a Nonlinear World: the Good, the Bad, and the Ugly",
+    "authors": "Michal Kolesár, Mikkel Plagborg-Møller",
+    "year": 2025,
+    "citations": 15,
+    "dataset": "Prepared macroeconomic input workbooks for fiscal, monetary, tax and technology shocks",
+    "datasetUrl": "https://github.com/mikkelpm/nonlinear_dynamic_causal/tree/HEAD/data",
+    "paperUrl": "https://doi.org/10.1080/07350015.2025.2539478",
+    "access": "open",
+    "formats": [
+      "XLSX"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "causal inference",
+      "treatment effect estimation",
+      "time series analysis"
+    ],
+    "bestFor": "Studying the weights and interpretation of dynamic causal effects in nonlinear models and local projections.",
+    "note": "The author-linked reproduction project lists raw application workbooks, including homgovdat.xlsx and Monetarydat.xlsx. Separate workbook names identify the stored impulse-response outputs."
+  },
+  {
+    "id": "ecta-armstrong-robust-ebci-neighborhoods",
+    "title": "Robust Empirical Bayes Confidence Intervals",
+    "authors": "Timothy B. Armstrong, Michal Kolesár, Mikkel Plagborg-Møller",
+    "year": 2022,
+    "citations": 33,
+    "dataset": "Chetty-Hendren neighborhood-effect estimates for the empirical Bayes vignette",
+    "datasetUrl": "https://github.com/mikkelpm/ebci_matlab/blob/HEAD/vignette/cz.csv",
+    "paperUrl": "https://doi.org/10.3982/ecta18597",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "bayesian inference",
+      "robust statistics"
+    ],
+    "bestFor": "Constructing empirical Bayes intervals for small-area effect estimates under uncertain shrinkage bias.",
+    "note": "The article identifies the Chetty-Hendren neighborhood application. The linked MATLAB project bundles cz.csv and names Opportunity Insights as its source; the table contains estimates, not individual records."
+  },
+  {
+    "id": "qe-armstrong-kolesar-approximate-moments-auto",
+    "title": "Sensitivity analysis using approximate moment condition models",
+    "authors": "Timothy B. Armstrong, Michal Kolesár",
+    "year": 2021,
+    "citations": 39,
+    "dataset": "Prepared BLP automobile-demand inputs and related market data",
+    "datasetUrl": "https://github.com/kolesarm/GMMSensitivity/tree/HEAD/data-raw/ags/data",
+    "paperUrl": "https://doi.org/10.3982/qe1609",
+    "access": "open",
+    "formats": [
+      "CSV",
+      "matlab data"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "causal inference",
+      "treatment effect estimation",
+      "quasi-experimental designs",
+      "instrumental variables",
+      "robust statistics"
+    ],
+    "bestFor": "Computing misspecification-sensitive intervals for a GMM model of differentiated-product demand.",
+    "note": "The paper cites the Andrews-Gentzkow-Shapiro archive for its automobile-demand application. The author project includes the underlying blp_1999_data.csv and income inputs, separately from estimated objects."
+  },
+  {
+    "id": "jae-barigozzi-ea-md-qd",
+    "title": "Large Datasets for the Euro Area and Its Member Countries and the Dynamic Effects of the Common Monetary Policy",
+    "authors": "Matteo Barigozzi, Claudio Lissona, Lorenzo Tonni",
+    "year": 2026,
+    "citations": 1,
+    "dataset": "EA-MD-QD monthly and quarterly euro-area macroeconomic series",
+    "datasetUrl": "https://doi.org/10.15456/jae.2026182.1944159281",
+    "paperUrl": "https://doi.org/10.1002/jae.70083",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "XLSX"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "new-dataset",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "high-dimensional statistics",
+      "dimension reduction"
+    ],
+    "bestFor": "Estimating macroeconomic factors and comparing country responses to monetary policy shocks.",
+    "note": "The journal links the ZBW record. Its downloaded ZIP contains country and area workbooks including EAdataM.xlsx, plus separately named model outputs. The authors also document vintage spreadsheets on Zenodo."
+  },
+  {
+    "id": "jss-niehaus-bizicount-terror",
+    "title": "bizicount: Bivariate Zero-Inflated Count Copula Regression Using R",
+    "authors": "John M. Niehaus, Lin Zhu, Scott J. Cook, Mikyoung Jun",
+    "year": 2024,
+    "citations": 3,
+    "dataset": "bizicount::terror, the prepared 312-row Nigeria 2014 paired count and grid-cell covariate table",
+    "datasetUrl": "https://search.r-project.org/CRAN/refmans/bizicount/html/terror.html",
+    "paperUrl": "https://doi.org/10.18637/jss.v109.i01",
+    "access": "open",
+    "formats": [
+      "R package data"
+    ],
+    "properties": [
+      "package-data",
+      "tabular-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "distributional regression",
+      "copula models"
+    ],
+    "bestFor": "Fitting a Frank copula to paired count outcomes while separately modeling zero inflation and overdispersion in the margins.",
+    "note": "Section 5.1 loads bizicount::terror, and Table 3 reports Frank copula fits on 312 observations. The package mirror's data/terror.rda returned bzip2-compressed data bytes."
+  },
+  {
+    "id": "hec-marra-copula-meps",
+    "title": "Bivariate Copula-Based Regression for Joint Modeling of Healthcare Visits",
+    "authors": "Giampiero Marra, Rosalba Radice",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "GJRM.data::meps, the 10,638-observation 2012 MEPS subsample with physician and non-physician visit counts",
+    "datasetUrl": "https://cran.r-project.org/web/packages/GJRM.data/refman/GJRM.data.html#meps",
+    "paperUrl": "https://doi.org/10.1002/hec.70059",
+    "access": "open",
+    "formats": [
+      "R package data"
+    ],
+    "properties": [
+      "package-data",
+      "tabular-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "distributional regression",
+      "copula models"
+    ],
+    "bestFor": "Fitting Gaussian copula additive distributional regression with different count margins and covariate-dependent association.",
+    "note": "Section 5 and the data availability statement identify the prepared meps table. The package mirror's data/meps.rda returned XZ-compressed data bytes. Published online in 2025 and assigned to the February 2026 issue."
+  },
+  {
+    "id": "rj-sun-copulacenr-eye-studies",
+    "title": "CopulaCenR: Copula based Regression Models for Bivariate Censored Data in R",
+    "authors": "Tao Sun, Ying Ding",
+    "year": 2020,
+    "citations": 16,
+    "dataset": "CopulaCenR::DRS and CopulaCenR::AREDS, paired eye event-time datasets with right and interval censoring",
+    "datasetUrl": "https://cran.r-project.org/web/packages/CopulaCenR/refman/CopulaCenR.html",
+    "paperUrl": "https://doi.org/10.32614/RJ-2020-025",
+    "access": "open",
+    "formats": [
+      "R package data"
+    ],
+    "properties": [
+      "package-data",
+      "tabular-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "survival analysis",
+      "survival models",
+      "distributional regression",
+      "copula models"
+    ],
+    "bestFor": "Fitting bivariate survival regressions with Clayton-Weibull and semiparametric transformation models for paired censored outcomes.",
+    "note": "The worked examples load DRS (197 patients) and AREDS (629 subjects). Both named RData files returned gzip-compressed data bytes from the package mirror."
+  },
+  {
+    "id": "math-aradhye-gumbel-danish-claims",
+    "title": "A Copula-Based Bivariate Composite Model for Modelling Claim Costs",
+    "authors": "Girish Aradhye, George Tzougas, Deepesh Bhati",
+    "year": 2024,
+    "citations": 3,
+    "dataset": "fitdistrplus::danishmulti, the public Danish fire-claims table containing building and contents losses",
+    "datasetUrl": "https://search.r-project.org/CRAN/refmans/fitdistrplus/html/danish.html",
+    "paperUrl": "https://doi.org/10.3390/math12020350",
+    "access": "open",
+    "formats": [
+      "R package data"
+    ],
+    "properties": [
+      "package-data",
+      "tabular-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "extreme value analysis",
+      "copula models"
+    ],
+    "bestFor": "Fitting Gumbel copulas with composite loss margins and comparing fitted and empirical upper-tail dependence.",
+    "note": "Section 6.2 links the public table and identifies the building and contents analysis (1,501 cases with both losses non-null, as reported). The package mirror's data/danishmulti.rda returned gzip-compressed data bytes. The separate MTPL application requires third-party permission."
+  },
+  {
+    "id": "bjms-kadhem-factor-copula-gss",
+    "title": "Factor copula models for mixed data",
+    "authors": "Sayed H. Kadhem, Aristidis K. Nikoloulopoulos",
+    "year": 2021,
+    "citations": 11,
+    "dataset": "FactorCopula::GSS, a 464-row, seven-variable table drawn from the 1994 General Social Survey",
+    "datasetUrl": "https://search.r-project.org/CRAN/refmans/FactorCopula/html/GSS.html",
+    "paperUrl": "https://doi.org/10.1111/bmsp.12231",
+    "access": "open",
+    "formats": [
+      "R package data"
+    ],
+    "properties": [
+      "package-data",
+      "tabular-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "latent variable models",
+      "copula models"
+    ],
+    "bestFor": "Comparing one- and two-factor copula models for mixed data, including asymmetric dependence and goodness of fit.",
+    "note": "Section 6.2 and Table 5 use the 464-respondent GSS table. The paper authors' FactorCopula package documents the same seven variables, and the package mirror's data/GSS.rda returned gzip-compressed data bytes."
+  },
+  {
+    "id": "aoas-hoff-extended-rank-likelihood-gss",
+    "title": "Extending the rank likelihood for semiparametric copula estimation",
+    "authors": "Peter D. Hoff",
+    "year": 2007,
+    "citations": 187,
+    "dataset": "Hoff's prepared seven-variable 1994 General Social Survey table for 1,002 men in the U.S. labor force",
+    "datasetUrl": "https://doi.org/10.7910/DVN/G4WZFP",
+    "paperUrl": "https://doi.org/10.1214/07-AOAS107",
+    "access": "open",
+    "formats": [
+      "TXT",
+      "TSV"
+    ],
+    "properties": [
+      "replication-data",
+      "tabular-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "bayesian inference",
+      "latent variable models",
+      "copula models"
+    ],
+    "bestFor": "Estimating latent Gaussian dependence for mixed survey responses using an extended rank likelihood without specifying parametric margins.",
+    "note": "Section 4 specifies 1,002 respondents and seven variables. Harvard Dataverse data.txt (file 655285) returned the matching seven-column header and 1,002 data rows. The 464-row FactorCopula::GSS object is not the full Hoff input."
   }
 ]

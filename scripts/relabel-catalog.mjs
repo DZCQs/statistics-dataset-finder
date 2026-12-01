@@ -25,6 +25,8 @@ const topicExclusions = new Map([
   ["psrm-transformed-likelihood-dynamic-panels", new Set(["multilevel modeling"])],
   ["restat-robust-heteroskedastic-identification", new Set(["robust statistics"])],
   ["jcgs-boileau-cvcovest-allen", new Set(["robust statistics"])],
+  ["jae-brown-butts-westerlund-direct-indirect-markups", new Set(["panel data methods"])],
+  ["jae-pan-marginal-treatment-effects-head-start", new Set(["instrumental variables", "quasi-experimental designs"])],
   ["joss-kalepy-kernel-density", new Set(["resampling methods"])],
   ["smmr-bayesian-compositional-ordinal", new Set(["item response theory"])],
   ["pmlr-variational-ranked-samples", new Set(["item response theory"])],
