@@ -91033,5 +91033,736 @@
     ],
     "bestFor": "Estimating latent Gaussian dependence for mixed survey responses using an extended rank likelihood without specifying parametric margins.",
     "note": "Section 4 specifies 1,002 respondents and seven variables. Harvard Dataverse data.txt (file 655285) returned the matching seven-column header and 1,002 data rows. The 464-row FactorCopula::GSS object is not the full Hoff input."
+  },
+  {
+    "id": "tech-rios-electric-bus-design",
+    "title": "Experimental Designs for Electric Bus Routes",
+    "authors": "Nicholas Rios, Jie Xu, Ziqiao Xu",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "DASH electric bus route energy and route-segment counts",
+    "datasetUrl": "https://doi.org/10.6084/m9.figshare.32240747.v1",
+    "paperUrl": "https://doi.org/10.1080/00401706.2026.2670598",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "CSV",
+      "RDS"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "optimal experimental design",
+      "bayesian inference"
+    ],
+    "bestFor": "Selecting routes to improve Bayesian estimates of energy used on individual network segments.",
+    "note": "The journal supplement ZIP contains measured busdata.csv, the route-level input bus_data_X_Y_format.rds and the separate network object. Its README identifies the Section 4 data."
+  },
+  {
+    "id": "tech-aghaee-turbofan-joint-failure",
+    "title": "Bayesian Joint Model of Multi-Sensor and Failure Event Data for Multi-Mode Failure Prediction",
+    "authors": "Sina Aghaee Dabaghan Fard, Minhee Kim, Akash Deep, Jaesung Lee",
+    "year": 2026,
+    "citations": 1,
+    "dataset": "Simulated multichannel turbofan degradation and failure modes",
+    "datasetUrl": "https://github.com/data-science-tamu/MFGPCox",
+    "paperUrl": "https://doi.org/10.1080/00401706.2026.2653564",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "simulation-data",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "bayesian inference",
+      "survival analysis",
+      "survival models",
+      "longitudinal data analysis",
+      "joint models"
+    ],
+    "bestFor": "Jointly modeling repeated sensor measurements and failure times to predict mode-specific remaining life.",
+    "note": "The author repository explains the simulated case study; all_historical_data.csv contains unit, cycle, failure mode and sensor columns. It links the original training and test inputs and mode labels."
+  },
+  {
+    "id": "tech-gemss-real-estate-and-sarcos",
+    "title": "GEMSS-Driven Subsampling for Information Extraction and Redundancy Elimination",
+    "authors": "Ming-Chung Chang, Sheng-Zhan Hua, C. F. Jeff Wu",
+    "year": 2026,
+    "citations": 1,
+    "dataset": "Taiwan property transaction data and SARCOS robot arm measurements",
+    "datasetUrl": "https://github.com/szhua-stat/GEMSS/tree/HEAD/supp_materials",
+    "paperUrl": "https://doi.org/10.1080/00401706.2026.2670596",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [],
+    "bestFor": "Comparing how subsampling preserves useful observations without retaining redundant ones.",
+    "note": "The author repository includes separate real-estate and SARCOS application directories with their input CSVs. A partial read verified the real-estate predictors and price response."
+  },
+  {
+    "id": "tech-robust-functional-pca-relative-glass",
+    "title": "Robust Functional PCA for Relative Data",
+    "authors": "Jeremy Oguamalam, Peter Filzmoser, Karel Hron, Alessandra Menafoglio, Una Radojičić",
+    "year": 2026,
+    "citations": 1,
+    "dataset": "Archaeological glass spectra and age-specific fertility curves",
+    "datasetUrl": "https://doi.org/10.6084/m9.figshare.32135303.v2",
+    "paperUrl": "https://doi.org/10.1080/00401706.2026.2663812",
+    "access": "open",
+    "formats": [
+      "CSV",
+      "RDS",
+      "TXT"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "robust statistics",
+      "high-dimensional statistics",
+      "dimension reduction",
+      "functional data analysis",
+      "compositional data analysis"
+    ],
+    "bestFor": "Exploring functional principal components of curves whose relative shape matters, in the presence of outliers.",
+    "note": "The journal supplement names the paper DOI and includes glass_spectra.csv, glass_groups.csv, and fertility.list.Rds. The glass case uses wavelengths 51-750 of 180 spectra; the linked archive also contains the fertility example."
+  },
+  {
+    "id": "tech-cellpca-solfatara",
+    "title": "Robust Principal Components by Casewise and Cellwise Weighting",
+    "authors": "Fabio Centofanti, Mia Hubert, Peter J. Rousseeuw",
+    "year": 2026,
+    "citations": 4,
+    "dataset": "Solfatara geochemical observations for casewise and cellwise PCA",
+    "datasetUrl": "https://wis.kuleuven.be/statdatascience/robust/papers/publications-2024/solfatara-rdata",
+    "paperUrl": "https://doi.org/10.1080/00401706.2026.2643216",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "robust statistics",
+      "high-dimensional statistics",
+      "dimension reduction",
+      "missing data"
+    ],
+    "bestFor": "Estimating principal subspaces when records or individual cells are outlying and cells can be missing.",
+    "note": "The authors' KU Leuven page names the Solfatara dataset separately from the analysis code; its data link returned a compressed RData payload."
+  },
+  {
+    "id": "jcgs-rompca-dorrit-fluorescence",
+    "title": "Casewise and Cellwise Robust Multilinear Principal Component Analysis",
+    "authors": "Mehdi Hirari, Fabio Centofanti, Mia Hubert, Stefan Van Aelst",
+    "year": 2026,
+    "citations": 1,
+    "dataset": "Dorrit fluorescence excitation-emission matrices",
+    "datasetUrl": "https://wis.kuleuven.be/statdatascience/robust/Programs/rompca/rompca_code.zip",
+    "paperUrl": "https://doi.org/10.1080/10618600.2026.2637632",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "RData"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "robust statistics",
+      "high-dimensional statistics",
+      "dimension reduction",
+      "missing data"
+    ],
+    "bestFor": "Reducing the dimension of arrays while limiting the effects of outlying and unobserved cells.",
+    "note": "The author ZIP includes dorrit_na.RData for the paper's case study of 27 laboratory mixtures, each observed on a two-dimensional wavelength grid."
+  },
+  {
+    "id": "tech-ucrff-additive-manufacturing",
+    "title": "Random Fourier Features Based Gaussian Process Models for Computer Experiments with Quantitative and Qualitative Inputs",
+    "authors": "Kessys Oliveira, Peter Chien",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Additive manufacturing settings and measured material quality",
+    "datasetUrl": "https://doi.org/10.6084/m9.figshare.32509802.v1",
+    "paperUrl": "https://doi.org/10.1080/00401706.2026.2671443",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [],
+    "bestFor": "Fitting fast Gaussian-process emulators when inputs include numeric settings and categorical choices.",
+    "note": "The journal ZIP contains additive_manufacturing.csv with print settings, material, roughness, tensile strength and elongation, beside the corresponding analysis script."
+  },
+  {
+    "id": "eso-van-rijn-multifidelity-design-tradeoffs",
+    "title": "Finding efficient trade-offs in multi-fidelity response surface modelling",
+    "authors": "Sander van Rijn, Sebastian Schmitt, Matthijs van Leeuwen, Thomas Bäck",
+    "year": 2023,
+    "citations": 1,
+    "dataset": "Generated multi-fidelity benchmark-function experiment data",
+    "datasetUrl": "https://doi.org/10.5281/zenodo.6138077",
+    "paperUrl": "https://doi.org/10.1080/0305215x.2022.2052286",
+    "access": "open-link",
+    "formats": [
+      "tabular data"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "simulation-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "optimal experimental design"
+    ],
+    "bestFor": "Studying how to divide a limited simulation budget between high- and low-fidelity runs.",
+    "note": "The paper links this generated-data deposit and a separate figures collection. DataCite verifies the deposit's title and authors; individual files were not fetched."
+  },
+  {
+    "id": "jobe-jankovic-facade-factorial-doe",
+    "title": "Optimization through classical design of experiments (DOE): An investigation on the performance of different factorial designs for multi-objective optimization of complex systems",
+    "authors": "Aleksandar Janković, Gaurav Chaudhary, Francesco Goia",
+    "year": 2025,
+    "citations": 22,
+    "dataset": "EnergyPlus double-skin facade simulation data for preheating and overheating",
+    "datasetUrl": "https://doi.org/10.5281/zenodo.14751442",
+    "paperUrl": "https://doi.org/10.1016/j.jobe.2025.111931",
+    "access": "open-link",
+    "formats": [
+      "XLSX"
+    ],
+    "properties": [
+      "replication-data",
+      "simulation-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "factorial experimental design",
+      "optimal experimental design"
+    ],
+    "bestFor": "Comparing factorial designs for finding good configurations across multiple simulation responses.",
+    "note": "The Zenodo record points back to the paper and lists a preheating and an overheating workbook, each with 178,200 simulated configurations and computed performance measures."
+  },
+  {
+    "id": "scidata-second-life-sweat-testing",
+    "title": "Long-Term Sweat Testing Dataset for Second-Life Batteries",
+    "authors": "Matthew Beatty, Dani Strickland, Joe Warren, John Chan, Pedro Ferreira",
+    "year": 2025,
+    "citations": 10,
+    "dataset": "Long-term second-life battery cycling under six use profiles",
+    "datasetUrl": "https://doi.org/10.17028/rd.lboro.28732490.v2",
+    "paperUrl": "https://doi.org/10.1038/s41597-025-05360-7",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "CSV"
+    ],
+    "properties": [
+      "new-dataset",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "longitudinal data analysis"
+    ],
+    "bestFor": "Studying repeated capacity and electrical measurements under different duty cycles.",
+    "note": "The Loughborough archive documents the measured time histories and separately deposits the test recipes. A partial read of Sweat Test Data.zip identified a Cycle_1.csv member."
+  },
+  {
+    "id": "scidata-impedance-every-cycle-high-current",
+    "title": "Lithium-ion battery dataset with impedance measurements at every cycle under high current conditions",
+    "authors": "Lorenzo Ciani, Gabriele Patrizi",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Paired life-cycle electrical and impedance measurements under high charging current",
+    "datasetUrl": "https://doi.org/10.6084/m9.figshare.32578461.v5",
+    "paperUrl": "https://doi.org/10.1038/s41597-026-08948-9",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "CSV",
+      "matlab data"
+    ],
+    "properties": [
+      "new-dataset",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "longitudinal data analysis"
+    ],
+    "bestFor": "Connecting repeated impedance spectra with within-cycle trajectories and cell aging.",
+    "note": "The linked Figshare record includes MATLAB and CSV versions; a partial read of the CSV ZIP identified a complete-series CSV member, separate from usage examples."
+  },
+  {
+    "id": "scidata-nmc-csio-comprehensive-aging",
+    "title": "Comprehensive battery aging dataset: capacity and impedance fade measurements of a lithium-ion NMC/C-SiO cell",
+    "authors": "Matthias Luh, Thomas Blank",
+    "year": 2024,
+    "citations": 75,
+    "dataset": "228-cell battery aging logs and capacity and impedance check-ups",
+    "datasetUrl": "https://doi.org/10.35097/1947",
+    "paperUrl": "https://doi.org/10.1038/s41597-024-03831-x",
+    "access": "open-link",
+    "formats": [
+      "ZIP",
+      "CSV"
+    ],
+    "properties": [
+      "new-dataset",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "longitudinal data analysis"
+    ],
+    "bestFor": "Working with dense repeated measurements and sparse periodic check-ups on the same experimental units.",
+    "note": "RADAR4KIT cites the article and documents two-second raw logs and result files. Its record identifies newer data DOIs and warns that the original cell_eisv2.zip is incomplete."
+  },
+  {
+    "id": "scidata-battery-two-stage-optimal-design",
+    "title": "A multi-stage lithium-ion battery aging dataset using various experimental design methodologies",
+    "authors": "Florian Stroebl, Ronny Petersohn, Barbara Schricker, Florian Schaeufl, Oliver Bohlen, Herbert Palm",
+    "year": 2024,
+    "citations": 42,
+    "dataset": "Two-stage battery aging experiments and logged electrical and temperature trajectories",
+    "datasetUrl": "https://doi.org/10.6084/m9.figshare.25975315.v1",
+    "paperUrl": "https://doi.org/10.1038/s41597-024-03859-z",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "CSV"
+    ],
+    "properties": [
+      "new-dataset",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "factorial experimental design",
+      "optimal experimental design",
+      "time series analysis",
+      "longitudinal data analysis"
+    ],
+    "bestFor": "Comparing full-factorial and model-based optimal design in a multistage aging study.",
+    "note": "The Figshare archive describes 279 cells and 71 conditions, with metadata and per-cell ZIPs. A matching author-repository CSV returned elapsed time, voltage, current, temperature and step type."
+  },
+  {
+    "id": "scidata-savonius-wind-tunnel",
+    "title": "Dataset of power, wind and acoustic measurements from wind tunnel tests on a small Savonius wind turbine",
+    "authors": "Luisa Pagnini, Piotr Doerffer, Joanna Grzelak, Józef Kotus, Giuseppe Piccardo, Maria Pia Repetto, Krzysztof Doerffer",
+    "year": 2026,
+    "citations": 3,
+    "dataset": "Savonius turbine wind tunnel power, velocity and acoustic time histories",
+    "datasetUrl": "https://doi.org/10.5281/zenodo.18892811",
+    "paperUrl": "https://doi.org/10.1038/s41597-026-07179-2",
+    "access": "open-link",
+    "formats": [
+      "ZIP",
+      "XLSX",
+      "WAV"
+    ],
+    "properties": [
+      "new-dataset",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "time series analysis"
+    ],
+    "bestFor": "Exploring aligned wind, rotor and acoustic measurements across controlled wind tunnel settings.",
+    "note": "Zenodo lists stage workbooks, stage-specific raw archives and six audio archives. The article identifies the same THRUST deposit."
+  },
+  {
+    "id": "scidata-spark-industrial-energy",
+    "title": "High-resolution energy data from a sustainable industrial production area in Karlsruhe",
+    "authors": "Jonas Sievers, Simon Bischof, Thomas Blank, Frank Simon",
+    "year": 2026,
+    "citations": 2,
+    "dataset": "SPARK five-second machine and photovoltaic energy time series",
+    "datasetUrl": "https://doi.org/10.35097/bjdg3m3rg5jv3skk",
+    "paperUrl": "https://doi.org/10.1038/s41597-026-06955-4",
+    "access": "open-link",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "new-dataset",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "time series analysis"
+    ],
+    "bestFor": "Characterizing energy-demand profiles and production variation in high-resolution series.",
+    "note": "RADAR4KIT documents timestamped energy data from 22 industrial machines and a photovoltaic installation and names the article; the paper describes raw and cleaned tables."
+  },
+  {
+    "id": "ress-yang-impedance-health-estimation",
+    "title": "Label-efficient battery health estimation from impedance spectra: A physics-feature-guided multi-task representation learning framework under uncertainty",
+    "authors": "Yi Yang, Zhihui Luo, Chunqiu Xia, Xiaohua Wu, Huadong Mo, Shengyu Tao",
+    "year": 2027,
+    "citations": 0,
+    "dataset": "LiBforSecUse commercial 18650 capacity and impedance measurements",
+    "datasetUrl": "https://doi.org/10.5281/zenodo.6418665",
+    "paperUrl": "https://doi.org/10.1016/j.ress.2026.113917",
+    "access": "open-link",
+    "formats": [
+      "matlab data"
+    ],
+    "properties": [
+      "existing-dataset",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "longitudinal data analysis"
+    ],
+    "bestFor": "Estimating battery health from fewer labeled impedance measurements across repeated check-ups.",
+    "note": "Chalmers links this exact data DOI from its paper record. Zenodo lists measured life-cycle inputs in LCT_Data.mat; this link covers the LiBforSecUse case, not every dataset in the paper."
+  },
+  {
+    "id": "mee-williams-simulation-reporting-audit",
+    "title": "Transparent reporting items for simulation studies evaluating statistical methods: Foundations for reproducibility and reliability",
+    "authors": "Coralie Williams, Yefeng Yang, Malgorzata Lagisz, Kyle Morrison, Lorenzo Ricolfi, David I. Warton, Shinichi Nakagawa",
+    "year": 2024,
+    "citations": 22,
+    "dataset": "Article-level extraction workbook for an ecology and evolution simulation-study audit",
+    "datasetUrl": "https://github.com/coraliewilliams/simsurvey/tree/HEAD/data/survey",
+    "paperUrl": "https://doi.org/10.1111/2041-210x.14415",
+    "access": "open",
+    "formats": [
+      "XLSX"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [],
+    "bestFor": "Studying how simulation design, execution and reporting are coded in a methodological audit.",
+    "note": "The article's archived author project contains the survey extraction and cross-check workbooks. A partial read confirmed the extraction workbook is XLSX rather than a figures-only deposit."
+  },
+  {
+    "id": "arxiv-besbes-mozilla-performance-changepoints",
+    "title": "Exploring Statistical Change Point Detection Techniques for Performance Anomaly Detection at Mozilla",
+    "authors": "Mohamed Bilel Besbes, Gregory Mierzwinski, Suhaib Mujahid, Philipp Leitner, Alexander Serebrenik, Dave Hunt, Diego Elias Costa",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Practitioner-annotated Mozilla performance time series",
+    "datasetUrl": "https://doi.org/10.5281/zenodo.20382322",
+    "paperUrl": "https://doi.org/10.48550/arxiv.2606.18377",
+    "access": "open-link",
+    "formats": [
+      "ZIP",
+      "CSV",
+      "JSON"
+    ],
+    "properties": [
+      "new-dataset",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "change point detection",
+      "time series analysis",
+      "statistical process control"
+    ],
+    "bestFor": "Comparing change-point procedures on performance test histories with engineer-provided annotations.",
+    "note": "The preprint links the matching Zenodo record. It lists timeseries.zip plus the anonymized annotation and task CSVs; the paper reports 174 series annotated by eleven engineers."
+  },
+  {
+    "id": "scidata-babela-water-leak-anomaly-scores",
+    "title": "A multisource dataset for anomaly detection and fault prediction in urban water distribution networks",
+    "authors": "Jan Babela, Michal Munk, Dasa Munkova",
+    "year": 2026,
+    "citations": 1,
+    "dataset": "Hourly anomaly scores and leak-proximity labels for an anonymized urban water network",
+    "datasetUrl": "https://doi.org/10.5281/zenodo.15096167",
+    "paperUrl": "https://doi.org/10.1038/s41597-026-07203-5",
+    "access": "open-link",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "new-dataset",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "time series classification"
+    ],
+    "bestFor": "Evaluating classifiers on ordered sensor-derived scores and comparing them with recorded leak windows.",
+    "note": "The article and repository both identify the same 8,737-row CSV, with 18 score variables and a leak-proximity label. It contains derived scores, not raw readings."
+  },
+  {
+    "id": "scidata-schmitt-graphite-lnmo-characterization",
+    "title": "Comprehensive parameter set and electrochemical data for a 1 Ah graphite/LNMO battery cell for physical modelling as a blueprint for data reporting in battery research",
+    "authors": "Christina Schmitt, August Johansson, Xavier Raynaud, Eibar Joel Flores Cedeño, John Mugisa, Dane Sotta, Agathe Martin, Nicolas Schaeffer, Cédric Debruyne, Yvan Reynier, Simon Clark, Dennis Kopljar",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Electrochemical characterization and model inputs for a graphite/LNMO prototype pouch cell",
+    "datasetUrl": "https://doi.org/10.5281/zenodo.19911762",
+    "paperUrl": "https://doi.org/10.1038/s41597-026-08762-3",
+    "access": "open-link",
+    "formats": [
+      "tabular data",
+      "JSON"
+    ],
+    "properties": [
+      "new-dataset",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [],
+    "bestFor": "Calibrating physics-based battery models against measured rate tests and impedance spectra.",
+    "note": "The article links the matching Zenodo record. Its metadata describes electrode and full-cell measurements, microscopy and a linked JSON-LD parameter set."
+  },
+  {
+    "id": "as-wang-nasa-battery-capacity-regeneration",
+    "title": "Remaining Useful Life Prediction of Lithium-Ion Batteries Considering Long-Range Dependence and Capacity Regeneration",
+    "authors": "Hongyu Wang, Haichao Cheng, Pei Lin, Shihu Xiang",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "NASA PCoE repeated battery measurements for cells B0005, B0006, B0007 and B0018",
+    "datasetUrl": "https://github.com/Tianyou-Bai/NASA_PCoE_Battery-Aging-Prediction-/tree/HEAD/Battery_Project/NASAdataset/BatteryAgingARC-FY08Q4",
+    "paperUrl": "https://doi.org/10.3390/app16178385",
+    "access": "open",
+    "formats": [
+      "matlab data"
+    ],
+    "properties": [
+      "existing-dataset",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "time series analysis"
+    ],
+    "bestFor": "Predicting remaining life from discharge capacity paths with long-range dependence and temporary capacity recoveries.",
+    "note": "The paper names four cells from Saha and Goebel (NASA PCoE dataset 5). The official download returned 403. This public mirror lists all four named MAT files, and samples of B0005.mat and B0018.mat returned MATLAB file headers."
+  },
+  {
+    "id": "neurips-madrid-padilla-fsbs-cobe-sst2",
+    "title": "Change-point Detection for Sparse and Dense Functional Data in General Dimensions",
+    "authors": "Carlos Misael Madrid Padilla, Daren Wang, Zifeng Zhao, Yi Yu",
+    "year": 2022,
+    "citations": 3,
+    "dataset": "NOAA PSL COBE-SST2 monthly sea surface temperature, including the 1940-2019 grid around Australia",
+    "datasetUrl": "https://psl.noaa.gov/thredds/catalog/Datasets/COBE2/catalog.html?dataset=Datasets%2FCOBE2%2Fsst.mon.mean.nc",
+    "paperUrl": "https://doi.org/10.52202/068431-2690",
+    "access": "open",
+    "formats": [
+      "NetCDF"
+    ],
+    "properties": [
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "change point detection",
+      "high-dimensional statistics",
+      "functional data analysis",
+      "time series analysis"
+    ],
+    "bestFor": "Localizing changes in the mean of a sequence of spatial temperature surfaces with functional seeded binary segmentation.",
+    "note": "Section 4.2 analyzes June and July separately on a 48 by 30 grid. The authors' Real_data.R loads sst.mon.mean.nc, and NOAA's file service returned values from its SST variable. The provider maintains the full series; apply the paper's historical subset."
+  },
+  {
+    "id": "cmsf-bolanos-barrientos-crime-changepoints",
+    "title": "Assessing Online Change Point Detection in Noisy Environments: A Case Study on Synthetic and Real Crime Data",
+    "authors": "Allan Bolaños Barrientos, Martín Solís",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Manually annotated crime-count series for Boston, Los Angeles, Chicago, and Costa Rica",
+    "datasetUrl": "https://github.com/AllanDBB/online-cpd-pipeline/tree/HEAD/data/data_real",
+    "paperUrl": "https://doi.org/10.3390/cmsf2026016002",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "new-dataset",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "change point detection",
+      "time series analysis",
+      "statistical process control"
+    ],
+    "bestFor": "Comparing sequential detectors on annotated daily and monthly crime-count series with varying noise and some series without a labeled change.",
+    "note": "Section 3.1.2 describes 49 empirical series truncated to 120 time steps. The linked author directory supplies annotator CSVs; a sampled file returned the observation, change flag, change type, and annotation confidence columns."
+  },
+  {
+    "id": "jtsa-hueselitz-floc-cdc-excess-deaths",
+    "title": "Online Jump and Kink Detection in Segmented Linear Regression: Statistical Optimality Meets Computational Efficiency",
+    "authors": "Annika Hüselitz, Housen Li, Axel Munk",
+    "year": 2026,
+    "citations": 1,
+    "dataset": "CDC Excess Deaths Associated with COVID-19, weekly U.S. jurisdiction and national estimates",
+    "datasetUrl": "https://data.cdc.gov/d/xkkf-xrst",
+    "paperUrl": "https://doi.org/10.1111/jtsa.70035",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "tabular-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "change point detection",
+      "time series analysis"
+    ],
+    "bestFor": "Detecting jumps and slope changes as new weekly excess-death estimates arrive.",
+    "note": "Section 4.4 analyzes excess-death estimates from 2017 through September 2023. The CDC endpoint returned the weekly jurisdiction and excess-estimate fields. This is the public source, not a frozen analysis extract. The existing ocd_CI paper uses a related source but a distinct paper and analysis."
+  },
+  {
+    "id": "jcgs-fisch-mvcapa-bladder-acgh",
+    "title": "Subset Multivariate Collective and Point Anomaly Detection",
+    "authors": "Alexander T. M. Fisch, Idris A. Eckley, Paul Fearnhead",
+    "year": 2022,
+    "citations": 14,
+    "dataset": "anomaly::acgh, standardized copy-number log-likelihood-ratio profiles for 41 bladder tumor cases",
+    "datasetUrl": "https://github.com/Fisch-Alex/anomaly/blob/HEAD/data/acgh.RData",
+    "paperUrl": "https://doi.org/10.1080/10618600.2021.1987257",
+    "access": "open",
+    "formats": [
+      "R package data"
+    ],
+    "properties": [
+      "package-data",
+      "tabular-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "change point detection"
+    ],
+    "bestFor": "Finding short anomalous genome segments shared by subsets of individuals, with optional shifts in segment boundaries across profiles.",
+    "note": "The empirical application uses genome-ordered copy-number statistics, rather than elapsed-time observations. The author package documents a 2,215 by 41 table and its acgh.RData input returned gzip-compressed bytes."
+  },
+  {
+    "id": "sam-fisch-capa-machine-temperature",
+    "title": "A linear time method for the detection of collective and point anomalies",
+    "authors": "Alexander T. M. Fisch, Idris A. Eckley, Paul Fearnhead",
+    "year": 2022,
+    "citations": 25,
+    "dataset": "anomaly::machinetemp, an industrial machine's internal temperature sensor trace",
+    "datasetUrl": "https://github.com/Fisch-Alex/anomaly/blob/HEAD/data/machinetemp.RData",
+    "paperUrl": "https://doi.org/10.1002/sam.11586",
+    "access": "open",
+    "formats": [
+      "R package data"
+    ],
+    "properties": [
+      "package-data",
+      "tabular-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "change point detection",
+      "time series analysis",
+      "statistical process control"
+    ],
+    "bestFor": "Separating isolated outliers from temporary changes in mean or variance in process temperature measurements.",
+    "note": "Section 6.2 analyzes the temperature series. The packaged input has 22,695 five-minute readings and documents a planned shutdown and anomalies associated with machine failure; this entry covers the named machine series, not the full NAB collection."
+  },
+  {
+    "id": "ml-wang-hsieh-encoding-hurdat2",
+    "title": "An encoding approach for stable change point detection",
+    "authors": "Xiaodong Wang, Fushing Hsieh",
+    "year": 2024,
+    "citations": 3,
+    "dataset": "NOAA National Hurricane Center HURDAT2 Atlantic hurricane best-track data",
+    "datasetUrl": "https://www.nhc.noaa.gov/data/#hurdat",
+    "paperUrl": "https://doi.org/10.1007/s10994-023-06510-x",
+    "access": "open",
+    "formats": [
+      "TXT"
+    ],
+    "properties": [
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "change point detection",
+      "time series analysis"
+    ],
+    "bestFor": "Testing nonparametric detection of changes in the distribution of categorical cyclone intensity observations.",
+    "note": "Section 8 names HURDAT2 and describes the six-hourly observations and intensity encoding. The NHC Atlantic file returned HURDAT2 track records; the downloadable release is newer than the paper's and is not an archived paper snapshot."
   }
 ]

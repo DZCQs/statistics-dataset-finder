@@ -1212,7 +1212,30 @@ export const LABEL_REGISTRY = [
   }
 ];
 
-export const LABEL_CANDIDATES = [];
+export const LABEL_CANDIDATES = [
+  {
+    name: "degradation modeling",
+    proposedLevel: "mid",
+    proposedParents: [],
+    status: "watch",
+    definition: "Datasets for statistical models of how measured degradation evolves within units, with or without a linked failure endpoint.",
+    currentEvidence: [
+      {
+        paperId: "tech-aghaee-turbofan-joint-failure",
+        reason: "Simulated sensor paths are modeled jointly with distinct failure modes, rather than treating only the terminal failure as observed."
+      },
+      {
+        paperId: "as-wang-nasa-battery-capacity-regeneration",
+        reason: "Measured discharge capacity paths support a stochastic model separating gradual degradation from temporary recoveries."
+      }
+    ],
+    admitWhen: [
+      "verify at least one additional paper with accessible unit-level trajectories and a statistical model of their degradation, preferably an accelerated stress or non-battery case",
+      "show that the label retrieves trajectory models not already covered by survival models or statistical process control, and exclude records that only deposit aging measurements"
+    ],
+    evidenceTerms: ["degradation path model", "gamma-process degradation model", "wiener-process degradation model", "stochastic degradation model"]
+  }
+];
 
 export const LABEL_RULES = {
   minLabelsPerPaper: 3,
