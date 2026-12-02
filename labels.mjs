@@ -1218,7 +1218,7 @@ export const LABEL_CANDIDATES = [
     proposedLevel: "mid",
     proposedParents: [],
     status: "watch",
-    definition: "Datasets for statistical models of how measured degradation evolves within units, with or without a linked failure endpoint.",
+    definition: "Observed or simulated trajectories for modeling how degradation evolves, with or without a linked failure endpoint.",
     currentEvidence: [
       {
         paperId: "tech-aghaee-turbofan-joint-failure",
@@ -1231,7 +1231,8 @@ export const LABEL_CANDIDATES = [
     ],
     admitWhen: [
       "verify at least one additional paper with accessible unit-level trajectories and a statistical model of their degradation, preferably an accelerated stress or non-battery case",
-      "show that the label retrieves trajectory models not already covered by survival models or statistical process control, and exclude records that only deposit aging measurements"
+      "show that the label retrieves trajectory models not already covered by survival models or statistical process control, including both single-series and repeated-unit examples",
+      "exclude records that only deposit aging measurements"
     ],
     evidenceTerms: ["degradation path model", "gamma-process degradation model", "wiener-process degradation model", "stochastic degradation model"]
   }

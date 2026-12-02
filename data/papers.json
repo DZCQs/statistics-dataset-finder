@@ -91089,7 +91089,8 @@
       "survival analysis",
       "survival models",
       "longitudinal data analysis",
-      "joint models"
+      "joint models",
+      "risk prediction"
     ],
     "bestFor": "Jointly modeling repeated sensor measurements and failure times to predict mode-specific remaining life.",
     "note": "The author repository explains the simulated case study; all_historical_data.csv contains unit, cycle, failure mode and sensor columns. It links the original training and test inputs and mode labels."
@@ -91278,8 +91279,7 @@
       "needs-label-review"
     ],
     "topics": [
-      "factorial experimental design",
-      "optimal experimental design"
+      "factorial experimental design"
     ],
     "bestFor": "Comparing factorial designs for finding good configurations across multiple simulation responses.",
     "note": "The Zenodo record points back to the paper and lists a preheating and an overheating workbook, each with 178,200 simulated configurations and computed performance measures."
@@ -91347,8 +91347,8 @@
     "authors": "Matthias Luh, Thomas Blank",
     "year": 2024,
     "citations": 75,
-    "dataset": "228-cell battery aging logs and capacity and impedance check-ups",
-    "datasetUrl": "https://doi.org/10.35097/1947",
+    "dataset": "Corrected electrochemical impedance check-ups from 228 aging battery cells",
+    "datasetUrl": "https://doi.org/10.35097/krk531nmj4bsshha",
     "paperUrl": "https://doi.org/10.1038/s41597-024-03831-x",
     "access": "open-link",
     "formats": [
@@ -91366,8 +91366,8 @@
       "time series analysis",
       "longitudinal data analysis"
     ],
-    "bestFor": "Working with dense repeated measurements and sparse periodic check-ups on the same experimental units.",
-    "note": "RADAR4KIT cites the article and documents two-second raw logs and result files. Its record identifies newer data DOIs and warns that the original cell_eisv2.zip is incomplete."
+    "bestFor": "Analyzing periodic impedance check-ups on the same cells across a long aging experiment.",
+    "note": "The RADAR4KIT addendum supplies cell_eisv2_fixed.zip for all 228 cells. It replaces the incomplete impedance ZIP in the original 10.35097/1947 deposit. Raw logs are separate at 10.35097/kww7jv8ajuvchcah."
   },
   {
     "id": "scidata-battery-two-stage-optimal-design",
@@ -91552,8 +91552,7 @@
       "needs-label-review"
     ],
     "topics": [
-      "time series analysis",
-      "time series classification"
+      "time series analysis"
     ],
     "bestFor": "Evaluating classifiers on ordered sensor-derived scores and comparing them with recorded leak windows.",
     "note": "The article and repository both identify the same 8,737-row CSV, with 18 score variables and a leak-proximity label. It contains derived scores, not raw readings."
@@ -91599,11 +91598,13 @@
       "existing-dataset",
       "time-series-data",
       "auto-discovered",
-      "needs-review",
-      "needs-label-review"
+      "needs-review"
     ],
     "topics": [
-      "time series analysis"
+      "time series analysis",
+      "survival analysis",
+      "survival models",
+      "risk prediction"
     ],
     "bestFor": "Predicting remaining life from discharge capacity paths with long-range dependence and temporary capacity recoveries.",
     "note": "The paper names four cells from Saha and Goebel (NASA PCoE dataset 5). The official download returned 403. This public mirror lists all four named MAT files, and samples of B0005.mat and B0018.mat returned MATLAB file headers."
@@ -91651,12 +91652,12 @@
       "replication-data",
       "new-dataset",
       "auto-discovered",
-      "needs-review"
+      "needs-review",
+      "needs-label-review"
     ],
     "topics": [
       "change point detection",
-      "time series analysis",
-      "statistical process control"
+      "time series analysis"
     ],
     "bestFor": "Comparing sequential detectors on annotated daily and monthly crime-count series with varying noise and some series without a labeled change.",
     "note": "Section 3.1.2 describes 49 empirical series truncated to 120 time steps. The linked author directory supplies annotator CSVs; a sampled file returned the observation, change flag, change type, and annotation confidence columns."
