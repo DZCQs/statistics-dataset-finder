@@ -91604,7 +91604,8 @@
       "time series analysis",
       "survival analysis",
       "survival models",
-      "risk prediction"
+      "risk prediction",
+      "degradation modeling"
     ],
     "bestFor": "Predicting remaining life from discharge capacity paths with long-range dependence and temporary capacity recoveries.",
     "note": "The paper names four cells from Saha and Goebel (NASA PCoE dataset 5). The official download returned 403. This public mirror lists all four named MAT files, and samples of B0005.mat and B0018.mat returned MATLAB file headers."
@@ -91765,5 +91766,621 @@
     ],
     "bestFor": "Testing nonparametric detection of changes in the distribution of categorical cyclone intensity observations.",
     "note": "Section 8 names HURDAT2 and describes the six-hourly observations and intensity encoding. The NHC Atlantic file returned HURDAT2 track records; the downloadable release is newer than the paper's and is not an archived paper snapshot."
+  },
+  {
+    "id": "tech-peng-cheng-student-t-wheel-wear",
+    "title": "Student-t Processes for Degradation Analysis",
+    "authors": "Chien-Yu Peng, Ya-Shan Cheng",
+    "year": 2020,
+    "citations": 21,
+    "dataset": "Repeated diameter-wear measurements from 14 train wheels",
+    "datasetUrl": "https://www.xu-ancha.com/files/datasets/1/wheel_Tech.txt",
+    "paperUrl": "https://doi.org/10.1080/00401706.2019.1630008",
+    "access": "open",
+    "formats": [
+      "TXT"
+    ],
+    "properties": [
+      "existing-dataset",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "degradation modeling",
+      "longitudinal data analysis",
+      "robust statistics"
+    ],
+    "bestFor": "Fitting a robust Student-t process to wear trajectories, with dependence between measurements on the same wheel.",
+    "note": "The public reliability data index explicitly names this paper. The linked table contains mileage and 14 wheel columns. The index supplies a separate metal-film resistance example."
+  },
+  {
+    "id": "itr-xu-bayesian-magnet-brake",
+    "title": "Bayesian Reliability Assessment of Permanent Magnet Brake Under Small Sample Size",
+    "authors": "Ancha Xu, Binbing Wang, Di Zhu, Jihong Pang, Xinze Lian",
+    "year": 2025,
+    "citations": 38,
+    "dataset": "Accelerated temperature tests on nine permanent-magnet brakes",
+    "datasetUrl": "https://www.xu-ancha.com/files/datasets/1/PMB_ITR.txt",
+    "paperUrl": "https://doi.org/10.1109/tr.2024.3381072",
+    "access": "open",
+    "formats": [
+      "TXT"
+    ],
+    "properties": [
+      "replication-data",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "degradation modeling",
+      "longitudinal data analysis",
+      "bayesian inference"
+    ],
+    "bestFor": "Estimating reliability from paired torque and response-time trajectories when only a few units are available.",
+    "note": "The first author identifies PMB_ITR.txt as the paper data. A sampled text response shows daily readings organized by stress group, unit, and response."
+  },
+  {
+    "id": "itr-ye-wiener-led-measurement-errors",
+    "title": "Degradation Data Analysis Using Wiener Processes With Measurement Errors",
+    "authors": "Zhi-Sheng Ye, Yu Wang, Kwok-Leung Tsui, Michael Pecht",
+    "year": 2013,
+    "citations": 363,
+    "dataset": "Light-output degradation readings for twelve LEDs tested at one accelerated current",
+    "datasetUrl": "https://www.xu-ancha.com/files/datasets/2/LED_ITR.txt",
+    "paperUrl": "https://doi.org/10.1109/tr.2013.2284733",
+    "access": "open",
+    "formats": [
+      "TXT"
+    ],
+    "properties": [
+      "existing-dataset",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "degradation modeling",
+      "longitudinal data analysis",
+      "measurement error models"
+    ],
+    "bestFor": "Separating measurement errors from underlying degradation in a Wiener-process model.",
+    "note": "The public reliability data index names this paper and links its 12-unit table. It contains five observations per unit, at elapsed times from 50 to 250 hours."
+  },
+  {
+    "id": "tech-zhai-led-dynamic-environments",
+    "title": "Degradation in Common Dynamic Environments",
+    "authors": "Qingqing Zhai, Zhi-Sheng Ye",
+    "year": 2018,
+    "citations": 57,
+    "dataset": "Luminous-flux decay for 16 LED tubes tested on two shared boards",
+    "datasetUrl": "https://www.xu-ancha.com/files/datasets/2/Dynamic%20Environments_Tech.zip",
+    "paperUrl": "https://doi.org/10.1080/00401706.2017.1375994",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "matlab data"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "degradation modeling",
+      "longitudinal data analysis"
+    ],
+    "bestFor": "Estimating common environmental fluctuations from two groups of degradation trajectories.",
+    "note": "The archive contains LED_data.mat and a README specifying a time vector and two observation matrices with one column per unit. The public data index links this dataset to the paper."
+  },
+  {
+    "id": "itr-peng-bivariate-machine-tool-degradation",
+    "title": "Bivariate Analysis of Incomplete Degradation Observations Based on Inverse Gaussian Processes and Copulas",
+    "authors": "Weiwen Peng, Yan-Feng Li, Yuan-Jian Yang, Shun-Peng Zhu, Hong-Zhong Huang",
+    "year": 2016,
+    "citations": 158,
+    "dataset": "Irregular paired output-power and positioning-accuracy readings from heavy machine tools",
+    "datasetUrl": "https://www.xu-ancha.com/files/datasets/2/heavy_device_ITR.txt",
+    "paperUrl": "https://doi.org/10.1109/tr.2015.2513038",
+    "access": "open",
+    "formats": [
+      "TXT"
+    ],
+    "properties": [
+      "existing-dataset",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "degradation modeling",
+      "longitudinal data analysis",
+      "copula models",
+      "missing data"
+    ],
+    "bestFor": "Estimating joint degradation and cross-channel dependence with incomplete paired observations.",
+    "note": "The public data index ties the linked table to the paper. The input has repeated positioning-accuracy and output-power observations; the model uses inverse Gaussian processes and copulas."
+  },
+  {
+    "id": "qrei-huang-askin-competing-electronic-failures",
+    "title": "Reliability analysis of electronic devices with multiple competing failure modes involving performance aging degradation",
+    "authors": "Wei Huang, Ronald G. Askin",
+    "year": 2003,
+    "citations": 127,
+    "dataset": "Electronic-device lifetimes and brightness-degradation ratios",
+    "datasetUrl": "https://www.xu-ancha.com/files/datasets/2/competingRisk_AMM.zip",
+    "paperUrl": "https://doi.org/10.1002/qre.524",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "TXT"
+    ],
+    "properties": [
+      "existing-dataset",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "degradation modeling",
+      "survival analysis",
+      "survival models",
+      "multi-state models",
+      "competing risks"
+    ],
+    "bestFor": "Distinguishing catastrophic electronic failures from a failure threshold reached along a degradation path.",
+    "note": "The public data index matches the paper. The ZIP contains failure_data.txt with lifetime in days and ratio.txt for the separate brightness trajectories."
+  },
+  {
+    "id": "pem-wu-ni-stochastic-fatigue-crack-growth",
+    "title": "A study of stochastic fatigue crack growth modeling through experimental data",
+    "authors": "W.F. Wu, C.C. Ni",
+    "year": 2003,
+    "citations": 119,
+    "dataset": "Repeated fatigue-crack lengths from 30 aluminum alloy specimens",
+    "datasetUrl": "https://www.xu-ancha.com/files/datasets/1/aluminumalloy_PEM.txt",
+    "paperUrl": "https://doi.org/10.1016/s0266-8920(02)00053-x",
+    "access": "open",
+    "formats": [
+      "TXT"
+    ],
+    "properties": [
+      "existing-dataset",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "degradation modeling",
+      "longitudinal data analysis"
+    ],
+    "bestFor": "Comparing stochastic crack-growth models using measured trajectories by load cycle.",
+    "note": "The reliability data index credits the original experiment. A sampled table shows specimen IDs and repeated crack measurements at specified load-cycle counts."
+  },
+  {
+    "id": "ress-rocchetta-led-lifetime-intervals",
+    "title": "Uncertainty analysis and interval prediction of LEDs lifetimes",
+    "authors": "Roberto Rocchetta, Zhouzhao Zhan, Willem Dirk van Driel, Alessandro Di Bucchianico",
+    "year": 2024,
+    "citations": 19,
+    "dataset": "Accelerated luminous-flux trajectories and time-to-event data for LED packages and lamps",
+    "datasetUrl": "https://github.com/Roberock/Degradation-data-LED-packages-and-lamps/tree/HEAD/LEDdata",
+    "paperUrl": "https://doi.org/10.1016/j.ress.2023.109715",
+    "access": "open",
+    "formats": [
+      "CSV",
+      "XLSX"
+    ],
+    "properties": [
+      "new-dataset",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "degradation modeling",
+      "longitudinal data analysis",
+      "survival analysis",
+      "survival models",
+      "risk prediction"
+    ],
+    "bestFor": "Separating variation across LEDs from estimation uncertainty when projecting lifetime intervals.",
+    "note": "The author repository names the paper DOI. Its archive lists six data CSVs and a time-to-event workbook; sampled rows contain device ID, elapsed time, and luminous flux."
+  },
+  {
+    "id": "sc-jedhoff-two-step-taxi-imputation",
+    "title": "Efficient uncertainty propagation in Bayesian two-step procedures",
+    "authors": "Svenja Jedhoff, Hadi Kutabi, Anne Meyer, Paul-Christian Bürkner",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Prepared New York City taxi trips and OpenStreetMap covariates for March 7, 2016",
+    "datasetUrl": "https://github.com/sjedhoff/efficient-2step-uncertainty-paper/tree/HEAD/case_study_multiple_imputation/data",
+    "paperUrl": "https://doi.org/10.1007/s11222-026-11008-2",
+    "access": "open",
+    "formats": [
+      "RDS"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "bayesian inference",
+      "missing data",
+      "multiple imputation"
+    ],
+    "bestFor": "Propagating uncertainty from imputation into a Bayesian regression without independently refitting every completed dataset.",
+    "note": "The author README names nyc_2016_03_07.rds as the prepared case input before hourly imputation; a partial read confirmed a compressed R object."
+  },
+  {
+    "id": "jcgs-marin-bnplasso-protein-activity",
+    "title": "Adaptive Shrinkage with a Nonparametric Bayesian Lasso",
+    "authors": "Santiago Marin, Bronwyn Loong, Anton H. Westveld",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Packaged protein-activity observations for the Bayesian lasso application",
+    "datasetUrl": "https://github.com/marinsantiago/bnplasso-examples/tree/HEAD/data-analyses/protein",
+    "paperUrl": "https://doi.org/10.1080/10618600.2025.2572327",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "bayesian inference",
+      "bayesian nonparametric methods",
+      "high-dimensional statistics",
+      "variable selection"
+    ],
+    "bestFor": "Comparing adaptive shrinkage and sparse regression using a Dirichlet-process prior on shrinkage rates.",
+    "note": "The paper links the author package. The repository distinguishes protein.Rdata as the observed input from held-out prediction summaries; the input returned compressed RData bytes."
+  },
+  {
+    "id": "jasa-ou-dcbats-los-angeles-particulates",
+    "title": "Scalable Bayesian Inference for Time Series via Divide and Conquer",
+    "authors": "Rihui Ou, Lachlan Astfalck, Deborshee Sen, David Dunson",
+    "year": 2026,
+    "citations": 1,
+    "dataset": "Hourly Los Angeles PM10 and PM2.5 analysis series for 2017",
+    "datasetUrl": "https://doi.org/10.6084/m9.figshare.33054670.v1",
+    "paperUrl": "https://doi.org/10.1080/01621459.2026.2688950",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "bayesian inference",
+      "time series analysis",
+      "mcmc diagnostics"
+    ],
+    "bestFor": "Comparing full-data and parallel subset MCMC for a bivariate model with changing variance.",
+    "note": "The journal ZIP contains la_pm_log_positive.csv with the imputed and transformed series used in the case study, separate from fitted interval results."
+  },
+  {
+    "id": "jmlr-zhang-tibshirani-afs-student-performance",
+    "title": "Adaptive Forward Stepwise: A Method for High Sparsity Regression",
+    "authors": "Ivy Zhang, Robert Tibshirani",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "UCI Student Performance Portuguese-course data",
+    "datasetUrl": "https://archive.ics.uci.edu/dataset/320/student+performance",
+    "paperUrl": "https://www.jmlr.org/papers/v27/25-0151.html",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "CSV"
+    ],
+    "properties": [
+      "existing-dataset",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "high-dimensional statistics",
+      "variable selection"
+    ],
+    "bestFor": "Comparing the sparsity and prediction error of adaptive forward stepwise regression and other penalized methods.",
+    "note": "Section 4 cites Cortez and identifies 649 student records. The downloaded UCI ZIP contains student-por.csv, matching the Portuguese-course data used in that example."
+  },
+  {
+    "id": "adac-rios-rs3-trim32-expression",
+    "title": "Randomized smart subset selection for high-dimensional generalized linear models with false positive control",
+    "authors": "Nicholas Rios, Zhaoxue Tong",
+    "year": 2026,
+    "citations": 1,
+    "dataset": "The abess trim32 assay table with 120 rat eye samples and 500 predictors",
+    "datasetUrl": "https://search.r-project.org/CRAN/refmans/abess/html/trim32.html",
+    "paperUrl": "https://doi.org/10.1007/s11634-026-00675-8",
+    "access": "open",
+    "formats": [
+      "R package data"
+    ],
+    "properties": [
+      "package-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "high-dimensional statistics",
+      "variable selection",
+      "best subset selection"
+    ],
+    "bestFor": "Comparing a randomized subset search and false-positive control under correlated predictors.",
+    "note": "Section 4.1 and the author ZIP script trim32.R load abess::trim32 explicitly. The CRAN source mirror returned a compressed trim32.rda file."
+  },
+  {
+    "id": "npg-kumar-bayesian-landslide-calibration",
+    "title": "Bayesian data selection to quantify the value of data for landslide runout calibration",
+    "authors": "V. Mithlesh Kumar, Anil Yildiz, Julia Kowalski",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Landslide runout calibration design, model responses and synthetic reference observations",
+    "datasetUrl": "https://doi.org/10.5281/zenodo.17120721",
+    "paperUrl": "https://doi.org/10.5194/npg-33-425-2026",
+    "access": "open-link",
+    "formats": [
+      "HDF5"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "simulation-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "bayesian inference",
+      "optimal experimental design"
+    ],
+    "bestFor": "Selecting measurements to improve parameter identification in a Bayesian calibration.",
+    "note": "The journal points to this Zenodo deposit. DataCite records the archived design inputs, simulator responses, reference values and posterior samples. The archive is not a field inventory of actual landslides."
+  },
+  {
+    "id": "epjc-astorino-samsara-transdimensional",
+    "title": "samsara: a continuous-time Markov chain Monte Carlo sampler for trans-dimensional Bayesian analysis",
+    "authors": "Gabriele Astorino, Lorenzo Valbusa Dall’Armi, Riccardo Buscicchio, Joachim Pomper, Angelo Ricciardone, Walter Del Pozzo",
+    "year": 2026,
+    "citations": 2,
+    "dataset": "Simulated Gaussian-mixture observations and noisy-series inputs for trans-dimensional sampling",
+    "datasetUrl": "https://github.com/GabriAsto/samsara-release/tree/HEAD/data",
+    "paperUrl": "https://doi.org/10.1140/epjc/s10052-026-15629-9",
+    "access": "open",
+    "formats": [
+      "NumPy arrays"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "simulation-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "bayesian inference",
+      "mixture models",
+      "mcmc diagnostics"
+    ],
+    "bestFor": "Checking continuous-time birth and death MCMC for models with an unknown number of components.",
+    "note": "The publisher names the author release. Its data/GMM/observed.npy returned a NumPy header for 1,000 observations; separate files store the resulting posterior and diagnostic output."
+  },
+  {
+    "id": "jrssb-bai-jin-conformal-selection-mimic",
+    "title": "Optimized conformal selection: powerful selective inference after data-dependent score construction",
+    "authors": "Tian Bai, Ying Jin",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "MIMIC-CXR v2.0.0 chest radiographs and reports for the selective-prediction example",
+    "datasetUrl": "https://physionet.org/content/mimic-cxr/2.0.0/",
+    "paperUrl": "https://doi.org/10.1093/jrsssb/qkag139",
+    "access": "credentialed",
+    "formats": [
+      "DICOM",
+      "TXT"
+    ],
+    "properties": [
+      "existing-dataset",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "conformal prediction",
+      "multiple testing"
+    ],
+    "bestFor": "Evaluating conformal selection with false-discovery control when prediction scores are fit using data.",
+    "note": "The article names this exact PhysioNet release for its report-generation example. The release supplies images and reports under credentialed access; it does not contain the fitted report predictions."
+  },
+  {
+    "id": "jos-parker-nonlinear-fay-herriot-acs",
+    "title": "Nonlinear Fay-Herriot Models for Small Area Estimation Using Random Weight Neural Networks",
+    "authors": "Paul A. Parker",
+    "year": 2024,
+    "citations": 8,
+    "dataset": "2021 ACS five-year California census-tract estimates, margins of error, and covariates",
+    "datasetUrl": "https://www2.census.gov/programs-surveys/acs/summary_file/2021/table-based-SF/data/5YRData/",
+    "paperUrl": "https://doi.org/10.1177/0282423X241244671",
+    "access": "open",
+    "formats": [
+      "TXT"
+    ],
+    "properties": [
+      "tabular-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "small area estimation",
+      "survey methodology",
+      "bayesian hierarchical models",
+      "bayesian inference",
+      "multilevel modeling"
+    ],
+    "bestFor": "Comparing linear and nonlinear Bayesian Fay-Herriot estimators of tract-level median household income using direct estimates and their sampling uncertainties.",
+    "note": "The author's CA_Tract_Analysis.R identifies tables B01001, B17001, B19013, and B19058. All four are listed in the key-free Census download directory; a B19013 sample contained estimate and margin-of-error columns. TIGER/Line tract boundaries are separate."
+  },
+  {
+    "id": "sm-da-silva-opsomer-nhanes-local-propensity",
+    "title": "Nonparametric propensity weighting for survey nonresponse through local polynomial regression",
+    "authors": "Damião N. da Silva, Jean D. Opsomer",
+    "year": 2009,
+    "citations": 0,
+    "dataset": "NHANES 2005-2006 demographics and sample weights, blood pressure examination, blood pressure and cholesterol questionnaire, and total cholesterol laboratory files",
+    "datasetUrl": "https://wwwn.cdc.gov/nchs/nhanes/search/DataPage.aspx?Cycle=2005-2006",
+    "paperUrl": "https://www150.statcan.gc.ca/n1/en/catalogue/12-001-X200900211039",
+    "access": "open",
+    "formats": [
+      "SAS XPT"
+    ],
+    "properties": [
+      "tabular-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "nonresponse adjustment",
+      "survey weighting",
+      "complex survey design",
+      "survey methodology",
+      "missing data"
+    ],
+    "bestFor": "Comparing local-polynomial and parametric response propensity weights under simulated unit nonresponse on a fixed complex survey sample.",
+    "note": "Section 5 uses age, systolic and diastolic blood pressure, current antihypertensive medication, and total cholesterol. CDC lists DEMO_D, BPX_D, BPQ_D and TCHOL_D. The paper generated the nonresponse indicators; the linked files are the source survey, not the derived simulation extract."
+  },
+  {
+    "id": "wb-dang-sae-poverty-mexico-brazil",
+    "title": "Evaluating Alternative Approaches to Small Area Estimation of Poverty with Survey and Census Data",
+    "authors": "Hai-Anh H. Dang, Minh Do, Partha Lahiri, Melany Gualavisi, David Newhouse, Talip Kilic, Peter Lanjouw, Roy van der Weide",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "World Bank replication intermediates derived from five rounds of Mexican and Brazilian census extracts",
+    "datasetUrl": "https://reproducibility.worldbank.org/catalog/538/study-description",
+    "paperUrl": "https://doi.org/10.1596/1813-9450-11396",
+    "access": "open-link",
+    "formats": [
+      "ZIP"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "small area estimation",
+      "survey methodology",
+      "survey weighting",
+      "complex survey design"
+    ],
+    "bestFor": "Comparing unit-, village- and area-level poverty estimators under small sample sizes, informative sampling and rescaling of survey weights.",
+    "note": "The World Bank archive states that it includes the intermediate inputs used to verify the paper exhibits. Full raw inputs are separate and have source-specific access conditions. The archive entry was inspected, but the ZIP transfer did not complete."
+  },
+  {
+    "id": "sim-liang-wu-survey-propensity-rhc",
+    "title": "Causal Inference With Survey Data: A Robust Framework for Propensity Score Weighting in Probability and Non‐Probability Samples",
+    "authors": "Wei Liang, Changbao Wu",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "ATbounds::RHC, the SUPPORT right-heart catheterization application input",
+    "datasetUrl": "https://search.r-project.org/CRAN/refmans/ATbounds/html/RHC.html",
+    "paperUrl": "https://doi.org/10.1002/sim.70420",
+    "access": "open",
+    "formats": [
+      "R package data"
+    ],
+    "properties": [
+      "package-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "survey weighting",
+      "complex survey design",
+      "survey methodology",
+      "propensity score methods",
+      "treatment effect estimation",
+      "causal inference"
+    ],
+    "bestFor": "Testing how sampling and participation weights combine with treatment propensity weights for finite-population average treatment effects.",
+    "note": "The data availability statement names the exact RHC object, and CRAN lists data/RHC.rda. The application treats SUPPORT as the nonprobability sample and uses the 2015 Current Population Survey as a probability reference. Table 9 reports the shared covariate margins."
+  },
+  {
+    "id": "sm-cahoy-sedransk-global-local-florida",
+    "title": "Improved small area inference from data integration using global-local priors",
+    "authors": "Dexter Cahoy, Joseph Sedransk",
+    "year": 2025,
+    "citations": 0,
+    "dataset": "2010 SAHIE county-level health insurance estimates and sampling uncertainty",
+    "datasetUrl": "https://www.census.gov/data/datasets/time-series/demo/sahie/estimates-acs.html",
+    "paperUrl": "https://www150.statcan.gc.ca/n1/pub/12-001-x/2025002/article/00009-eng.htm",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "CSV"
+    ],
+    "properties": [
+      "tabular-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "small area estimation",
+      "survey methodology",
+      "bayesian hierarchical models",
+      "bayesian inference",
+      "multilevel modeling"
+    ],
+    "bestFor": "Obtaining county-level SAHIE estimates and their sampling uncertainties as one input to Bayesian small area estimation.",
+    "note": "Section 3.1 identifies the 2010 SAHIE release and Florida Health CHARTS BRFSS as sources. The Census ZIP header lists sahie_2010.csv. Florida documents the 2010 county survey, but the exact historical BRFSS export and the authors' joined input table were not retrieved."
+  },
+  {
+    "id": "jos-zardetto-regenesees-sbs-calibration",
+    "title": "ReGenesees: an Advanced R System for Calibration, Estimation and Sampling Error Assessment in Complex Sample Surveys",
+    "authors": "Diego Zardetto",
+    "year": 2015,
+    "citations": 14,
+    "dataset": "ReGenesees::sbs and sbs.frame, an artificial structural business survey sample and its sampling frame",
+    "datasetUrl": "https://diegozardetto.github.io/ReGenesees/reference/sbs.html",
+    "paperUrl": "https://doi.org/10.1515/jos-2015-0013",
+    "access": "open",
+    "formats": [
+      "R package data"
+    ],
+    "properties": [
+      "package-data",
+      "simulation-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "survey weighting",
+      "complex survey design",
+      "survey methodology"
+    ],
+    "bestFor": "Testing calibration to frame totals and design-based variance estimation on a stratified sample with 6,909 units and 664 strata.",
+    "note": "Section 4.1 uses sbs and sbs.frame for model-assisted calibration; Section 5 reuses the sample for nonlinear variance estimation. The author package documents both objects and its data directory contains sbs.rda. The example is artificial, not confidential business microdata."
   }
 ]

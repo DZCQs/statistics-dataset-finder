@@ -1209,34 +1209,25 @@ export const LABEL_REGISTRY = [
       "the resource is for quantile regression or extreme value analysis without an explicitly fitted or evaluated copula model"
     ],
     evidenceTerms: ["copula models", "copula dependence", "copula estimation", "copula density", "Gaussian copula", "Archimedean copula", "vine copula", "D-vine", "C-vine", "pair-copula", "Gumbel copula", "Frank copula", "Clayton copula"]
+  },
+  {
+    name: "degradation modeling",
+    level: "mid",
+    parents: [],
+    definition: "Datasets for modeling how wear, loss of performance, or other deterioration evolves with time or cumulative exposure, with or without a failure endpoint.",
+    includeWhen: [
+      "observed or simulated degradation trajectories support estimating a statistical path model across time, usage, or stress levels",
+      "the deterioration process is modeled directly, including when it is linked to a threshold or competing failure event"
+    ],
+    avoidWhen: [
+      "the paper deposits aging data without modeling the degradation path",
+      "the analysis models only terminal lifetimes, failure labels, or shifts away from an in-control process"
+    ],
+    evidenceTerms: ["degradation path model", "degradation process", "gamma-process degradation model", "wiener-process degradation model", "stochastic degradation model", "degradation trajectories"]
   }
 ];
 
-export const LABEL_CANDIDATES = [
-  {
-    name: "degradation modeling",
-    proposedLevel: "mid",
-    proposedParents: [],
-    status: "watch",
-    definition: "Observed or simulated trajectories for modeling how degradation evolves, with or without a linked failure endpoint.",
-    currentEvidence: [
-      {
-        paperId: "tech-aghaee-turbofan-joint-failure",
-        reason: "Simulated sensor paths are modeled jointly with distinct failure modes, rather than treating only the terminal failure as observed."
-      },
-      {
-        paperId: "as-wang-nasa-battery-capacity-regeneration",
-        reason: "Measured discharge capacity paths support a stochastic model separating gradual degradation from temporary recoveries."
-      }
-    ],
-    admitWhen: [
-      "verify at least one additional paper with accessible unit-level trajectories and a statistical model of their degradation, preferably an accelerated stress or non-battery case",
-      "show that the label retrieves trajectory models not already covered by survival models or statistical process control, including both single-series and repeated-unit examples",
-      "exclude records that only deposit aging measurements"
-    ],
-    evidenceTerms: ["degradation path model", "gamma-process degradation model", "wiener-process degradation model", "stochastic degradation model"]
-  }
-];
+export const LABEL_CANDIDATES = [];
 
 export const LABEL_RULES = {
   minLabelsPerPaper: 3,
