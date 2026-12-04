@@ -123,6 +123,10 @@ const parentRules = [
     children: ["survival models", "joint models"]
   },
   {
+    label: "time series forecasting",
+    children: ["forecast combination"]
+  },
+  {
     label: "time series analysis",
     children: ["time series forecasting", "hierarchical forecasting", "time series classification", "interrupted time series", "spatio-temporal models"]
   },

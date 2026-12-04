@@ -981,6 +981,21 @@ export const LABEL_REGISTRY = [
     evidenceTerms: ["forecast", "forecasting", "time series", "competition", "future values"]
   },
   {
+    name: "forecast combination",
+    level: "low",
+    parents: ["time series forecasting"],
+    definition: "Datasets for aggregating multiple point, quantile, or distribution forecasts for the same future time-indexed target.",
+    includeWhen: [
+      "the analysis pools or learns weights for forecasts from multiple sources for a common target",
+      "the observed series and forecast inputs support evaluating the combination rule"
+    ],
+    avoidWhen: [
+      "the study compares, calibrates, or selects forecasts without combining them",
+      "the method only enforces coherence across an aggregation hierarchy without combining alternative forecasts for the same target"
+    ],
+    evidenceTerms: ["forecast combination", "forecast pooling", "forecast combinations", "combining forecasts", "linear pooling"]
+  },
+  {
     name: "time series analysis",
     level: "high",
     parents: [],
