@@ -70231,7 +70231,8 @@
     "topics": [
       "directional statistics",
       "bayesian inference",
-      "multilevel modeling"
+      "multilevel modeling",
+      "circular regression"
     ],
     "bestFor": "Learning Bayesian projected-normal circular regression, ANOVA-style contrasts, and circular mixed-effects modeling from two documented cognitive datasets.",
     "note": "Verified from the open article and bpnreg repository. The paper identifies Motor and Maps as the package datasets used throughout its complete worked analyses."
@@ -87992,12 +87993,12 @@
     "properties": [
       "existing-dataset",
       "auto-discovered",
-      "needs-review",
-      "needs-label-review"
+      "needs-review"
     ],
     "topics": [
       "directional statistics",
-      "bayesian inference"
+      "bayesian inference",
+      "circular regression"
     ],
     "bestFor": "Interpreting effects of continuous and categorical predictors in Bayesian projected-normal regression with a circular response.",
     "note": "The methods article identifies the Brunye et al. pointing-north sample of 200 students. PLOS's Experiment 1 XLSX returned spreadsheet archive bytes. It is the upstream data, not a processed regression table."
@@ -93293,5 +93294,631 @@
     ],
     "bestFor": "Estimating event-time effects and uncertainty with synthetic control when units adopt a policy on different dates.",
     "note": "The authors identify the two cleaned CSVs as the inputs to the Section 4 treatment-effect analysis. The replication package cites Harvard Dataverse DOI 10.7910/DVN/PBTTDM as the upstream dataset and documents that it contains no restricted or confidential data."
+  },
+  {
+    "id": "statcomp-tsagris-zero-compositional-response",
+    "title": "Flexible non-parametric regression models for compositional response data with zeros",
+    "authors": "Michail Tsagris, Abdulaziz Alenazi, Connie Stewart",
+    "year": 2023,
+    "citations": 0,
+    "dataset": "Glacial-till pebble compositions and total counts from compositions::Glacial",
+    "datasetUrl": "https://github.com/cran/compositions/blob/HEAD/data/Glacial.rda",
+    "paperUrl": "https://doi.org/10.1007/s11222-023-10277-5",
+    "access": "open",
+    "formats": [
+      "R package data"
+    ],
+    "properties": [
+      "existing-dataset",
+      "package-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "compositional data analysis",
+      "resampling methods"
+    ],
+    "bestFor": "Comparing alpha-nearest-neighbor and kernel regression for compositional responses that can contain zeros.",
+    "note": "Section 5.1 names compositions::Glacial and robCompositions::gemas; both packaged data files were checked. Section 5.2 also links the UCI household power series, whose submetered readings were converted to shares."
+  },
+  {
+    "id": "axioms-kurdi-nadarajah-circular-bart",
+    "title": "Bayesian Additive Regression Trees for Circular Data: A Machine Learning Framework",
+    "authors": "Talal Kurdi, Saralees Nadarajah",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Galicia Atlantic coast wind speed and directions from NPCirc::speed.wind",
+    "datasetUrl": "https://github.com/cran/NPCirc/blob/HEAD/data/speed.wind.txt.gz",
+    "paperUrl": "https://doi.org/10.3390/axioms15090653",
+    "access": "open",
+    "formats": [
+      "compressed text",
+      "R package data"
+    ],
+    "properties": [
+      "existing-dataset",
+      "package-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "circular regression",
+      "directional statistics",
+      "bayesian inference",
+      "time series forecasting",
+      "time series analysis"
+    ],
+    "bestFor": "Fitting Bayesian additive regression trees with circular responses and evaluating wind-direction prediction over time.",
+    "note": "Section 4.2 identifies speed.wind, which is included in the NPCirc source package. The linked file covers the Galicia case, not the separate London or motor-resonance cases."
+  },
+  {
+    "id": "spl-dong-melnykov-contaminated-kent-rock",
+    "title": "Contaminated Kent mixture model for clustering non-spherical directional data with heavy tails or scatter",
+    "authors": "Aqi Dong, Volodymyr Melnykov",
+    "year": 2024,
+    "citations": 1,
+    "dataset": "Two rock-site survey tables of fracture-plane dip directions and angles",
+    "datasetUrl": "https://github.com/archiedong/Directional-data-clustering",
+    "paperUrl": "https://doi.org/10.1016/j.spl.2024.110058",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "directional statistics",
+      "robust statistics",
+      "clustering",
+      "mixture models"
+    ],
+    "bestFor": "Comparing contaminated Kent mixtures with directional mixtures that do not model outliers separately.",
+    "note": "The authors identify their Rock Site case study and include Site 1.csv and Site 2.csv; a partial read returned paired angles."
+  },
+  {
+    "id": "frontenv-kida-natural-organic-matter-coda",
+    "title": "Reframing natural organic matter research through compositional data analysis",
+    "authors": "Morimaru Kida, Julian Merder, Thorsten Dittmar, Vera Pawlowsky-Glahn, Juan José Egozcue",
+    "year": 2026,
+    "citations": 6,
+    "dataset": "Compound-class composition and environmental covariates from Antarctic lakes",
+    "datasetUrl": "https://doi.org/10.6084/m9.figshare.30344623.v3",
+    "paperUrl": "https://doi.org/10.3389/fenvs.2026.1724142",
+    "access": "open",
+    "formats": [
+      "CSV",
+      "R code"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "compositional data analysis"
+    ],
+    "bestFor": "Reproducing log-ratio regression of relative compound classes on measured environmental covariates.",
+    "note": "Version 3 lists and serves the compound class CSV, a separate environmental covariate CSV, and the supplementary R script. The tables include summarized classes, not the individual molecular peaks."
+  },
+  {
+    "id": "jrssc-rivest-angular-bison-regression",
+    "title": "A General Angular Regression Model for the Analysis of Data on Animal Movement in Ecology",
+    "authors": "Louis-Paul Rivest, Thierry Duchesne, Aurélien Nicosia, Daniel Fortin",
+    "year": 2016,
+    "citations": 36,
+    "dataset": "Reduced bison movement dataset with derived angles, step lengths and displacement covariates",
+    "datasetUrl": "https://github.com/AurelienNicosiaULaval/CircularRegression/blob/HEAD/data/bison.rda",
+    "paperUrl": "https://doi.org/10.1111/rssc.12124",
+    "access": "open",
+    "formats": [
+      "R package data"
+    ],
+    "properties": [
+      "existing-dataset",
+      "package-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "circular regression",
+      "directional statistics",
+      "longitudinal data analysis"
+    ],
+    "bestFor": "Fitting angular regression to repeated movement directions with multiple directional predictors.",
+    "note": "The package manual identifies bison as a reduced teaching dataset derived from the 2016 application. The linked file does not provide raw GPS records or a full reconstruction."
+  },
+  {
+    "id": "cjs-rivest-kato-sandhopper-random-effects",
+    "title": "A random-effects model for clustered circular data",
+    "authors": "Louis-Paul Rivest, Shogo Kato",
+    "year": 2019,
+    "citations": 0,
+    "dataset": "Repeated sandhopper escape orientations and environmental directions and wind speed",
+    "datasetUrl": "https://github.com/AurelienNicosiaULaval/CircularRegression/blob/HEAD/data/Sandhopper.rda",
+    "paperUrl": "https://doi.org/10.1002/cjs.11520",
+    "access": "open",
+    "formats": [
+      "R package data"
+    ],
+    "properties": [
+      "existing-dataset",
+      "package-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "circular regression",
+      "directional statistics",
+      "longitudinal data analysis",
+      "multilevel modeling"
+    ],
+    "bestFor": "Estimating wind and solar effects and dependence among repeated orientations using a circular random-intercept model.",
+    "note": "The package manual identifies Sandhopper as the processed example used in the paper. The package also includes sandhopper_trials, a long-format version with angles in radians."
+  },
+  {
+    "id": "biomet-rivest-noshiro-circular-circular",
+    "title": "A decentred predictor for circular-circular regression",
+    "authors": "Louis-Paul Rivest",
+    "year": 1997,
+    "citations": 0,
+    "dataset": "Noshiro earthquake movement and steepest-descent directions after duplicate removal",
+    "datasetUrl": "https://github.com/AurelienNicosiaULaval/CircularRegression/blob/HEAD/data/noshiro.rda",
+    "paperUrl": "https://doi.org/10.1093/biomet/84.3.717",
+    "access": "open",
+    "formats": [
+      "R package data"
+    ],
+    "properties": [
+      "existing-dataset",
+      "package-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "circular regression",
+      "directional statistics"
+    ],
+    "bestFor": "Predicting one measured direction from another using a decentered circular predictor.",
+    "note": "The package manual traces Noshiro to the author and the original application. The file contains 678 location records after removing duplicates; the manual does not specify angular units."
+  },
+  {
+    "id": "aai-prabuchandran-compositional-changepoints",
+    "title": "Change point detection for compositional multivariate data",
+    "authors": "Prabuchandran K. J., Nitin Singh, Pankaj Dayama, Ashutosh Agarwal, Vinayaka Pandit",
+    "year": 2021,
+    "citations": 14,
+    "dataset": "UCI Daily and Sports Activities sensor recordings used to assemble sequences with activity changes",
+    "datasetUrl": "https://archive.ics.uci.edu/dataset/256/daily+and+sports+activities",
+    "paperUrl": "https://doi.org/10.1007/s10489-021-02321-6",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "sensor time series"
+    ],
+    "properties": [
+      "existing-dataset",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "change point detection",
+      "time series analysis"
+    ],
+    "bestFor": "Benchmarking multivariate change-point detection on sensor windows composed into sequences with known activity transitions.",
+    "note": "The authors identify the UCI dataset for the human-activity experiment. The underlying ZIP is public; the paper describes how segments were sampled and joined. The separate cement-mill dataset is not claimed."
+  },
+  {
+    "id": "aoas-schwob-spatial-hyperspheric-compositions",
+    "title": "Spatial hyperspheric models for compositional data",
+    "authors": "Michael R. Schwob, Mevin B. Hooten, Nicholas M. Calzada, Timothy H. Keitt",
+    "year": 2025,
+    "citations": 0,
+    "dataset": "Prepared downy woodpecker call-class proportions and climate covariates",
+    "datasetUrl": "https://github.com/michaelschwob/Spatial-Hyperspheric-Models/tree/HEAD/Downy-Woodpecker-Bioacoustics/downy-woodpecker",
+    "paperUrl": "https://doi.org/10.1214/25-AOAS2082",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "compositional data analysis",
+      "directional statistics",
+      "spatial statistics",
+      "bayesian inference"
+    ],
+    "bestFor": "Fitting spatial models to compositions with zeros using a directional distribution and evaluating how class proportions vary with climate.",
+    "note": "The authors link the published paper. The spatial application loads NE_3_5.RData and seasonal prediction-grid inputs in the linked directory and its grid_data subdirectory."
+  },
+  {
+    "id": "srep-ailer-instrumental-compositional-treatments",
+    "title": "Instrumental variable estimation for compositional treatments",
+    "authors": "Elisabeth Ailer, Christian L. Müller, Niki Kilbertus",
+    "year": 2025,
+    "citations": 0,
+    "dataset": "Processed animal-study compositional counts and body weights used in the instrumental-variable illustration",
+    "datasetUrl": "https://github.com/EAiler/causal-compositions/tree/HEAD/input/data",
+    "paperUrl": "https://doi.org/10.1038/s41598-025-89204-9",
+    "access": "open",
+    "formats": [
+      "RData",
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "compositional data analysis",
+      "causal inference",
+      "instrumental variables",
+      "treatment effect estimation",
+      "randomized experiments"
+    ],
+    "bestFor": "Evaluating instrumental-variable estimators when the treatment is represented as a composition rather than a scalar.",
+    "note": "The data availability statement identifies input/data. The repository lists genus.Rdata, phy.Rdata, FinalBodyWeight.csv, and separate preprocessing notebooks. The article uses original randomized assignment as the instrument."
+  },
+  {
+    "id": "mathgeo-boogaart-robust-regression-gemas",
+    "title": "Classical and Robust Regression Analysis with Compositional Data",
+    "authors": "K. G. van den Boogaart, P. Filzmoser, K. Hron, M. Templ, R. Tolosana-Delgado",
+    "year": 2021,
+    "citations": 0,
+    "dataset": "Upstream GEMAS agricultural topsoil data with elemental concentrations, temperature, and precipitation",
+    "datasetUrl": "https://github.com/cran/robCompositions/blob/HEAD/data/gemas.rda",
+    "paperUrl": "https://doi.org/10.1007/s11004-020-09895-w",
+    "access": "open",
+    "formats": [
+      "R package data"
+    ],
+    "properties": [
+      "existing-dataset",
+      "package-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "compositional data analysis",
+      "robust statistics",
+      "resampling methods"
+    ],
+    "bestFor": "Comparing classical and robust MM regression and testing compositional balance coefficients with a robust bootstrap.",
+    "note": "Section 5.1 analyzes 2,095 GEMAS samples. The upstream package object has 2,108 rows, with elemental measurements and climate averages for balance regressions. It does not include the paper-specific selection, soil pH, or climate zones."
+  },
+  {
+    "id": "jge-schroder-georgina-groundwater-composition",
+    "title": "Multivariate compositional analysis of groundwater geochemistry in the Georgina Basin: New insights for sediment-hosted mineral systems",
+    "authors": "Ivan Frederick Schroder, Patrice de Caritat, David Huston, David Champion",
+    "year": 2025,
+    "citations": 4,
+    "dataset": "Georgina Basin groundwater sample chemistry, metadata, and derived variables",
+    "datasetUrl": "https://ars.els-cdn.com/content/image/1-s2.0-S037567422500189X-mmc2.xlsx",
+    "paperUrl": "https://doi.org/10.1016/j.gexplo.2025.107857",
+    "access": "open",
+    "formats": [
+      "XLSX",
+      "data dictionary"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "compositional data analysis",
+      "robust statistics",
+      "dimension reduction",
+      "high-dimensional statistics",
+      "clustering"
+    ],
+    "bestFor": "Reusing groundwater compositions to compare robust principal components and clusters across geological settings.",
+    "note": "The publisher workbook contains Dataset, rPCA results, and Data Dictionary sheets. The companion supplement distinguishes the analyzed aquifer subset from the upstream regional survey."
+  },
+  {
+    "id": "jpc-stief-pronto-multiphase-benchmark",
+    "title": "A heterogeneous benchmark dataset for data analytics: Multiphase flow facility case study",
+    "authors": "Anna Stief, Ruomu Tan, Yi Cao, James R. Ottewill, Nina F. Thornhill, Jerzy Baranowski",
+    "year": 2019,
+    "citations": 0,
+    "dataset": "PRONTO benchmark process measurements and documented operating conditions from a multiphase flow facility",
+    "datasetUrl": "https://zenodo.org/records/1341583",
+    "paperUrl": "https://doi.org/10.1016/j.jprocont.2019.04.009",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "PDF technical report"
+    ],
+    "properties": [
+      "existing-dataset",
+      "benchmark",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "statistical process control",
+      "time series analysis"
+    ],
+    "bestFor": "Evaluating industrial condition monitoring and fault diagnosis on measurements recorded under heterogeneous conditions.",
+    "note": "The deposit cites this independent original benchmark paper, identifies the technical report, and lists the data ZIP. A separate catalog paper uses a subset for change-point detection."
+  },
+  {
+    "id": "jmlr-romano-focus-cloudwatch",
+    "title": "Fast Online Changepoint Detection via Functional Pruning CUSUM Statistics",
+    "authors": "Gaetano Romano, Idris A. Eckley, Paul Fearnhead, Guillem Rigaill",
+    "year": 2023,
+    "citations": 0,
+    "dataset": "Numenta Anomaly Benchmark AWS CloudWatch CPU-utilization series and anomaly annotations",
+    "datasetUrl": "https://github.com/numenta/NAB/tree/master/data/realAWSCloudwatch",
+    "paperUrl": "https://www.jmlr.org/papers/v24/21-1230.html",
+    "access": "open",
+    "formats": [
+      "CSV",
+      "JSON labels"
+    ],
+    "properties": [
+      "existing-dataset",
+      "benchmark",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "change point detection",
+      "time series analysis",
+      "statistical process control"
+    ],
+    "bestFor": "Comparing online mean-shift detection, false alarms, and detection delay in monitored server metrics.",
+    "note": "Section 5 uses the CPU-utilization series from NAB, not all CloudWatch metrics. The archive separates the CSVs from labels/combined_labels.json."
+  },
+  {
+    "id": "cmes-gedda-pronto-change-points",
+    "title": "Change Point Detection for Process Data Analytics Applied to a Multiphase Flow Facility",
+    "authors": "Rebecca Gedda, Larisa Beilina, Ruomu Tan",
+    "year": 2023,
+    "citations": 0,
+    "dataset": "PRONTO multiphase-flow benchmark: air and water inlet flows with recorded operating-mode changes",
+    "datasetUrl": "https://zenodo.org/records/1341583",
+    "paperUrl": "https://doi.org/10.32604/cmes.2022.019764",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "PDF technical report"
+    ],
+    "properties": [
+      "existing-dataset",
+      "benchmark",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "change point detection",
+      "statistical process control",
+      "time series analysis"
+    ],
+    "bestFor": "Comparing cost-based and Bayesian segmentation on sensor traces with recorded changes in industrial operating mode.",
+    "note": "Section 3.1 and Figure 6 identify Air In 1, Air In 2, Water In 1, and Water In 2. Zenodo lists PRONTO benchmark case study.zip and its technical report; some late mode changes were not recorded."
+  },
+  {
+    "id": "jasa-fearnhead-rigaill-welllog-outliers",
+    "title": "Changepoint Detection in the Presence of Outliers",
+    "authors": "Paul Fearnhead, Guillem Rigaill",
+    "year": 2019,
+    "citations": 0,
+    "dataset": "Borehole nuclear magnetic response, including the original observations with outliers (changepoint.influence::welldata)",
+    "datasetUrl": "https://search.r-project.org/CRAN/refmans/changepoint.influence/html/welldata.html",
+    "paperUrl": "https://doi.org/10.1080/01621459.2017.1385466",
+    "access": "open",
+    "formats": [
+      "R package data"
+    ],
+    "properties": [
+      "package-data",
+      "existing-dataset",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "change point detection",
+      "robust statistics"
+    ],
+    "bestFor": "Testing whether a bounded loss distinguishes changes in rock strata from isolated or clustered measurement outliers.",
+    "note": "Figure 1 and Section 5.3 analyze the well-log series with and without outliers. CRAN documents the original 4,050-value vector, not the cleaned or rescaled article inputs."
+  },
+  {
+    "id": "jasa-raymaekers-rousseeuw-cellmcd-topgear",
+    "title": "The Cellwise Minimum Covariance Determinant Estimator",
+    "authors": "Jakob Raymaekers, Peter J. Rousseeuw",
+    "year": 2024,
+    "citations": 0,
+    "dataset": "robustHD::TopGear, BBC vehicle specifications and performance measurements",
+    "datasetUrl": "https://search.r-project.org/CRAN/refmans/robustHD/html/TopGear.html",
+    "paperUrl": "https://doi.org/10.1080/01621459.2023.2267777",
+    "access": "open",
+    "formats": [
+      "R package data",
+      "R vignette"
+    ],
+    "properties": [
+      "package-data",
+      "existing-dataset",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "robust statistics"
+    ],
+    "bestFor": "Estimating a multivariate covariance matrix when individual measurements within otherwise usable records can be outlying.",
+    "note": "Section 5 uses 11 numeric vehicle variables. The authors' cellWise vignette loads TopGear from robustHD and documents the selection from the 297-row, 32-column source."
+  },
+  {
+    "id": "ecosta-mayrhofer-filzmoser-shapley-vienna",
+    "title": "Multivariate outlier explanations using Shapley values and Mahalanobis distances",
+    "authors": "Marcus Mayrhofer, Peter Filzmoser",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "ShapleyOutlier::WeatherVienna, monthly weather measurements from the Hohe Warte station",
+    "datasetUrl": "https://search.r-project.org/CRAN/refmans/ShapleyOutlier/html/WeatherVienna.html",
+    "paperUrl": "https://doi.org/10.1016/j.ecosta.2023.04.003",
+    "access": "open",
+    "formats": [
+      "R package data",
+      "R vignette"
+    ],
+    "properties": [
+      "package-data",
+      "existing-dataset",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "robust statistics"
+    ],
+    "bestFor": "Explaining which measured variables contribute to multivariate outlyingness under a robust covariance fit.",
+    "note": "The article's data statement identifies the package weather example and Section 5 vignette. CRAN documents WeatherVienna as 1,804 rows by 25 columns, starting in April 1872."
+  },
+  {
+    "id": "wires-rousseeuw-hubert-robust-anomaly-mortality",
+    "title": "Anomaly detection by robust statistics",
+    "authors": "Peter J. Rousseeuw, Mia Hubert",
+    "year": 2018,
+    "citations": 0,
+    "dataset": "French male mortality by age and year (cellWise::data_mortality)",
+    "datasetUrl": "https://search.r-project.org/CRAN/refmans/cellWise/html/data_mortality.html",
+    "paperUrl": "https://doi.org/10.1002/widm.1236",
+    "access": "open",
+    "formats": [
+      "R package data"
+    ],
+    "properties": [
+      "package-data",
+      "existing-dataset",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "robust statistics",
+      "dimension reduction",
+      "high-dimensional statistics"
+    ],
+    "bestFor": "Comparing rowwise robust principal components with cellwise anomaly detection in age-by-year mortality records.",
+    "note": "Figure 8 uses 1816-2010. The CRAN object extends through 2013; retain 1816-2010 when matching the figure."
+  },
+  {
+    "id": "jas-shang-functional-electricity-adelaide",
+    "title": "Functional time series approach for forecasting very short-term electricity demand",
+    "authors": "Han Lin Shang",
+    "year": 2013,
+    "citations": 0,
+    "dataset": "fds::SAelectdemand and weekday-specific objects, half-hourly electricity demand in Adelaide, 1997-2007",
+    "datasetUrl": "https://search.r-project.org/CRAN/refmans/fds/html/Electricitydemand.html",
+    "paperUrl": "https://doi.org/10.1080/02664763.2012.740619",
+    "access": "open",
+    "formats": [
+      "R package data"
+    ],
+    "properties": [
+      "package-data",
+      "existing-dataset",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "functional data analysis",
+      "dimension reduction",
+      "high-dimensional statistics",
+      "time series forecasting",
+      "time series analysis",
+      "resampling methods"
+    ],
+    "bestFor": "Testing functional principal-component forecasts and bootstrap prediction intervals as new readings arrive within a day.",
+    "note": "The journal identifies the South Australian half-hourly weekday curves. CRAN documents the matching Adelaide series in SAelectdemand and mondaydemand through sundaydemand."
+  },
+  {
+    "id": "jmva-elias-jimenez-shang-projection-electricity",
+    "title": "On projection methods for functional time series forecasting",
+    "authors": "Antonio Elías, Raúl Jiménez, Han Lin Shang",
+    "year": 2022,
+    "citations": 0,
+    "dataset": "nnFTS::electricityDemand, Spanish electricity demand at ten-minute intervals, 2014-2018",
+    "datasetUrl": "https://github.com/aefdz/nnFTS#spanish-electricity-demand-example",
+    "paperUrl": "https://doi.org/10.1016/j.jmva.2021.104890",
+    "access": "open",
+    "formats": [
+      "R package data",
+      "R example code"
+    ],
+    "properties": [
+      "package-data",
+      "existing-dataset",
+      "time-series-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "functional data analysis",
+      "high-dimensional statistics",
+      "time series forecasting",
+      "time series analysis"
+    ],
+    "bestFor": "Comparing nearest-neighbor and curve-envelope forecasts for complete days and for days observed only in part.",
+    "note": "Section 5.1 specifies the dates and ten-minute sampling. The authors' package README names electricityDemand and demonstrates the end-of-2018 forecasting example. This record links only the electricity application."
+  },
+  {
+    "id": "rj-shang-ftsa-australian-fertility",
+    "title": "ftsa: An R Package for Analyzing Functional Time Series",
+    "authors": "Han Lin Shang",
+    "year": 2013,
+    "citations": 0,
+    "dataset": "rainbow::Australiafertility, annual Australian age-specific fertility curves for ages 15-49, 1921-2006",
+    "datasetUrl": "https://search.r-project.org/CRAN/refmans/rainbow/html/Australiafertility.html",
+    "paperUrl": "https://doi.org/10.32614/RJ-2013-006",
+    "access": "open",
+    "formats": [
+      "R package data"
+    ],
+    "properties": [
+      "package-data",
+      "existing-dataset",
+      "time-series-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "functional data analysis",
+      "dimension reduction",
+      "high-dimensional statistics",
+      "time series forecasting",
+      "time series analysis"
+    ],
+    "bestFor": "Decomposing annual age profiles into functional principal components and forecasting the associated score series.",
+    "note": "The R Journal identifies Australian Bureau of Statistics table 38 and the full age and year ranges. CRAN documents those same ranges under Australiafertility."
   }
 ]

@@ -924,6 +924,21 @@ export const LABEL_REGISTRY = [
     evidenceTerms: ["directional statistics", "directional data", "circular data", "spherical data", "axial data", "circular regression", "circular density", "multivariate circular", "von mises", "wrapped cauchy", "nonnegative trigonometric sums"]
   },
   {
+    name: "circular regression",
+    level: "mid",
+    parents: ["directional statistics"],
+    definition: "Datasets for regression in which a response or predictor is an angle on the circle and the model explicitly accounts for its periodicity.",
+    includeWhen: [
+      "the analysis estimates a conditional angle, angular distribution, or relationship with a circular predictor",
+      "the accessible data include the angles and responses or predictors needed for a circular regression example"
+    ],
+    avoidWhen: [
+      "the paper only estimates a marginal circular density, clusters directions, or tests directional uniformity",
+      "the analysis uses geographic coordinates as locations but does not model a circular variable"
+    ],
+    evidenceTerms: ["circular regression", "angular regression", "circular-circular regression", "circular-linear regression", "circular response", "circular predictor"]
+  },
+  {
     name: "spatial statistics",
     level: "high",
     parents: [],

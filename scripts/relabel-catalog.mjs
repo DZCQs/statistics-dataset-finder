@@ -16,6 +16,8 @@ const topicExclusions = new Map([
   ["mee-movehmm-animal-movement", new Set(["longitudinal data analysis"])],
   ["mee-momentuhmm-generalized-animal-movement", new Set(["longitudinal data analysis"])],
   ["frontiers-one-direction-circular-tutorial", new Set(["longitudinal data analysis"])],
+  ["srep-ailer-instrumental-compositional-treatments", new Set(["quasi-experimental designs"])],
+  ["aai-prabuchandran-compositional-changepoints", new Set(["compositional data analysis"])],
   ["jqt-ph1xbar-phase-one-shewhart", new Set(["multilevel modeling"])],
   ["srep-adaptive-melodic-discrimination", new Set(["measurement error models"])],
   ["jcgs-bayesian-change-point-variable-selection", new Set(["high-dimensional statistics"])],
@@ -133,6 +135,10 @@ const parentRules = [
   {
     label: "spatial statistics",
     children: ["spatio-temporal models"]
+  },
+  {
+    label: "directional statistics",
+    children: ["circular regression"]
   },
   {
     label: "high-dimensional statistics",
