@@ -93920,5 +93920,647 @@
     ],
     "bestFor": "Decomposing annual age profiles into functional principal components and forecasting the associated score series.",
     "note": "The R Journal identifies Australian Bureau of Statistics table 38 and the full age and year ranges. CRAN documents those same ranges under Australiafertility."
+  },
+  {
+    "id": "jaere-proctor-carleton-sum-satellite-mi",
+    "title": "Parameter recovery using remotely sensed variables",
+    "authors": "Jonathan Proctor, Tamma Carleton, Sandy Sum",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Satellite and ground-truth benchmark measurements with PRISM climate variables, plus county-level pollution panel inputs",
+    "datasetUrl": "https://doi.org/10.7910/DVN/XW0AUT",
+    "paperUrl": "https://doi.org/10.1086/742595",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "R data",
+      "Stata data"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "measurement error models",
+      "multiple imputation",
+      "missing data",
+      "panel data methods",
+      "longitudinal data analysis"
+    ],
+    "bestFor": "Testing parameter recovery when remotely sensed variables replace error-free covariates in cross-sectional and panel regressions.",
+    "note": "The authors identify the MOSAIKS and PRISM input as data/simulations/df.rds. The ZIP directory confirms combined.dta and combined_from1997.dta in the pollution application folder; the guide documents construction of the county-month panel. Two applications require separate author access."
+  },
+  {
+    "id": "pan-fong-tyler-predictions-regression-covariates",
+    "title": "Machine Learning Predictions as Regression Covariates",
+    "authors": "Christian Fong, Matthew Tyler",
+    "year": 2021,
+    "citations": 0,
+    "dataset": "2016 Cooperative Congressional Election Study input for the predicted-covariate application",
+    "datasetUrl": "https://doi.org/10.7910/DVN/QQHBHY",
+    "paperUrl": "https://doi.org/10.1017/pan.2020.38",
+    "access": "open",
+    "formats": [
+      "Stata data",
+      "R code"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "measurement error models"
+    ],
+    "bestFor": "Correcting downstream regression inference when a covariate is supplied by a classifier.",
+    "note": "The paper cites this Dataverse preservation copy. It lists the unrestricted CCES16_Common_OUTPUT_Feb2018_VV.dta and the cces_application.R analysis script."
+  },
+  {
+    "id": "pnas-wang-mccormick-leek-predicted-outcomes",
+    "title": "Methods for correcting inference based on outcomes predicted by machine learning",
+    "authors": "Siruo Wang, Tyler H. McCormick, Jeffrey T. Leek",
+    "year": 2020,
+    "citations": 61,
+    "dataset": "OSF replication files and postpi data for inference with model-predicted outcomes",
+    "datasetUrl": "https://osf.io/g4w28/",
+    "paperUrl": "https://doi.org/10.1073/pnas.2001238117",
+    "access": "open",
+    "formats": [
+      "RData",
+      "RDS",
+      "R code"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "measurement error models"
+    ],
+    "bestFor": "Adjusting regression coefficients and uncertainty for errors in a model-predicted response.",
+    "note": "The article names this OSF project as the replication deposit. Its public inventory lists RINdata.Rda and Breast_TISSUE_results.rds alongside figure and simulation scripts. The separate postpi package ships worked data objects."
+  },
+  {
+    "id": "dib-rassenfosse-seliger-imputed-patent-information",
+    "title": "Imputation of missing information in worldwide patent data",
+    "authors": "Gaétan de Rassenfosse, Florian Seliger",
+    "year": 2021,
+    "citations": 12,
+    "dataset": "Imputed country codes for worldwide patent applicants and inventors, with separate patent class tables",
+    "datasetUrl": "https://dataverse.harvard.edu/dataverse/imputation_worldwide_patent_data",
+    "paperUrl": "https://doi.org/10.1016/j.dib.2020.106615",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "text data"
+    ],
+    "properties": [
+      "data-paper",
+      "replication-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "missing data"
+    ],
+    "bestFor": "Comparing deterministic recovery of missing fields through equivalent patent filings and technology mappings.",
+    "note": "The paper cites Dataverse deposits XNTL0W for applicants, U5BUCT for inventors, and NTSV0L for technology classes. Each inventory lists unrestricted ZIP files. These are released imputation outputs."
+  },
+  {
+    "id": "sd-rassenfosse-kozak-seliger-patent-geocodes",
+    "title": "Geocoding of worldwide patent data",
+    "authors": "Gaétan de Rassenfosse, Jan Kozak, Florian Seliger",
+    "year": 2019,
+    "citations": 0,
+    "dataset": "Worldwide first-filing patent geocodes with location provenance fields",
+    "datasetUrl": "https://doi.org/10.7910/DVN/OTTBDX",
+    "paperUrl": "https://doi.org/10.1038/s41597-019-0264-6",
+    "access": "open",
+    "formats": [
+      "compressed text"
+    ],
+    "properties": [
+      "data-paper",
+      "existing-dataset",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "missing data"
+    ],
+    "bestFor": "Evaluating recovery and coverage of missing patent locations using information from related filings.",
+    "note": "The paper identifies geoc_inv and geoc_app, with fields recording how locations were recovered. This is the geocoding release, distinct from the later country-code and technology-class deposits."
+  },
+  {
+    "id": "biomj-skarstein-martino-muff-inla-mismeasured-missing",
+    "title": "A joint Bayesian framework for missing data and measurement error using integrated nested Laplace approximations",
+    "authors": "Emma Skarstein, Sara Martino, Stefanie Muff",
+    "year": 2023,
+    "citations": 0,
+    "dataset": "Prepared NHANES-derived repeated blood-pressure and time-to-event example, plus simulated covariates",
+    "datasetUrl": "https://github.com/emmaskarstein/Missing-data-and-measurement-error/tree/HEAD/data",
+    "paperUrl": "https://doi.org/10.1002/bimj.202300078",
+    "access": "open",
+    "formats": [
+      "CSV",
+      "R code"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "bayesian inference",
+      "measurement error models",
+      "missing data",
+      "survival models",
+      "survival analysis"
+    ],
+    "bestFor": "Fitting a joint Bayesian correction for missing and error-prone covariates in regression and survival models.",
+    "note": "The article links author supporting material. The data folder lists bloodpressure.csv for the prepared example and simulated_data.csv for the simulation study."
+  },
+  {
+    "id": "plos-stoklosa-hwang-warton-refitme",
+    "title": "A general algorithm for error-in-variables regression modelling using Monte Carlo expectation maximization",
+    "authors": "Jakub Stoklosa, Wen-Han Hwang, David I. Warton",
+    "year": 2023,
+    "citations": 3,
+    "dataset": "Packaged inputs for eucalypt point-process regression and Prinia capture-recapture with imprecise covariates",
+    "datasetUrl": "https://github.com/JakubStats/refitME/tree/HEAD/data",
+    "paperUrl": "https://doi.org/10.1371/journal.pone.0283798",
+    "access": "open",
+    "formats": [
+      "RData",
+      "R package data"
+    ],
+    "properties": [
+      "existing-dataset",
+      "package-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "measurement error models",
+      "spatial statistics"
+    ],
+    "bestFor": "Applying Monte Carlo expectation maximization to fit regression and point-process models with covariate error.",
+    "note": "The PLOS availability statement links refitME. Its data folder lists Corymbiaeximiadata.RData and Priniadata.RData, corresponding to the point-process and capture-recapture applications."
+  },
+  {
+    "id": "sim-oh-shepherd-lumley-shaw-raking-calibration",
+    "title": "Raking and regression calibration: Methods to address bias from correlated covariate and time-to-event error",
+    "authors": "Eric J. Oh, Bryan E. Shepherd, Thomas Lumley, Pamela A. Shaw",
+    "year": 2021,
+    "citations": 0,
+    "dataset": "Synthetic event-time and covariate inputs with a validation subset",
+    "datasetUrl": "https://github.com/ericoh17/RRCME/tree/HEAD/data",
+    "paperUrl": "https://doi.org/10.1002/sim.8793",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "synthetic-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "measurement error models",
+      "survival models",
+      "survival analysis"
+    ],
+    "bestFor": "Comparing regression calibration and generalized raking for Cox models with correlated measurement errors.",
+    "note": "The published availability statement distinguishes restricted clinic records from the public synthetic example. The source includes example_full_dat.RData and example_valid_subset_cc.RData."
+  },
+  {
+    "id": "mee-gabor-positional-error-virtual-species",
+    "title": "Positional errors in species distribution modelling are not overcome by the coarser grains of analysis",
+    "authors": "Lukáš Gábor, Walter Jetz, Muyang Lu, Duccio Rocchini, Anna F. Cord, Marco Malavasi, Alejandra Zarzo-Arias, Vojtěch Barták, Vítězslav Moudrý",
+    "year": 2022,
+    "citations": 0,
+    "dataset": "Virtual species object used to generate and shift simulated occurrence observations",
+    "datasetUrl": "https://doi.org/10.5061/dryad.79cnp5hx3",
+    "paperUrl": "https://doi.org/10.1111/2041-210X.13956",
+    "access": "open",
+    "formats": [
+      "virtual species object",
+      "R code"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "synthetic-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "measurement error models",
+      "spatial statistics"
+    ],
+    "bestFor": "Studying how positional measurement error and spatial aggregation affect fitted distribution models.",
+    "note": "The paper names Dryad as the home of the vs object and shifting script; its inventory lists virtualSpecies. The separately controlled LiDAR data are not included."
+  },
+  {
+    "id": "survmeth-yang-reiter-mnar-cps-auxiliary",
+    "title": "Imputation of nonignorable missing data in surveys using auxiliary margins via hot deck and sequential imputation",
+    "authors": "Yanjiao Yang, Jerome P. Reiter",
+    "year": 2025,
+    "citations": 0,
+    "dataset": "Upstream November 2018 CPS Voting and Registration Supplement for the North Carolina example",
+    "datasetUrl": "https://www2.census.gov/programs-surveys/cps/datasets/2018/supp/",
+    "paperUrl": "https://www150.statcan.gc.ca/n1/pub/12-001-x/2025001/article/00004-eng.htm",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "fixed-width data"
+    ],
+    "properties": [
+      "existing-dataset",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "missing data",
+      "nonignorable missing data",
+      "multiple imputation",
+      "nonresponse adjustment",
+      "survey methodology"
+    ],
+    "bestFor": "Comparing hot deck and sequential multiple imputation with auxiliary margins for survey unit and item nonresponse.",
+    "note": "Section 5 identifies the North Carolina CPS subset, additional variables from cps.ipums.org, and separate turnout and ACS margins. Census nov18pub.zip is the upstream file, not the IPUMS extract or the prepared CSV."
+  },
+  {
+    "id": "jssam-tang-hillygus-reiter-vote-margins",
+    "title": "Using Auxiliary Marginal Distributions in Imputations for Nonresponse while Accounting for Survey Weights, with Application to Estimating Voter Turnout",
+    "authors": "Jiurui Tang, D Sunshine Hillygus, Jerome P Reiter",
+    "year": 2024,
+    "citations": 5,
+    "dataset": "Upstream November 2018 CPS Voting and Registration Supplement for weighted turnout estimation",
+    "datasetUrl": "https://www2.census.gov/programs-surveys/cps/datasets/2018/supp/",
+    "paperUrl": "https://doi.org/10.1093/jssam/smad033",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "fixed-width data"
+    ],
+    "properties": [
+      "existing-dataset",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "missing data",
+      "nonignorable missing data",
+      "multiple imputation",
+      "survey methodology",
+      "complex survey design",
+      "survey weighting"
+    ],
+    "bestFor": "Reconciling survey-weighted imputations with external margins for voter turnout.",
+    "note": "Section 4.1 uses the 2018 North Carolina supplement via IPUMS, adds unit nonresponse records, and uses external turnout and ACS margins. Census nov18pub.zip is the open upstream file, not the augmented analysis table."
+  },
+  {
+    "id": "appsci-magyari-haidu-river-gap-self-imputation",
+    "title": "Experimental Comparative Study on Self-Imputation Methods and Their Quality Assessment for Monthly River Flow Data with Gaps: Case Study to Mures River",
+    "authors": "Zsolt Magyari-Sáska, Ionel Haidu, Attila Magyari-Sáska",
+    "year": 2025,
+    "citations": 0,
+    "dataset": "Original monthly Mures River flows and published masked, imputed, and remasked series",
+    "datasetUrl": "https://github.com/zsmagyari/SelfImpute",
+    "paperUrl": "https://doi.org/10.3390/app15031242",
+    "access": "open",
+    "formats": [
+      "CSV",
+      "R code"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "missing data",
+      "time series analysis"
+    ],
+    "bestFor": "Comparing self-imputation and validation when historical river flow series have gaps.",
+    "note": "The authors identify the Originals, Masked, Imputed, and Remasked folders and document the four missingness proportions."
+  },
+  {
+    "id": "climate-rozinholli-uscrn-gap-imputation",
+    "title": "A Stochastic Framework for Meteorological Data Imputation Under Varying Missingness Conditions",
+    "authors": "Tiago Alexandre Rozinholli, Vinícius Villa e Vila, Marcos Roberto Benso, Patricia Angélica Alves Marques",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Daily USCRN Champaign and Yuma station observations for 2021-2025",
+    "datasetUrl": "https://www.ncei.noaa.gov/pub/data/uscrn/products/daily01/",
+    "paperUrl": "https://doi.org/10.3390/cli14110251",
+    "access": "open",
+    "formats": [
+      "fixed-width text"
+    ],
+    "properties": [
+      "existing-dataset",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "missing data",
+      "time series analysis"
+    ],
+    "bestFor": "Comparing interpolation, temporal models, and covariate-based imputation across gap lengths.",
+    "note": "The paper documents these two USCRN sites and the five-year period. NOAA directories list the IL_Champaign_9_SW and AZ_Yuma_27_ENE series. The link covers the US application, not the Brazilian cases."
+  },
+  {
+    "id": "cce-kazadi-mbamba-wastewater-imputation",
+    "title": "Enhancing data quality in wastewater processes: Missing data imputation with deep Variational Autoencoders and genetic algorithms",
+    "authors": "Christian Kazadi Mbamba, Philip Keymer, Maira Alvi, Sebastian O. N. Topalian, Fareed Ud Din, Damien J. Batstone",
+    "year": 2025,
+    "citations": 0,
+    "dataset": "Prepared wastewater facility operating time series in the author analysis repository",
+    "datasetUrl": "https://github.com/Flourisher7/Deep_VAE_AutoML/blob/HEAD/Data/raw_data.csv",
+    "paperUrl": "https://doi.org/10.1016/j.compchemeng.2025.109123",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "missing data",
+      "time series analysis"
+    ],
+    "bestFor": "Evaluating recovery of missing multivariate process measurements for wastewater treatment monitoring.",
+    "note": "The paper links this repository as its model and data source. The data inventory identifies Data/raw_data.csv; the link excludes trained models and imputation outputs."
+  },
+  {
+    "id": "sensors-decorte-wireless-environmental-imputation",
+    "title": "Missing Value Imputation of Wireless Sensor Data for Environmental Monitoring",
+    "authors": "Thomas Decorte, Steven Mortier, Jonas J. Lembrechts, Filip J. R. Meysman, Steven Latré, Erik Mannens, Tim Verdonck",
+    "year": 2024,
+    "citations": 0,
+    "dataset": "Flemish garden soil and near-surface temperature sensor series documented by the Curieuzeneuzen project",
+    "datasetUrl": "https://www.vlaanderen.be/datavindplaats/catalogus/curieuzeneuzen-in-de-tuin",
+    "paperUrl": "https://doi.org/10.3390/s24082416",
+    "access": "open-link",
+    "formats": [
+      "catalogued web service"
+    ],
+    "properties": [
+      "existing-dataset",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "missing data",
+      "time series analysis"
+    ],
+    "bestFor": "Evaluating time-series imputation using masks derived from real environmental sensor outages.",
+    "note": "The article cites this exact upstream catalogue and describes 15-minute readings from the April-September 2021 campaign. The provider documents a limited WFS distribution; the prepared analysis subset was not independently downloaded."
+  },
+  {
+    "id": "arxiv-hogg-bovy-lang-errors-in-variables",
+    "title": "Data analysis recipes: Fitting a model to data",
+    "authors": "David W. Hogg, Jo Bovy, and Dustin Lang",
+    "year": 2010,
+    "citations": 0,
+    "dataset": "Table 1: 20 pairs with standard deviations on both coordinates and within-pair error correlations",
+    "datasetUrl": "https://cosmo.nyu.edu/hogg/research/2010/08/17/straightline.pdf#page=6",
+    "paperUrl": "https://arxiv.org/abs/1008.4686",
+    "access": "open",
+    "formats": [
+      "PDF table"
+    ],
+    "properties": [
+      "documentation",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "bayesian inference",
+      "measurement error models",
+      "mixture models",
+      "robust statistics"
+    ],
+    "bestFor": "Fitting Bayesian errors-in-variables regressions with correlated measurement errors and outliers.",
+    "note": "Table 1 prints every input; exercises 13 and 14 use these data to compare the straight-line fit and a Bayesian mixture model for outliers."
+  },
+  {
+    "id": "mee-cornulier-historical-hedgerow-missing-data",
+    "title": "Bayesian reconstitution of environmental change from disparate historical records: hedgerow loss and farmland bird declines",
+    "authors": "Thomas Cornulier et al.",
+    "year": 2011,
+    "citations": 0,
+    "dataset": "Appendix S1: historical British hedgerow stock and change estimates and yellowhammer population index",
+    "datasetUrl": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/j.2041-210X.2010.00054.x#support-information-section",
+    "paperUrl": "https://doi.org/10.1111/j.2041-210X.2010.00054.x",
+    "access": "open-link",
+    "formats": [
+      "DOCX supplement"
+    ],
+    "properties": [
+      "documentation",
+      "code",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "bayesian inference",
+      "bayesian hierarchical models",
+      "multilevel modeling",
+      "missing data",
+      "time series analysis"
+    ],
+    "bestFor": "Reconstructing a historical series from sparse, irregular observations with different uncertainties using a hierarchical Bayesian state-space model.",
+    "note": "The publisher lists MEE3_54_sm_SuppMat.docx under Supporting Information and the methods identify it as containing analysis data and BUGS code. The attachment itself returned an access error in this check."
+  },
+  {
+    "id": "ecography-naughtin-green-ash-abc",
+    "title": "Integrating genomic data and simulations to evaluate alternative species distribution models and improve predictions of glacial refugia and future responses to climate change",
+    "authors": "Sarah R. Naughtin et al.",
+    "year": 2024,
+    "citations": 0,
+    "dataset": "Green ash: Ash_obs_subset_2Oct20.csv and ENMcomparison_RT_50k_subset.zip",
+    "datasetUrl": "https://datadryad.org/dataset/doi:10.5061/dryad.s7h44j1fx",
+    "paperUrl": "https://doi.org/10.1111/ecog.07196",
+    "access": "open",
+    "formats": [
+      "CSV",
+      "ZIP"
+    ],
+    "properties": [
+      "documentation",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "bayesian inference",
+      "simulation-based inference",
+      "approximate Bayesian computation"
+    ],
+    "bestFor": "Approximate Bayesian computation model selection over 24 alternative habitat models using matching observed and simulated summary statistics.",
+    "note": "Dryad lists both exact inputs and documents their direct use for ABC. The reference archive is 6.60 GB; the observed file is a summary table, not raw genomic sequences."
+  },
+  {
+    "id": "nature-wood-nicholson-synthetic-likelihood",
+    "title": "Statistical inference for noisy nonlinear ecological dynamic systems",
+    "authors": "Simon N. Wood",
+    "year": 2010,
+    "citations": 0,
+    "dataset": "Nicholson blowfly counts used in Wood's synthetic-likelihood analysis",
+    "datasetUrl": "https://search.r-project.org/CRAN/refmans/pomp/html/blowflies.html",
+    "paperUrl": "https://doi.org/10.1038/nature09319",
+    "access": "open",
+    "formats": [
+      "R package data",
+      "ZIP supplement"
+    ],
+    "properties": [
+      "documentation",
+      "package-data",
+      "time-series-data",
+      "needs-label-review",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "time series analysis"
+    ],
+    "bestFor": "Comparing simulator-based fit across noisy nonlinear population dynamics using synthetic likelihood and Markov chain Monte Carlo.",
+    "note": "The original Nature supplement implements the paper examples; the pomp manual identifies blowflies1 as the Wood model. The paper uses simulation to construct a likelihood for the counts."
+  },
+  {
+    "id": "jss-philippe-vibet-archaeophases-ksar-akil",
+    "title": "Analysis of Archaeological Phases Using the R Package ArchaeoPhases",
+    "authors": "Anne Philippe and Marie-Anne Vibet",
+    "year": 2020,
+    "citations": 0,
+    "dataset": "ChronoModel posterior draws for dates and phases at Ksar Akil",
+    "datasetUrl": "https://github.com/ArchaeoStat/ArchaeoData/tree/HEAD/data",
+    "paperUrl": "https://doi.org/10.18637/jss.v093.c01",
+    "access": "open",
+    "formats": [
+      "R package data",
+      "posterior samples"
+    ],
+    "properties": [
+      "documentation",
+      "package-data",
+      "needs-label-review",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "bayesian inference"
+    ],
+    "bestFor": "Estimating archaeological phase durations and gaps from joint posterior draws rather than from marginal date summaries.",
+    "note": "The JSS replication script loads KADatesChronoModel and KAPhasesChronoModel. The companion package currently distributes the Ksar Akil date and phase draws as ChronoModelEvents and ChronoModelPhases."
+  },
+  {
+    "id": "antiquity-manning-aragats-radiocarbon",
+    "title": "A new chronological model for the Bronze and Iron Age South Caucasus: radiocarbon results from Project ArAGATS, Armenia",
+    "authors": "Sturt W. Manning et al.",
+    "year": 2018,
+    "citations": 0,
+    "dataset": "Project ArAGATS radiocarbon determinations, sample information and OxCal model inputs",
+    "datasetUrl": "https://static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0003598X18001710/resource/name/S0003598X18001710sup001.pdf",
+    "paperUrl": "https://doi.org/10.15184/aqy.2018.171",
+    "access": "open",
+    "formats": [
+      "PDF tables",
+      "OxCal runfile in PDF"
+    ],
+    "properties": [
+      "documentation",
+      "needs-label-review",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "bayesian inference",
+      "measurement error models"
+    ],
+    "bestFor": "Assessing historical chronologies under radiocarbon measurement uncertainty, ordering constraints, and outlier models.",
+    "note": "The publisher supplement prints the radiocarbon determinations and the full OxCal input with sample IDs, measurement standard errors, and outlier specifications."
+  },
+  {
+    "id": "qsr-mayr-tree-ring-distributional-regression",
+    "title": "Tree-ring-anchored analog reconstruction of daily climate distributions from instrumental data with Bayesian distributional regression: Application to the European Alps",
+    "authors": "Georg J. Mayr",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Central European tree-ring summer climate reconstruction cited by Mayr; the companion deposit is cited for station-analysis files",
+    "datasetUrl": "https://www.ncei.noaa.gov/pub/data/paleo/treering/reconstructions/europe/buentgen2011europe.txt",
+    "paperUrl": "https://doi.org/10.1016/j.quascirev.2026.110287",
+    "access": "open",
+    "formats": [
+      "TXT"
+    ],
+    "properties": [
+      "documentation",
+      "time-series-data",
+      "needs-label-review",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "bayesian inference",
+      "time series analysis"
+    ],
+    "bestFor": "Checking historical distributional regressions against day-of-year climatology baselines and separating proxy constraints from instrumental distributional information.",
+    "note": "The exact NOAA proxy input was inspected. The paper points to 10.5281/zenodo.16902373 for replication data and code; the full archive was not verified."
+  },
+  {
+    "id": "archaeochron-philippe-vibet-sunspot",
+    "title": "Introduction to ArchaeoChron",
+    "authors": "Anne Philippe and Marie-Anne Vibet",
+    "year": 2025,
+    "citations": 0,
+    "dataset": "ArchaeoChron::sunspot: dated observations with age standard deviations; the first five observations are the worked example",
+    "datasetUrl": "https://github.com/ArchaeoStat/ArchaeoChron/blob/HEAD/data/sunspot.rda",
+    "paperUrl": "https://archaeostat.github.io/ArchaeoChron/articles/ArchaeoChron.html",
+    "access": "open",
+    "formats": [
+      "R package data"
+    ],
+    "properties": [
+      "documentation",
+      "package-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "bayesian inference",
+      "measurement error models",
+      "mcmc diagnostics"
+    ],
+    "bestFor": "Combining uncertain Gaussian dates under alternative outlier and random-effect models and checking Markov chain convergence.",
+    "note": "The 2025 author vignette identifies the named R data object and the five rows used in the worked example. The repository distributes sunspot.rda."
   }
 ]
