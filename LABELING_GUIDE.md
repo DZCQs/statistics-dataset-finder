@@ -145,6 +145,7 @@ High-level topic families:
     - `best subset selection`
   - `graphical models`
 - `spatial statistics`
+  - `spatial point processes`
   - `spatio-temporal models`
 - `time series analysis`
   - `spatio-temporal models`
@@ -253,15 +254,16 @@ node scripts/assess-labels.mjs
 
 ## New Label Admission Test
 
-A new label is allowed only if it passes all five checks:
+A new label is allowed only if it passes all six checks:
 
 - Recognized: it appears as a standard concept in graduate statistics,
   biostatistics, econometrics, survey methodology, high-dimensional statistics,
   machine learning methodology, or forecasting.
 - Searchable: a graduate student might reasonably type it as a research topic.
 - Reusable: it can label at least three papers or datasets now or soon.
-- Distinct: it is not a synonym, parent, child, or minor wording variant of an
-  existing label.
+- Distinct: it is not a synonym or minor wording variant of an existing label.
+  A parent or child label must define a useful, evidence-supported search scope
+  of its own.
 - Dataset-relevant: it explains why the paper's dataset is useful, not merely
   the application domain.
 - Hierarchy-aware: if it is broad, it supports topic-level analytics; if it is

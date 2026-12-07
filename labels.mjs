@@ -954,6 +954,21 @@ export const LABEL_REGISTRY = [
     evidenceTerms: ["spatial statistics", "geostatistics", "point process", "point processes", "point pattern", "point patterns", "spatial point pattern", "spatial point patterns", "spatial random effects", "spatial factorization", "spatial dependence", "spatialized", "gridded", "kriging", "local indicators of spatial association", "spatio-temporal point process", "spatially explicit"]
   },
   {
+    name: "spatial point processes",
+    level: "mid",
+    parents: ["spatial statistics"],
+    definition: "Datasets for modeling or testing the spatial arrangement of events or objects when their observed locations are part of the outcome.",
+    includeWhen: [
+      "a spatial or space-time point pattern is used to estimate intensity, study spatial interaction, or assess point-pattern fit",
+      "the method models spatial sampling locations, or analyzes marks in relation to the spatial arrangement of points"
+    ],
+    avoidWhen: [
+      "coordinates only select an area for a temporal event analysis",
+      "locations are fixed inputs to a geostatistical or gridded response model and their arrangement is not modeled or tested"
+    ],
+    evidenceTerms: ["spatial point process", "spatial point pattern", "spatial marked point process", "spatio-temporal poisson point process", "log-gaussian cox process for the sampling locations"]
+  },
+  {
     name: "spatio-temporal models",
     level: "low",
     parents: ["spatial statistics", "time series analysis"],
@@ -1257,7 +1272,26 @@ export const LABEL_REGISTRY = [
   }
 ];
 
-export const LABEL_CANDIDATES = [];
+export const LABEL_CANDIDATES = [
+  {
+    name: "statistical network models",
+    status: "candidate",
+    proposedLevel: "high",
+    proposedParents: [],
+    definition: "Models for observed or synthetic networks in which the edges between nodes are the outcomes of interest.",
+    evidenceTerms: ["exponential-family random graph model", "exponential random graph model", "stochastic block model", "block models for multipartite networks", "latent position model for networks"],
+    currentEvidence: [
+      { paperId: "jss-ergm4-faux-mesa-high" },
+      { paperId: "jss-bergm-faux-dixon-high" },
+      { paperId: "jrssb-matias-miele-dynsbm-sociopatterns" },
+      { paperId: "sm-gremlins-multipartite-mpeco" }
+    ],
+    admissionConditions: [
+      "Verify independent observed-network examples for random graph and latent position models, in addition to block models.",
+      "Confirm that random graph, block, and latent position models form useful child groups and exclude conditional-independence graphs estimated from tabular observations."
+    ]
+  }
+];
 
 export const LABEL_RULES = {
   minLabelsPerPaper: 3,

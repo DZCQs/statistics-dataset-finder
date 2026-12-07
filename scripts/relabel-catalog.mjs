@@ -33,6 +33,8 @@ const topicExclusions = new Map([
   ["smmr-bayesian-compositional-ordinal", new Set(["item response theory"])],
   ["pmlr-variational-ranked-samples", new Set(["item response theory"])],
   ["rj-indtestpp-temporal-point-processes", new Set(["spatial statistics"])],
+  ["ascmo-heranval-temporal-dependence-era5", new Set(["spatial statistics"])],
+  ["rjournal-ldmppr-marked-point-processes-2026", new Set(["spatio-temporal models", "time series analysis"])],
   ["rjournal-jmcmprsk-joint-competing-risks", new Set(["multilevel modeling"])],
   ["jss-bbl-boltzmann-bayes", new Set(["multilevel modeling"])],
   ["rj-survivalsl-super-learner", new Set(["longitudinal data analysis"])],
@@ -134,7 +136,7 @@ const parentRules = [
   },
   {
     label: "spatial statistics",
-    children: ["spatio-temporal models"]
+    children: ["spatial point processes", "spatio-temporal models"]
   },
   {
     label: "directional statistics",

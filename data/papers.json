@@ -52471,7 +52471,8 @@
     "topics": [
       "spatial statistics",
       "spatio-temporal models",
-      "time series analysis"
+      "time series analysis",
+      "spatial point processes"
     ],
     "bestFor": "Spatio-temporal models, spatial statistics, time series analysis, spatio-temporal point processes, space-time point patterns, simulation, second-order point-process summaries, inhomogeneous K-functions, and package data examples.",
     "note": "Verified from the JSS article page, CRAN package page, and package documentation. The sources list the stpp package, R example code, vignette, and package datasets such as fmd and northcumbria."
@@ -52504,7 +52505,8 @@
     "topics": [
       "spatial statistics",
       "time series analysis",
-      "spatio-temporal models"
+      "spatio-temporal models",
+      "spatial point processes"
     ],
     "bestFor": "Spatio-temporal models, spatial statistics, time series analysis, spatio-temporal point pattern analysis, spatio-temporal Poisson point processes, model diagnostics, local tests, simulation, and reproducible R replication code.",
     "note": "Verified from the 2025 JSS article page and CRAN package page. JSS lists the paper, stopp package, and R replication code; CRAN documents the spatio-temporal point pattern methods package."
@@ -52535,7 +52537,8 @@
       "needs-label-review"
     ],
     "topics": [
-      "spatial statistics"
+      "spatial statistics",
+      "spatial point processes"
     ],
     "bestFor": "Spatial statistics, point processes, spatial point pattern analysis, inhomogeneous point patterns, marked point patterns, spatial model fitting, simulation, sampling windows, and reusable spatstat package datasets.",
     "note": "Verified from the JSS article page and R package ecosystem documentation. The JSS paper documents spatstat for spatial point pattern data; the package ecosystem exposes package data and examples through CRAN documentation."
@@ -65935,10 +65938,11 @@
       "needs-label-review"
     ],
     "topics": [
-      "spatial statistics"
+      "spatial statistics",
+      "spatial point processes"
     ],
     "bestFor": "Constructing quadrature schemes for single- and multi-species spatial point processes and fitting inhomogeneous Poisson point-process models from presence-only data.",
-    "note": "Verified from the JOSS article, its linked software repository and archive, and the repository's packaged example data. The materials provide spatial coordinates, covariates, quadrature construction, marked-process examples, and a complete model-fitting workflow. One official label fits cleanly, so the record is marked for label review."
+    "note": "Verified from the JOSS article, its linked software repository and archive, and the repository's packaged example data. The materials provide spatial coordinates, covariates, quadrature construction, marked-process examples, and a complete model-fitting workflow."
   },
   {
     "id": "mee-pointedsdms-integrated-species-distributions",
@@ -66003,7 +66007,8 @@
     "topics": [
       "spatial statistics",
       "spatio-temporal models",
-      "time series analysis"
+      "time series analysis",
+      "spatial point processes"
     ],
     "bestFor": "Fitting temporal Hawkes processes, spatial and spatio-temporal log-Gaussian Cox processes, self-exciting event models, marked processes, and joint likelihoods using Template Model Builder.",
     "note": "Verified from the open Ecology and Evolution paper, associated-data section, CRAN package, and Zenodo archives. The paper states that the analysis data ship with stelfi and that complete model-fitting code and package-version information are supplied in the supplement and archived repository."
@@ -73449,7 +73454,8 @@
     ],
     "topics": [
       "spatial statistics",
-      "bayesian inference"
+      "bayesian inference",
+      "spatial point processes"
     ],
     "bestFor": "Fitting Bayesian cluster point-process models with complex spatial inhomogeneity to real and simulated point patterns.",
     "note": "Verified from the R Journal article and CRAN documentation. The package distributes the oak-tree pattern and the code used for model fitting and diagnostics."
@@ -83769,8 +83775,7 @@
     ],
     "topics": [
       "spatial statistics",
-      "spatio-temporal models",
-      "time series analysis"
+      "spatial point processes"
     ],
     "bestFor": "Fitting and diagnosing spatial marked point processes whose mark behavior varies by location.",
     "note": "Verified from the official R Journal article directory, which directly hosts the public article supplement."
@@ -87839,7 +87844,8 @@
     "topics": [
       "spatial statistics",
       "multilevel modeling",
-      "resampling methods"
+      "resampling methods",
+      "spatial point processes"
     ],
     "bestFor": "Using replicated point-pattern summaries in mixed models and bootstrapping variation in spatial clustering.",
     "note": "Box 2 names spatstat.data::lansing and specifies the filtering and rescaling. The underlying one-plot tree pattern returned binary data bytes. The tutorial's synthetic examples are separate."
@@ -94562,5 +94568,523 @@
     ],
     "bestFor": "Combining uncertain Gaussian dates under alternative outlier and random-effect models and checking Markov chain convergence.",
     "note": "The 2025 author vignette identifies the named R data object and the five rows used in the worked example. The repository distributes sunspot.rda."
+  },
+  {
+    "id": "eest-dangelo-albano-gilardi-adelfio-fire-ppm",
+    "title": "Non-separable spatio-temporal Poisson point process models for fire occurrences",
+    "authors": "Nicoletta D'Angelo, Alessandro Albano, Andrea Gilardi, Giada Adelfio",
+    "year": 2025,
+    "citations": 8,
+    "dataset": "Italian VIIRS active-fire detections with terrain, land-cover, vegetation and weather covariates",
+    "datasetUrl": "https://github.com/agila5/ppm-fire-occurrences/releases/tag/v1-data",
+    "paperUrl": "https://doi.org/10.1007/s10651-025-00645-x",
+    "access": "open",
+    "formats": [
+      "ZIP"
+    ],
+    "properties": [
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "spatial statistics",
+      "spatial point processes",
+      "spatio-temporal models",
+      "time series analysis"
+    ],
+    "bestFor": "Estimating fire occurrence intensity when covariate effects can vary over both space and time.",
+    "note": "The article's methods link to the author repository. Its v1-data release distributes the satellite detections, regional boundaries and environmental layers."
+  },
+  {
+    "id": "jrssc-yadav-landslide-marked-process",
+    "title": "Joint modelling of landslide counts and sizes using spatial marked point processes with sub-asymptotic mark distributions",
+    "authors": "Rishikesh Yadav, Raphaël Huser, Thomas Opitz, Luigi Lombardo",
+    "year": 2023,
+    "citations": 27,
+    "dataset": "Public landslide-study spatial covariates, location information, and projection matrices",
+    "datasetUrl": "https://github.com/yadavrishikesh/Joint-Model-with_ICAR_Prior/blob/HEAD/landslides_data_information.Rdata",
+    "paperUrl": "https://doi.org/10.1093/jrsssc/qlad077",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "spatial statistics",
+      "spatial point processes",
+      "bayesian inference",
+      "extreme value analysis"
+    ],
+    "bestFor": "Examining the spatial covariates and projection inputs used to model occurrence intensity and the tail of landslide size.",
+    "note": "The author repository supplies spatial inputs and projection matrices for the joint model. It explicitly excludes confidential landslide observations, so these inputs do not reproduce the fitted analysis on their own."
+  },
+  {
+    "id": "tas-davis-baeumer-wang-fractional-hawkes",
+    "title": "A Multivariate Fractional Hawkes Process for Multiple Earthquake Mainshock Aftershock Sequences",
+    "authors": "Louis Davis, Boris Baeumer, Ting Wang",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Middle America Trench earthquake times and magnitudes (MAT7623.csv)",
+    "datasetUrl": "https://github.com/davlo199/MDFHPCode/blob/HEAD/data/MAT7623.csv",
+    "paperUrl": "https://doi.org/10.1080/00031305.2025.2588128",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "time series analysis"
+    ],
+    "bestFor": "Fitting a multivariate fractional Hawkes model to temporal sequences split into magnitude groups.",
+    "note": "The author repository distributes the Middle America Trench series and documents its columns. The linked file is not the Japan case study."
+  },
+  {
+    "id": "env-qiang-craigmile-preferential-sampling-ghcn",
+    "title": "Accounting for Preferential Sampling in Geostatistical Inference",
+    "authors": "Rui Qiang, Peter F. Craigmile",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "GHCN-M v4 monthly average temperature and station positions for the contiguous United States",
+    "datasetUrl": "https://github.com/petercraigmile/PrefSampling/tree/HEAD/Data/GHCN4.0.1_monthly/Derived",
+    "paperUrl": "https://doi.org/10.1002/env.70081",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "spatial statistics",
+      "spatial point processes"
+    ],
+    "bestFor": "Comparing geostatistical predictions when the placement of monitoring stations depends on the spatial response.",
+    "note": "The article discusses point-process models for sampling locations. The author repository supplies cont_US_monthly_tavg.RData and cont_US_stations.RData."
+  },
+  {
+    "id": "mee-renner-presence-only-point-process",
+    "title": "Point process models for presence-only analysis",
+    "authors": "Ian W. Renner, Jane Elith, Adrian Baddeley, William Fithian, Trevor Hastie, Steven J. Phillips, Gordana Popovic, David I. Warton",
+    "year": 2015,
+    "citations": 423,
+    "dataset": "Quad100m.RData environmental covariates for the presence-only point-process example",
+    "datasetUrl": "https://doi.org/10.5061/dryad.985s5",
+    "paperUrl": "https://doi.org/10.1111/2041-210x.12352",
+    "access": "open",
+    "formats": [
+      "RData",
+      "text"
+    ],
+    "properties": [
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "spatial statistics",
+      "spatial point processes"
+    ],
+    "bestFor": "Building the covariate component of a presence-only point-process regression.",
+    "note": "Dryad supplies environmental covariates and a companion README. The paper identifies NSW BioNet separately as the source of the occurrence locations."
+  },
+  {
+    "id": "jgs-sadahiro-matsumoto-reference-point",
+    "title": "Analysis of a spatial point pattern in relation to a reference point",
+    "authors": "Yukio Sadahiro, Hidetaka Matsumoto",
+    "year": 2024,
+    "citations": 5,
+    "dataset": "Supplementary sample coordinates for the reference-point analysis",
+    "datasetUrl": "https://doi.org/10.6084/m9.figshare.23500326.v1",
+    "paperUrl": "https://doi.org/10.1007/s10109-023-00434-9",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "spatial statistics",
+      "spatial point processes"
+    ],
+    "bestFor": "Evaluating how the distribution of points changes with their distance and direction from a reference location.",
+    "note": "The Figshare supplement includes sample.csv. The sample is not the complete commercial GPS dataset analyzed in the article."
+  },
+  {
+    "id": "biom-moradi-eckardt-inhomogeneous-marks",
+    "title": "Inhomogeneous mark correlation functions for general marked point processes",
+    "authors": "Mehdi Moradi, Matthias Eckardt",
+    "year": 2026,
+    "citations": 3,
+    "dataset": "markstat::Pfynwald: mapped tree locations and heights from a Swiss forest plot",
+    "datasetUrl": "https://github.com/cran/markstat/blob/HEAD/data/Pfynwald.rda",
+    "paperUrl": "https://doi.org/10.1093/biomtc/ujaf177",
+    "access": "open",
+    "formats": [
+      "R package data"
+    ],
+    "properties": [
+      "package-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "spatial statistics",
+      "spatial point processes"
+    ],
+    "bestFor": "Comparing mark correlations in an inhomogeneous tree pattern while accounting for the spatial arrangement of trees.",
+    "note": "The paper describes the Pfynwald forest case study, and the markstat package distributes its named data object."
+  },
+  {
+    "id": "frontmath-naylor-etas-inlabru-synthetic-catalogs",
+    "title": "Bayesian modeling of the temporal evolution of seismicity using the ETAS.inlabru package",
+    "authors": "Mark Naylor, Francesco Serafini, Finn Lindgren, Ian G. Main",
+    "year": 2023,
+    "citations": 0,
+    "dataset": "Simulated earthquake catalogs for the ETAS.inlabru sensitivity experiments",
+    "datasetUrl": "https://github.com/edinburgh-seismicity-hub/ETAS.inlabru/tree/HEAD/notebooks/Naylor_SyntheticsPaper/results_2_stochasticVariability",
+    "paperUrl": "https://doi.org/10.3389/fams.2023.1126759",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "synthetic-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "bayesian inference",
+      "time series analysis"
+    ],
+    "bestFor": "Comparing Bayesian temporal earthquake triggering fits across simulated sequences with and without a seeded large event.",
+    "note": "The paper's data availability statement links the author repository, which distributes the seeded and unseeded simulated catalogs described in section 2.8."
+  },
+  {
+    "id": "ascmo-heranval-temporal-dependence-era5",
+    "title": "Analyzing temporal dependence between extreme events using point processes",
+    "authors": "Antoine Heranval, Denis Allard, Edith Gabriel, Thomas Opitz",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Copernicus ERA5 daily single-level statistics used to derive extreme-weather events across Europe",
+    "datasetUrl": "https://doi.org/10.24381/cds.4991cf48",
+    "paperUrl": "https://doi.org/10.5194/ascmo-12-275-2026",
+    "access": "credentialed",
+    "formats": [
+      "NetCDF"
+    ],
+    "properties": [
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "extreme value analysis"
+    ],
+    "bestFor": "Testing temporal dependence among different kinds of extreme weather in the same region.",
+    "note": "The paper links this ERA5 product and provides download and event-extraction scripts at Zenodo 10.5281/zenodo.23919088. The Climate Data Store requires an account for data requests."
+  },
+  {
+    "id": "jrssc-diggle-menezes-su-galicia-preferential",
+    "title": "Geostatistical inference under preferential sampling",
+    "authors": "Peter J. Diggle, Raquel Menezes, Ting-li Su",
+    "year": 2010,
+    "citations": 0,
+    "dataset": "Galicia lead biomonitoring observations and coordinates from 1997 and 2000",
+    "datasetUrl": "https://search.r-project.org/CRAN/refmans/PrevMap/html/galicia.html",
+    "paperUrl": "https://doi.org/10.1111/j.1467-9876.2009.00701.x",
+    "access": "open",
+    "formats": [
+      "R package data"
+    ],
+    "properties": [
+      "package-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "spatial statistics",
+      "spatial point processes"
+    ],
+    "bestFor": "Comparing geostatistical inference with and without a point-process model for the sampling locations.",
+    "note": "PrevMap::galicia contains 195 location and lead-concentration records from the two surveys and cites the paper. The R-INLA case study also links the survey text files."
+  },
+  {
+    "id": "eest-figueira-consensus-temperature",
+    "title": "A computationally efficient procedure for combining ecological datasets by means of sequential consensus inference",
+    "authors": "Mario Figueira, David Conesa, Antonio López-Quílez, Iosu Paradinas",
+    "year": 2025,
+    "citations": 0,
+    "dataset": "Monthly temperatures at 308 sites over 480 months in coastal Alicante",
+    "datasetUrl": "https://github.com/MarioFigueiraP/Secuencial_Consensus_Inference/blob/HEAD/Temperature_Example/DF_temp.RDS",
+    "paperUrl": "https://doi.org/10.1007/s10651-025-00653-x",
+    "access": "open",
+    "formats": [
+      "RDS"
+    ],
+    "properties": [
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "spatial statistics",
+      "spatio-temporal models",
+      "time series analysis",
+      "bayesian inference"
+    ],
+    "bestFor": "Combining Bayesian spatial and temporal analyses across partitions of a large temperature dataset.",
+    "note": "The article describes the Alicante temperature case study in section 4.2. The author repository includes its prepared RDS input."
+  },
+  {
+    "id": "ems-altieri-cocchi-roli-spatentropy-turin",
+    "title": "Spatial entropy for biodiversity and environmental data: The R-package SpatEntropy",
+    "authors": "Linda Altieri, Daniela Cocchi, Giulia Roli",
+    "year": 2021,
+    "citations": 0,
+    "dataset": "SpatEntropy::turin: binary urbanization grid for Turin, Italy",
+    "datasetUrl": "https://github.com/cran/SpatEntropy/blob/HEAD/data/turin.RData",
+    "paperUrl": "https://www.sciencedirect.com/science/article/pii/S1364815221001924",
+    "access": "open",
+    "formats": [
+      "R package data"
+    ],
+    "properties": [
+      "package-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "spatial statistics"
+    ],
+    "bestFor": "Comparing spatial entropy measures on a categorical grid.",
+    "note": "The paper identifies the Turin urbanization example, and the CRAN package source includes the prepared data object."
+  },
+  {
+    "id": "jss-ergm4-faux-mesa-high",
+    "title": "ergm 4: New Features for Analyzing Exponential-Family Random Graph Models",
+    "authors": "Pavel N. Krivitsky, David R. Hunter, Martina Morris, and Chad Klumb",
+    "year": 2023,
+    "citations": 0,
+    "dataset": "ergm::faux.mesa.high: simulated undirected school friendship network with 205 nodes, 203 edges, and grade, sex, and race attributes",
+    "datasetUrl": "https://search.r-project.org/CRAN/refmans/ergm/html/faux.mesa.high.html",
+    "paperUrl": "https://doi.org/10.18637/jss.v105.i06",
+    "access": "open",
+    "formats": [
+      "R package data"
+    ],
+    "properties": [
+      "package-data",
+      "synthetic-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [],
+    "bestFor": "Specifying exponential-family random graph models with node covariates and testing how grade enters the edge model.",
+    "note": "Section 3 uses the saved simulated graph, formerly called fauxhigh, rather than individual Add Health records."
+  },
+  {
+    "id": "jss-bergm-faux-dixon-high",
+    "title": "Statistical Network Analysis with Bergm",
+    "authors": "Alberto Caimo, Lampros Bouranis, Robert Krause, and Nial Friel",
+    "year": 2022,
+    "citations": 0,
+    "dataset": "ergm::faux.dixon.high: simulated directed friendship nominations, with 248 nodes, 1,197 directed edges, and grade, sex, and race attributes",
+    "datasetUrl": "https://search.r-project.org/CRAN/refmans/ergm/html/faux.dixon.high.html",
+    "paperUrl": "https://doi.org/10.18637/jss.v104.i01",
+    "access": "open",
+    "formats": [
+      "R package data"
+    ],
+    "properties": [
+      "package-data",
+      "synthetic-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "bayesian inference"
+    ],
+    "bestFor": "Comparing Bayesian fitting procedures for directed exponential random graph models on a fixed network.",
+    "note": "The paper loads faux.dixon.high from ergm and uses it as the directed example; the object is a simulated graph, not the source school records."
+  },
+  {
+    "id": "jrssb-matias-miele-dynsbm-sociopatterns",
+    "title": "Statistical clustering of temporal networks through a dynamic stochastic block model",
+    "authors": "Catherine Matias and Vincent Miele",
+    "year": 2017,
+    "citations": 0,
+    "dataset": "dynsbm::sociopatternsPC2011: four daily face-to-face contact networks for the 27 students present each day in the SocioPatterns PC class",
+    "datasetUrl": "https://cran.r-project.org/web/packages/dynsbm/refman/dynsbm.html#sociopatternsPC2011",
+    "paperUrl": "https://doi.org/10.1111/rssb.12200",
+    "access": "open",
+    "formats": [
+      "R package data"
+    ],
+    "properties": [
+      "package-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "clustering",
+      "latent variable models"
+    ],
+    "bestFor": "Estimating time-varying node groups and transitions between groups from discrete weighted network snapshots.",
+    "note": "The package provides the analyzed 4 by 27 by 27 array with contact weights discretized into three bins, not the original time-stamped contacts. Preprint alias: arXiv:1506.07464."
+  },
+  {
+    "id": "sm-gremlins-multipartite-mpeco",
+    "title": "Block models for generalized multipartite networks: Applications in ecology and ethnobiology",
+    "authors": "Avner Bar-Hen, Pierre Barbillon, and Sophie Donnet",
+    "year": 2022,
+    "citations": 0,
+    "dataset": "GREMLINS::MPEcoNetwork: three binary incidence matrices linking plants to floral visitors, seed-dispersing birds, and ants at La Mancha, Mexico",
+    "datasetUrl": "https://cran.r-project.org/web/packages/GREMLINS/vignettes/EcologicalNetwork.html",
+    "paperUrl": "https://doi.org/10.1177/1471082X20963254",
+    "access": "open",
+    "formats": [
+      "R package data"
+    ],
+    "properties": [
+      "package-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "clustering",
+      "latent variable models"
+    ],
+    "bestFor": "Estimating latent blocks across several bipartite networks that share one node set.",
+    "note": "The author vignette names and loads all three incidence matrices for the ecological application. Issue year 2022; preprint alias: arXiv:1807.10138."
+  },
+  {
+    "id": "jrssb-joint-graphical-lasso-gds2771",
+    "title": "The joint graphical lasso for inverse covariance estimation across multiple classes",
+    "authors": "Patrick Danaher, Pei Wang, and Daniela M. Witten",
+    "year": 2014,
+    "citations": 0,
+    "dataset": "NCBI GEO GDS2771: airway epithelial microarray data for 97 lung cancer patients and 90 controls before the paper's gene-variance filter",
+    "datasetUrl": "https://www.ncbi.nlm.nih.gov/sites/GDSbrowser?acc=GDS2771",
+    "paperUrl": "https://doi.org/10.1111/rssb.12033",
+    "access": "open",
+    "formats": [
+      "SOFT"
+    ],
+    "properties": [
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "graphical models",
+      "high-dimensional statistics"
+    ],
+    "bestFor": "Estimating separate sparse precision matrices for cases and controls while borrowing strength across their conditional dependence graphs.",
+    "note": "Section 8 explicitly names GDS2771 and documents removing the bottom 20 percent of genes by standard deviation. GEO supplies the upstream matrix, not a paper-ready filtered matrix. Preprint alias: arXiv:1111.0324."
+  },
+  {
+    "id": "bmc-genenet-arth800-partial-correlation",
+    "title": "From correlation to causation networks: a simple approximate learning algorithm and its application to high-dimensional plant gene expression data",
+    "authors": "Rainer Opgen-Rhein and Korbinian Strimmer",
+    "year": 2007,
+    "citations": 0,
+    "dataset": "GeneNet::arth800: diurnal expression measurements for the 800 Arabidopsis thaliana genes selected for periodicity",
+    "datasetUrl": "https://search.r-project.org/CRAN/refmans/GeneNet/html/arth800.html",
+    "paperUrl": "https://doi.org/10.1186/1752-0509-1-37",
+    "access": "open",
+    "formats": [
+      "R package data"
+    ],
+    "properties": [
+      "package-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "graphical models",
+      "high-dimensional statistics",
+      "multiple testing"
+    ],
+    "bestFor": "Estimating a shrinkage partial correlation graph and using multiple tests to select edges and assign putative directions.",
+    "note": "The authors' GeneNet worked example names arth800 and cites this paper. Estimated edge directions are model-based hypotheses."
+  },
+  {
+    "id": "csda-kojadinovic-ties-copula-loss",
+    "title": "Some copula inference procedures adapted to the presence of ties",
+    "authors": "Ivan Kojadinovic",
+    "year": 2017,
+    "citations": 0,
+    "dataset": "copula::loss: indemnity payments and allocated loss adjustment expenses from 1,500 claims; the analysis uses the 1,466 uncensored claims",
+    "datasetUrl": "https://search.r-project.org/CRAN/refmans/copula/html/loss.html",
+    "paperUrl": "https://doi.org/10.1016/j.csda.2017.02.006",
+    "access": "open",
+    "formats": [
+      "R package data"
+    ],
+    "properties": [
+      "package-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "copula models",
+      "resampling methods"
+    ],
+    "bestFor": "Comparing copula specification tests with and without tie-aware bootstrap calibration on paired insurance amounts.",
+    "note": "Section 7 documents the uncensored subset, identified by censored == 0 in copula::loss. Preprint alias: arXiv:1609.05519."
+  },
+  {
+    "id": "rj-testfordep-lsat-gpa",
+    "title": "testforDEP: An R Package for Modern Distribution-free Tests and Visualization Tools for Independence",
+    "authors": "Jeffrey Miecznikowski, En-shuo Hsu, Yanhua Chen, and Albert Vexler",
+    "year": 2018,
+    "citations": 0,
+    "dataset": "Law-school LSAT and GPA averages for 82 schools, printed in Table 3 and distributed as bootstrap::law82",
+    "datasetUrl": "https://search.r-project.org/CRAN/refmans/bootstrap/help/law.html",
+    "paperUrl": "https://doi.org/10.32614/RJ-2018-057",
+    "access": "open",
+    "formats": [
+      "R package data",
+      "article table"
+    ],
+    "properties": [
+      "package-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "resampling methods"
+    ],
+    "bestFor": "Comparing rank, empirical likelihood, and classical independence tests on the same complete paired sample.",
+    "note": "The paper calls its packaged data frame LSAT and prints the full sample. The bootstrap package's law object is a separate 15-row sample; the paper's randomly chosen subset is not claimed to equal it."
   }
 ]
