@@ -132,7 +132,7 @@ const parentRules = [
   },
   {
     label: "time series analysis",
-    children: ["time series forecasting", "hierarchical forecasting", "time series classification", "interrupted time series", "spatio-temporal models"]
+    children: ["time series forecasting", "spectral time series analysis", "hierarchical forecasting", "time series classification", "interrupted time series", "spatio-temporal models"]
   },
   {
     label: "spatial statistics",

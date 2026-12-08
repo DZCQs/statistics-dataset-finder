@@ -147,7 +147,9 @@ High-level topic families:
 - `spatial statistics`
   - `spatial point processes`
   - `spatio-temporal models`
+- `statistical network models`
 - `time series analysis`
+  - `spectral time series analysis`
   - `spatio-temporal models`
   - `interrupted time series`
   - `time series classification`

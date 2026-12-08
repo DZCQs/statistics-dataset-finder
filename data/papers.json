@@ -54495,12 +54495,12 @@
       "software",
       "code",
       "auto-discovered",
-      "needs-review",
-      "needs-label-review"
+      "needs-review"
     ],
     "topics": [
       "missing data",
-      "nonignorable missing data"
+      "nonignorable missing data",
+      "statistical network models"
     ],
     "bestFor": "Studying missing data, imputation, and nonignorable missing data in partially observed networks with stochastic block models and variational inference.",
     "note": "Verified on the Journal of Statistical Software page and official package site. The paper links replication materials and illustrates MAR and MNAR observation processes on the bundled French political-blog network."
@@ -56027,7 +56027,8 @@
       "needs-label-review"
     ],
     "topics": [
-      "time series analysis"
+      "time series analysis",
+      "spectral time series analysis"
     ],
     "bestFor": "Wavelet-based trend and evolutionary-spectrum estimation for nonstationary, non-dyadic time series with pointwise uncertainty.",
     "note": "Verified on the official JSS page, which links TrendLSW and R replication code and documents two empirical time-series examples."
@@ -62649,12 +62650,12 @@
       "simulation-data",
       "code",
       "auto-discovered",
-      "needs-review",
-      "needs-label-review"
+      "needs-review"
     ],
     "topics": [
       "robust statistics",
-      "time series analysis"
+      "time series analysis",
+      "spectral time series analysis"
     ],
     "bestFor": "Testing period detection in irregular, heteroskedastic time series under outliers with least trimmed squares, M-, S-, tau-, and median regression.",
     "note": "Verified from the official JSS page, which links the RobPer package and article replication code. The package also supplies a generator for controlled light-curve simulations."
@@ -76644,7 +76645,8 @@
       "change point detection",
       "variable selection",
       "time series analysis",
-      "high-dimensional statistics"
+      "high-dimensional statistics",
+      "statistical network models"
     ],
     "bestFor": "Estimating evolving binary networks with Bayesian fused-lasso shrinkage.",
     "note": "Verified from the Figshare archive; it exposes real network matrices together with C++ and R estimation code."
@@ -78946,7 +78948,8 @@
     "topics": [
       "variational inference",
       "bayesian inference",
-      "latent variable models"
+      "latent variable models",
+      "statistical network models"
     ],
     "bestFor": "Comparing structured and mean-field variational inference for evolving latent-space networks.",
     "note": "Verified from the JMLR paper and official repository; classroom and Enron analyses accompany simulation, missing-link, visualization, and sensitivity scripts."
@@ -81516,7 +81519,8 @@
       "mixture models",
       "clustering",
       "bayesian inference",
-      "mcmc diagnostics"
+      "mcmc diagnostics",
+      "statistical network models"
     ],
     "bestFor": "Comparing latent-position and latent-cluster network models with posterior predictive checks.",
     "note": "Verified from the official JSS code; it loads sampson, samplike, and tribes and reproduces the paper's MCMC analyses."
@@ -83525,7 +83529,8 @@
       "needs-review"
     ],
     "topics": [
-      "time series analysis"
+      "time series analysis",
+      "spectral time series analysis"
     ],
     "bestFor": "Estimating spectra and cross-spectra with multitaper methods.",
     "note": "Verified from the official JOSS paper page, software repository, and versioned Zenodo archive."
@@ -94902,7 +94907,9 @@
       "needs-review",
       "needs-label-review"
     ],
-    "topics": [],
+    "topics": [
+      "statistical network models"
+    ],
     "bestFor": "Specifying exponential-family random graph models with node covariates and testing how grade enters the edge model.",
     "note": "Section 3 uses the saved simulated graph, formerly called fauxhigh, rather than individual Add Health records."
   },
@@ -94927,7 +94934,8 @@
       "needs-label-review"
     ],
     "topics": [
-      "bayesian inference"
+      "bayesian inference",
+      "statistical network models"
     ],
     "bestFor": "Comparing Bayesian fitting procedures for directed exponential random graph models on a fixed network.",
     "note": "The paper loads faux.dixon.high from ergm and uses it as the directed example; the object is a simulated graph, not the source school records."
@@ -94948,12 +94956,12 @@
     "properties": [
       "package-data",
       "auto-discovered",
-      "needs-review",
-      "needs-label-review"
+      "needs-review"
     ],
     "topics": [
       "clustering",
-      "latent variable models"
+      "latent variable models",
+      "statistical network models"
     ],
     "bestFor": "Estimating time-varying node groups and transitions between groups from discrete weighted network snapshots.",
     "note": "The package provides the analyzed 4 by 27 by 27 array with contact weights discretized into three bins, not the original time-stamped contacts. Preprint alias: arXiv:1506.07464."
@@ -94974,12 +94982,12 @@
     "properties": [
       "package-data",
       "auto-discovered",
-      "needs-review",
-      "needs-label-review"
+      "needs-review"
     ],
     "topics": [
       "clustering",
-      "latent variable models"
+      "latent variable models",
+      "statistical network models"
     ],
     "bestFor": "Estimating latent blocks across several bipartite networks that share one node set.",
     "note": "The author vignette names and loads all three incidence matrices for the ecological application. Issue year 2022; preprint alias: arXiv:1807.10138."
@@ -95086,5 +95094,514 @@
     ],
     "bestFor": "Comparing rank, empirical likelihood, and classical independence tests on the same complete paired sample.",
     "note": "The paper calls its packaged data frame LSAT and prints the full sample. The bootstrap package's law object is a separate 15-row sample; the paper's randomly chosen subset is not claimed to equal it."
+  },
+  {
+    "id": "jasa-cerovecki-functional-periodogram-pm10",
+    "title": "The Maximum of the Periodogram of a Sequence of Functional Data",
+    "authors": "Clément Cerovecki, Vaidotas Characiejus, Siegfried Hörmann",
+    "year": 2023,
+    "citations": 5,
+    "dataset": "Graz PM10 observations used to study periodicities in functional time series",
+    "datasetUrl": "https://doi.org/10.6084/m9.figshare.19686442.v1",
+    "paperUrl": "https://doi.org/10.1080/01621459.2022.2071720",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "RData"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "spectral time series analysis",
+      "functional data analysis",
+      "high-dimensional statistics"
+    ],
+    "bestFor": "Testing for unknown periodic signals in serially dependent curves.",
+    "note": "The publication describes filling gaps in the measurements before constructing the curves. The Figshare ZIP contains data_and_code/pm10.RData and its README."
+  },
+  {
+    "id": "rj-bolos-benitez-wavscalogram-interest-rates",
+    "title": "wavScalogram: An R Package with Wavelet Scalogram Tools for Time Series Analysis",
+    "authors": "Vicente J. Bolós, Rafael Benítez",
+    "year": 2022,
+    "citations": 4,
+    "dataset": "TSclust::interest.rates: interest rate time series used in the country comparisons",
+    "datasetUrl": "https://github.com/cran/TSclust/blob/HEAD/data/interest.rates.RData",
+    "paperUrl": "https://doi.org/10.32614/rj-2022-031",
+    "access": "open",
+    "formats": [
+      "R package data"
+    ],
+    "properties": [
+      "package-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "spectral time series analysis",
+      "clustering"
+    ],
+    "bestFor": "Comparing and clustering financial series by how their wavelet power changes over time.",
+    "note": "The article loads interest.rates from TSclust and computes log differences before calculating scalogram distances."
+  },
+  {
+    "id": "jss-kley-quantspec-sp500",
+    "title": "Quantile-Based Spectral Analysis in an Object-Oriented Framework and a Reference Implementation in R: The quantspec Package",
+    "authors": "Tobias Kley",
+    "year": 2016,
+    "citations": 20,
+    "dataset": "quantspec::sp500: S&P 500 series used in the financial-return example",
+    "datasetUrl": "https://github.com/cran/quantspec/blob/HEAD/data/sp500.rdata",
+    "paperUrl": "https://doi.org/10.18637/jss.v070.i03",
+    "access": "open",
+    "formats": [
+      "R package data"
+    ],
+    "properties": [
+      "package-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "spectral time series analysis"
+    ],
+    "bestFor": "Comparing lower-tail and upper-tail temporal dependence by quantile level and frequency.",
+    "note": "The article vignette runs the packaged sp500 example. The CRAN source distributes sp500.rdata."
+  },
+  {
+    "id": "jss-ghysels-midasr-gdp-payrolls",
+    "title": "Mixed Frequency Data Sampling Regression Models: The R Package midasr",
+    "authors": "Eric Ghysels, Virmantas Kvedaras, Vaidotas Zemlys",
+    "year": 2016,
+    "citations": 76,
+    "dataset": "midasr::USqgdp and USpayems: quarterly GDP and monthly payroll employment",
+    "datasetUrl": "https://github.com/cran/midasr/tree/HEAD/data",
+    "paperUrl": "https://doi.org/10.18637/jss.v072.i04",
+    "access": "open",
+    "formats": [
+      "R package data"
+    ],
+    "properties": [
+      "package-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "time series forecasting"
+    ],
+    "bestFor": "Forecasting quarterly GDP growth from monthly employment releases and comparing mixed-frequency lag specifications.",
+    "note": "The JSS replication script loads USqgdp and USpayems by name. Both RData files are included in the package source."
+  },
+  {
+    "id": "apjs-vanderplas-lomb-scargle-linear",
+    "title": "Understanding the Lomb–Scargle Periodogram",
+    "authors": "Jacob T. VanderPlas",
+    "year": 2018,
+    "citations": 1212,
+    "dataset": "LINEAR stellar light curve examples 11375941 and 14752041",
+    "datasetUrl": "https://github.com/jakevdp/PracticalLombScargle/tree/HEAD/figures",
+    "paperUrl": "https://doi.org/10.3847/1538-4365/aab766",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "spectral time series analysis"
+    ],
+    "bestFor": "Studying how uneven sampling changes aliasing and period estimates in astronomical time series.",
+    "note": "The author's paper repository includes two named LINEAR CSV files in the figure directory."
+  },
+  {
+    "id": "aj-patil-multitaper-harmonic-kepler91",
+    "title": "Improving Harmonic Analysis Using Multitapering: Precise Frequency Estimation of Stellar Oscillations Using the Harmonic F-test",
+    "authors": "Aarya A. Patil, Gwendolyn M. Eadie, Joshua S. Speagle, David J. Thomson",
+    "year": 2025,
+    "citations": 2,
+    "dataset": "Kepler-91 mission photometry, target KIC 8219268",
+    "datasetUrl": "https://archive.stsci.edu/missions/kepler/lightcurves/0082/008219268/",
+    "paperUrl": "https://doi.org/10.3847/1538-3881/adc9b4",
+    "access": "open",
+    "formats": [
+      "FITS"
+    ],
+    "properties": [
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "spectral time series analysis",
+      "multiple testing"
+    ],
+    "bestFor": "Testing for coherent harmonics in stellar light curves and controlling false detections across candidate frequencies.",
+    "note": "The article cites MAST accession 10.17909/b90b-a558. The linked archive serves the Kepler-91 FITS light curves for KIC 8219268. These are the upstream observations, not the authors' preprocessed fitting series."
+  },
+  {
+    "id": "pcbi-tackenberg-hughey-chi-square-periodogram",
+    "title": "The risks of using the chi-square periodogram to estimate the period of biological rhythms",
+    "authors": "Michael C. Tackenberg, Jacob J. Hughey",
+    "year": 2021,
+    "citations": 28,
+    "dataset": "Simulated and measured circadian time series used in the period-estimation comparison",
+    "datasetUrl": "https://doi.org/10.6084/m9.figshare.12805082.v2",
+    "paperUrl": "https://doi.org/10.1371/journal.pcbi.1008567",
+    "access": "open",
+    "formats": [
+      "ZIP"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "spectral time series analysis"
+    ],
+    "bestFor": "Testing how recording length and sampling change the bias of period estimates.",
+    "note": "The article's data statement links the public Figshare record. The archive lists a downloadable period_estimation.zip containing the study data, code and results."
+  },
+  {
+    "id": "joe-chan-poon-zhu-time-varying-midas",
+    "title": "Time-varying parameter MIDAS models: Application to nowcasting US Real GDP",
+    "authors": "Joshua C. C. Chan, Aubrey Poon, Dan Zhu",
+    "year": 2025,
+    "citations": 1,
+    "dataset": "Philadelphia Fed ROUTPUT quarterly real-output vintages, one input to the real-time GDP application",
+    "datasetUrl": "https://www.philadelphiafed.org/surveys-and-data/real-time-data-research/routput",
+    "paperUrl": "https://doi.org/10.1016/j.jeconom.2025.106090",
+    "access": "open-link",
+    "formats": [
+      "XLSX"
+    ],
+    "properties": [
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "time series forecasting",
+      "bayesian inference"
+    ],
+    "bestFor": "Comparing Bayesian real-time GDP nowcasts as monthly, weekly, and daily predictors arrive.",
+    "note": "Section 5.1 identifies the Philadelphia Fed real GDP vintages and separate predictor sources. The link provides ROUTPUT vintage files, not the combined regression inputs."
+  },
+  {
+    "id": "jtse-ankargren-unosson-yang-steady-state-var",
+    "title": "A Flexible Mixed-Frequency Vector Autoregression with a Steady-State Prior",
+    "authors": "Sebastian Ankargren, Måns Unosson, Yukai Yang",
+    "year": 2020,
+    "citations": 10,
+    "dataset": "ALFRED real GDP vintages (GDPC1) used with monthly and quarterly US macroeconomic indicators",
+    "datasetUrl": "https://alfred.stlouisfed.org/series?seid=GDPC1",
+    "paperUrl": "https://doi.org/10.1515/jtse-2018-0034",
+    "access": "open-link",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "time series forecasting",
+      "bayesian inference"
+    ],
+    "bestFor": "Running vintage-aware Bayesian nowcasts with a steady-state prior and an incomplete latest month.",
+    "note": "Section 3 identifies ALFRED, FRED, and FRED-MD and lists the 13 inputs. The link supplies the GDP vintage source only; it does not contain the assembled data panel."
+  },
+  {
+    "id": "jasa-aue-norinho-hormann-stationary-fts",
+    "title": "On the Prediction of Stationary Functional Time Series",
+    "authors": "Alexander Aue, Diogo Dubart Norinho, Siegfried Hörmann",
+    "year": 2015,
+    "citations": 195,
+    "dataset": "ftsa::pm_10_GR: half-hourly particulate measurements from Graz-Mitte",
+    "datasetUrl": "https://search.r-project.org/CRAN/refmans/ftsa/html/pm_10_GR.html",
+    "paperUrl": "https://doi.org/10.1080/01621459.2014.909317",
+    "access": "open",
+    "formats": [
+      "R package data"
+    ],
+    "properties": [
+      "package-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "time series forecasting",
+      "functional data analysis",
+      "dimension reduction",
+      "high-dimensional statistics"
+    ],
+    "bestFor": "Forecasting daily concentration curves from a multivariate time series of functional principal component scores.",
+    "note": "The linked Graz measurements are shared with the Shang forecasting paper. Aue et al. exclude New Year's week and work with 175 centered, smoothed daily curves."
+  },
+  {
+    "id": "ecosta-shang-dynamic-fts-pm10",
+    "title": "Functional time series forecasting with dynamic updating: An application to intraday particulate matter concentration",
+    "authors": "Han Lin Shang",
+    "year": 2017,
+    "citations": 14,
+    "dataset": "ftsa::pm_10_GR: half-hourly particulate measurements from Graz-Mitte",
+    "datasetUrl": "https://search.r-project.org/CRAN/refmans/ftsa/html/pm_10_GR.html",
+    "paperUrl": "https://doi.org/10.1016/j.ecosta.2016.08.004",
+    "access": "open",
+    "formats": [
+      "R package data"
+    ],
+    "properties": [
+      "package-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "time series forecasting",
+      "functional data analysis",
+      "dimension reduction",
+      "high-dimensional statistics"
+    ],
+    "bestFor": "Updating forecasts of a daily concentration curve as the first measurements of that day arrive.",
+    "note": "The linked Graz measurements are shared with the Aue et al. prediction paper. Shang forms 182 daily curves from square-root-transformed measurements for the intraday update."
+  },
+  {
+    "id": "sn-hunter-curved-ergm-lazega",
+    "title": "Curved Exponential Family Models for Social Networks",
+    "authors": "David R. Hunter",
+    "year": 2007,
+    "citations": 382,
+    "dataset": "sand::lazega: undirected mutual collaboration among 36 partners in Lazega's New England law firm, with partner attributes",
+    "datasetUrl": "https://search.r-project.org/CRAN/refmans/sand/html/lazega.html",
+    "paperUrl": "https://doi.org/10.1016/j.socnet.2006.08.005",
+    "access": "open",
+    "formats": [
+      "R package data"
+    ],
+    "properties": [
+      "package-data",
+      "network-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "statistical network models"
+    ],
+    "bestFor": "Comparing curved exponential random graph models with geometrically weighted degree and shared-partner terms on the same observed graph.",
+    "note": "Section 5 defines an edge as reciprocal collaboration and restricts the graph to 36 partners. The sand package distributes the undirected partner graph, an edge list, and partner attributes. This is not the full 71-lawyer multiplex."
+  },
+  {
+    "id": "ejs-krivitsky-valued-ergm-zachary",
+    "title": "Exponential-family random graph models for valued networks",
+    "authors": "Pavel N. Krivitsky",
+    "year": 2012,
+    "citations": 244,
+    "dataset": "ergm.count::zach: 34-member Zachary karate-club network with counts of shared interaction contexts and faction attributes",
+    "datasetUrl": "https://search.r-project.org/CRAN/refmans/ergm.count/html/zach.html",
+    "paperUrl": "https://doi.org/10.1214/12-EJS696",
+    "access": "open",
+    "formats": [
+      "R package data"
+    ],
+    "properties": [
+      "package-data",
+      "network-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "statistical network models"
+    ],
+    "bestFor": "Fitting count-valued exponential-family random graph models for observed interaction counts and comparing faction similarity with transitivity.",
+    "note": "Section 6.1 and Table 1 use the number of shared social contexts per pair, stored as the contexts edge attribute. Use the weighted package object rather than a binary version of this network. This record covers the karate-club example."
+  },
+  {
+    "id": "jss-btergm-knecht-friendship",
+    "title": "Temporal Exponential Random Graph Models with btergm: Estimation and Bootstrap Confidence Intervals",
+    "authors": "Philip Leifeld, Skyler J. Cranmer, Bruce A. Desmarais",
+    "year": 2018,
+    "citations": 239,
+    "dataset": "btergm::knecht: four directed friendship nomination matrices from one Dutch classroom with 26 pupils, plus pupil and dyadic covariates",
+    "datasetUrl": "https://search.r-project.org/CRAN/refmans/btergm/html/knecht.html",
+    "paperUrl": "https://doi.org/10.18637/jss.v083.i06",
+    "access": "open",
+    "formats": [
+      "R package data"
+    ],
+    "properties": [
+      "package-data",
+      "network-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "statistical network models",
+      "longitudinal data analysis",
+      "resampling methods"
+    ],
+    "bestFor": "Estimating temporal exponential random graph models and bootstrap confidence intervals for repeated friendship nominations with changing classroom membership.",
+    "note": "Section 4 uses the Knecht classroom excerpt. The current package help reproduces the paper's preparation and names the friendship, demographics, and primary-school co-attendance inputs. The paper originally loaded xergm.common. This is not the McFarland classroom conversation network."
+  },
+  {
+    "id": "rspb-goeyvaerts-household-contact-ergm",
+    "title": "Household members do not contact each other at random: implications for infectious disease modelling",
+    "authors": "Nele Goeyvaerts, Eva Santermans, Gail Potter, Andrea Torneri, Kim Van Kerckhove, Lander Willem, Marc Aerts, Philippe Beutels, Niel Hens",
+    "year": 2018,
+    "citations": 43,
+    "dataset": "ergm.multi::Goeyvaerts: 318 symmetrized Belgian within-household contact diary networks; 316 networks are flagged for the paper's ERGM analysis",
+    "datasetUrl": "https://search.r-project.org/CRAN/refmans/ergm.multi/html/Goeyvaerts.html",
+    "paperUrl": "https://doi.org/10.1098/rspb.2018.2201",
+    "access": "open",
+    "formats": [
+      "R package data"
+    ],
+    "properties": [
+      "package-data",
+      "network-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "statistical network models"
+    ],
+    "bestFor": "Fitting exponential-family random graph models across observed household contact networks and comparing the weekday and weekend models.",
+    "note": "The package object marks the two excluded households with the included network attribute. The Goeyvaerts_reproduction vignette filters that attribute and specifies the published weekday and weekend models. The linked resource covers the physical-contact networks used to fit the ERGMs."
+  },
+  {
+    "id": "jasa-hoff-latent-space-florentine",
+    "title": "Latent Space Approaches to Social Network Analysis",
+    "authors": "Peter D. Hoff, Adrian E. Raftery, Mark S. Handcock",
+    "year": 2002,
+    "citations": 1345,
+    "dataset": "ergm::florentine, object flomarriage: historical marriage ties among 16 Florentine families before removal of the marriage isolate",
+    "datasetUrl": "https://search.r-project.org/CRAN/refmans/ergm/html/florentine.html",
+    "paperUrl": "https://doi.org/10.1198/016214502388618906",
+    "access": "open",
+    "formats": [
+      "R package data"
+    ],
+    "properties": [
+      "package-data",
+      "network-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "statistical network models",
+      "latent variable models",
+      "bayesian inference"
+    ],
+    "bestFor": "Fitting a latent position model for observed marriage ties and comparing alternative latent configurations with posterior uncertainty.",
+    "note": "Section 4.2 analyzes 15 families after dropping the isolate from the 16-family marriage network. Use flomarriage, not flobusiness. The paper's separate Sampson example overlaps the existing latentnet record and is not the basis of this entry."
+  },
+  {
+    "id": "jrssc-sewell-chen-ranked-latent-newcomb",
+    "title": "Analysis of the Formation of the Structure of Social Networks by Using Latent Space Models for Ranked Dynamic Networks",
+    "authors": "Daniel K. Sewell, Yuguo Chen",
+    "year": 2015,
+    "citations": 16,
+    "dataset": "manynet::ison_fraternity: 15 weekly directed networks of full preference ranks for 17 participants in Newcomb's fraternity study",
+    "datasetUrl": "https://cran.r-project.org/web/packages/manynet/refman/manynet.html#ison_fraternity",
+    "paperUrl": "https://doi.org/10.1111/rssc.12093",
+    "access": "open",
+    "formats": [
+      "R package data"
+    ],
+    "properties": [
+      "package-data",
+      "network-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "statistical network models",
+      "latent variable models",
+      "longitudinal data analysis",
+      "bayesian inference"
+    ],
+    "bestFor": "Estimating a Bayesian dynamic latent position model for full within-person rankings and studying the stability of a longitudinal social network.",
+    "note": "Section 2 specifies fifteen 17-by-17 sociomatrices. The package supplies 4,080 preference arcs, with raw preferences in rank, not the reversed weight field. Order the 15 observed waves by time and use the paper's wave convention when interpreting elapsed time."
+  },
+  {
+    "id": "jrssa-dangelo-alfo-fop-aarhus-latent-cluster",
+    "title": "Model-based clustering for multidimensional social networks",
+    "authors": "Silvia D'Angelo, Marco Alfò, Michael Fop",
+    "year": 2023,
+    "citations": 14,
+    "dataset": "CoMuNeLab CS-Aarhus multiplex: CS-Aarhus_multiplex.edges, CS-Aarhus_layers.txt, and CS-Aarhus_nodes.txt for five relationship layers among 61 people",
+    "datasetUrl": "https://github.com/CoMuNeLab/CS-Aarhus/tree/main/Dataset",
+    "paperUrl": "https://doi.org/10.1093/jrsssa/qnac011",
+    "access": "open",
+    "formats": [
+      "text"
+    ],
+    "properties": [
+      "repository-data",
+      "network-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "statistical network models",
+      "bayesian nonparametric methods",
+      "bayesian inference",
+      "mixture models",
+      "clustering"
+    ],
+    "bestFor": "Fitting an infinite mixture latent position cluster model with a common position for each actor across multiplex layers.",
+    "note": "Section 6.2 and Figure 8 use the 61-node Aarhus workplace network. The provider supplies work, lunch, Facebook, leisure, and coauthorship ties. This entry covers the Aarhus edge data, not the separate Lazega application, figure role annotations, or the fitted model code."
+  },
+  {
+    "id": "ns-sewell-latent-perception-krackhardt-advice",
+    "title": "Latent space models for network perception data",
+    "authors": "Daniel K. Sewell",
+    "year": 2019,
+    "citations": 5,
+    "dataset": "manynet::ison_hightech, advice layer: 21 informants' directed advice-network reports for 21 managers, with age, tenure, corporate level, and department",
+    "datasetUrl": "https://stocnet.github.io/manynet/reference/ison_hightech.html",
+    "paperUrl": "https://doi.org/10.1017/nws.2019.1",
+    "access": "open",
+    "formats": [
+      "R package data"
+    ],
+    "properties": [
+      "package-data",
+      "network-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "statistical network models",
+      "latent variable models",
+      "bayesian inference"
+    ],
+    "bestFor": "Estimating latent positions and informant error when multiple people report the same directed advice ties.",
+    "note": "Section 5 models a 21-by-21-by-21 report array and four manager covariates. Use the advice layer and the reporter index by to reconstruct observed report matrices, retaining each informant's view. The consensus network is a model output. The separate 33-person Krackhardt dataset is not the analyzed input."
   }
 ]

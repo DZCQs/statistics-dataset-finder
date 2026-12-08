@@ -998,6 +998,21 @@ export const LABEL_REGISTRY = [
     evidenceTerms: ["risk prediction", "prognostic", "prediction", "risk", "mortality", "clinical prediction"]
   },
   {
+    name: "spectral time series analysis",
+    level: "mid",
+    parents: ["time series analysis"],
+    definition: "Datasets for estimating or testing how the variation or dependence of a time series is distributed across frequencies, including how that distribution changes over time.",
+    includeWhen: [
+      "periodograms, spectral density, cross-spectra, or coherence answer a central statistical question about temporal observations",
+      "wavelet spectra or scalograms are used to identify time-varying frequencies, periodicities, or dependence"
+    ],
+    avoidWhen: [
+      "Fourier or wavelet transforms are only preprocessing or a computational shortcut for a different task",
+      "the spectrum describes a static image, network, or other object rather than repeated observations over time"
+    ],
+    evidenceTerms: ["periodogram", "spectral density estimation", "quantile spectra", "cross-spectral analysis", "wavelet spectrum", "wavelet scalogram", "frequency domain analysis of time series"]
+  },
+  {
     name: "time series forecasting",
     level: "mid",
     parents: ["time series analysis"],
@@ -1269,29 +1284,25 @@ export const LABEL_REGISTRY = [
       "the analysis models only terminal lifetimes, failure labels, or shifts away from an in-control process"
     ],
     evidenceTerms: ["degradation path model", "degradation process", "gamma-process degradation model", "wiener-process degradation model", "stochastic degradation model", "degradation trajectories"]
+  },
+  {
+    name: "statistical network models",
+    level: "high",
+    parents: [],
+    definition: "Datasets for statistical models of networks in which ties between nodes, including their values or ranks, are outcomes of interest.",
+    includeWhen: [
+      "the data contain observed, reported, or simulated ties modeled by an exponential random graph, block, latent position, or other statistical network model",
+      "the model estimates the occurrence, value, rank, or longitudinal evolution of ties or accounts for how tied relationships are observed"
+    ],
+    avoidWhen: [
+      "the edges represent conditional independence inferred from nonrelational measurements",
+      "a graph is only a fixed input, visualization, or description rather than an observed or modeled outcome"
+    ],
+    evidenceTerms: ["exponential-family random graph model", "exponential random graph model", "stochastic block model", "block models for multipartite networks", "latent position model for networks", "latent space model for networks", "latent space models for network perception"]
   }
 ];
 
-export const LABEL_CANDIDATES = [
-  {
-    name: "statistical network models",
-    status: "candidate",
-    proposedLevel: "high",
-    proposedParents: [],
-    definition: "Models for observed or synthetic networks in which the edges between nodes are the outcomes of interest.",
-    evidenceTerms: ["exponential-family random graph model", "exponential random graph model", "stochastic block model", "block models for multipartite networks", "latent position model for networks"],
-    currentEvidence: [
-      { paperId: "jss-ergm4-faux-mesa-high" },
-      { paperId: "jss-bergm-faux-dixon-high" },
-      { paperId: "jrssb-matias-miele-dynsbm-sociopatterns" },
-      { paperId: "sm-gremlins-multipartite-mpeco" }
-    ],
-    admissionConditions: [
-      "Verify independent observed-network examples for random graph and latent position models, in addition to block models.",
-      "Confirm that random graph, block, and latent position models form useful child groups and exclude conditional-independence graphs estimated from tabular observations."
-    ]
-  }
-];
+export const LABEL_CANDIDATES = [];
 
 export const LABEL_RULES = {
   minLabelsPerPaper: 3,
