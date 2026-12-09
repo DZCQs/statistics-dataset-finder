@@ -1302,7 +1302,24 @@ export const LABEL_REGISTRY = [
   }
 ];
 
-export const LABEL_CANDIDATES = [];
+export const LABEL_CANDIDATES = [
+  {
+    name: "global sensitivity analysis",
+    status: "candidate",
+    proposedLevel: "mid",
+    proposedParents: [],
+    definition: "Datasets for attributing variation in a model's outputs to uncertain inputs across their joint distribution or a specified input range.",
+    evidenceTerms: ["global sensitivity analysis", "sobol indices", "variance-based sensitivity", "shapley effects"],
+    currentEvidence: [
+      { paperId: "ore-usher-energy-system-global-sensitivity" },
+      { paperId: "hess-manzoni-groundwater-calibration-sensitivity" }
+    ],
+    admissionConditions: [
+      "Check whether a mid-level root is appropriate or whether a reusable uncertainty-quantification parent is independently justified.",
+      "Verify more methodology-focused sources that demonstrate distinct use beyond generic feature importance, perturbations around one fixed input, and sensitivity to causal identification assumptions."
+    ]
+  }
+];
 
 export const LABEL_RULES = {
   minLabelsPerPaper: 3,

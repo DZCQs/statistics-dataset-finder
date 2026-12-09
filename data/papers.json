@@ -95603,5 +95603,414 @@
     ],
     "bestFor": "Estimating latent positions and informant error when multiple people report the same directed advice ties.",
     "note": "Section 5 models a 21-by-21-by-21 report array and four manager covariates. Use the advice layer and the reporter index by to reconstruct observed report matrices, retaining each informant's view. The consensus network is a model output. The separate 33-person Krackhardt dataset is not the analyzed input."
+  },
+  {
+    "id": "hess-balbi-lallemant-bayesian-flood-extent",
+    "title": "Bayesian calibration of a flood simulator using binary flood extent observations",
+    "authors": "Mariano Balbi, David Charles Bonaventure Lallemant",
+    "year": 2023,
+    "citations": 7,
+    "dataset": "Buscot flood extent rasters from 1992 and channel and floodplain grids for the LISFLOOD-FP model",
+    "datasetUrl": "https://github.com/mbalbi/bayesian-inundation/tree/v1.0",
+    "paperUrl": "https://doi.org/10.5194/hess-27-1089-2023",
+    "access": "open",
+    "formats": [
+      "GeoTIFF",
+      "ASCII raster"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "bayesian inference",
+      "spatial statistics",
+      "measurement error models"
+    ],
+    "bestFor": "Calibrating spatial inundation predictions from binary satellite classifications while accounting for observation error.",
+    "note": "The authors' v1.0 repository contains the original and masked BuscotFlood92 TIFFs under data/ and four model grids under Lisflood/. The paper cites the corresponding Zenodo deposit, 10.5281/zenodo.7682138."
+  },
+  {
+    "id": "ore-usher-energy-system-global-sensitivity",
+    "title": "Global sensitivity analysis to enhance the transparency and rigour of energy system optimisation modelling",
+    "authors": "William Usher, Trevor Barnes, Nandi Moksnes, Taco Niet",
+    "year": 2023,
+    "citations": 30,
+    "dataset": "OSeMOSYS model inputs and simulation outputs for the energy-system sensitivity experiments",
+    "datasetUrl": "https://doi.org/10.5281/zenodo.7553059",
+    "paperUrl": "https://doi.org/10.12688/openreseurope.15461.1",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "simulation-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [],
+    "bestFor": "Estimating how uncertainty in the assumed inputs changes cost and emissions projections in an energy-system optimization model.",
+    "note": "The publication links the Zenodo supplement and documents its model CSVs. The Zenodo file inventory lists Data.zip."
+  },
+  {
+    "id": "hess-manzoni-groundwater-calibration-sensitivity",
+    "title": "A comprehensive framework for stochastic calibration and sensitivity analysis of large-scale groundwater models",
+    "authors": "Andrea Manzoni, Giovanni Michele Porta, Laura Guadagnini, Alberto Guadagnini, Monica Riva",
+    "year": 2024,
+    "citations": 13,
+    "dataset": "Po River basin groundwater model inputs, including elevation, recharge, and layer geometry rasters",
+    "datasetUrl": "https://github.com/manzoniandrea/Large-scaleGWFlow/tree/v1.0.6/code/ogs6hetPermAquiferLim13-19",
+    "paperUrl": "https://doi.org/10.5194/hess-28-2661-2024",
+    "access": "open",
+    "formats": [
+      "GeoTIFF",
+      "ASCII raster",
+      "XLSX"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "spatial statistics"
+    ],
+    "bestFor": "Examining the spatial inputs to a calibrated groundwater model and its Morris sensitivity analysis.",
+    "note": "The linked folder contains verified elevation, recharge, and layer files. The paper locates the sensitivity outputs in the broader archive 10.5281/zenodo.10664413 and documents a second recharge archive, 10.5281/zenodo.10013442."
+  },
+  {
+    "id": "hess-farahani-summa-camels-emulator",
+    "title": "Calibrating a large-domain land/hydrology process model in the age of AI: the SUMMA CAMELS emulator experiments",
+    "authors": "Mozhgan A. Farahani, Andrew W. Wood, Guoqiang Tang, Naoki Mizukami",
+    "year": 2025,
+    "citations": 11,
+    "dataset": "Processed files for SUMMA emulator calibration and regionalization across 627 US CAMELS basins",
+    "datasetUrl": "https://doi.org/10.5281/zenodo.16422768",
+    "paperUrl": "https://doi.org/10.5194/hess-29-4515-2025",
+    "access": "open-link",
+    "formats": [
+      "repository files"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [],
+    "bestFor": "Studying how an emulator supports calibration of a land and hydrology model across catchments.",
+    "note": "The paper identifies this public deposit. Its DataCite description states that it includes selected calibration files rather than the full forcing and output files. File types were not independently verified."
+  },
+  {
+    "id": "hess-addor-camels-catchment-attributes",
+    "title": "The CAMELS data set: catchment attributes and meteorology for large-sample studies",
+    "authors": "Nans Addor, Andrew J. Newman, Naoki Mizukami, Martyn P. Clark",
+    "year": 2017,
+    "citations": 693,
+    "dataset": "CAMELS-US catchment attributes, meteorological forcings, and streamflow time series",
+    "datasetUrl": "https://zenodo.org/records/15529996",
+    "paperUrl": "https://doi.org/10.5194/hess-21-5293-2017",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "TXT"
+    ],
+    "properties": [
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "time series analysis"
+    ],
+    "bestFor": "Combining continental-scale catchment descriptors with daily hydrometeorological series for comparative analyses.",
+    "note": "The NCAR deposit links both source DOIs and lists the attribute ZIP and a separate meteorology and observed streamflow ZIP. The paper documents the catchment attributes for the same basins."
+  },
+  {
+    "id": "hess-knoben-spieler-catchment-model-uncertainty",
+    "title": "Teaching hydrological modelling: illustrating model structure uncertainty with a ready-to-use computational exercise",
+    "authors": "Wouter J. M. Knoben, Diana Spieler",
+    "year": 2022,
+    "citations": 10,
+    "dataset": "Prepared weather and streamflow series and descriptive attributes for a two-catchment calibration exercise",
+    "datasetUrl": "https://github.com/wknoben/Dresden-Structure-Uncertainty",
+    "paperUrl": "https://doi.org/10.5194/hess-26-3299-2022",
+    "access": "open",
+    "formats": [
+      "MATLAB",
+      "XLSX"
+    ],
+    "properties": [
+      "tutorial-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "time series analysis"
+    ],
+    "bestFor": "Comparing separately calibrated rainfall-runoff model structures on held-out daily streamflow.",
+    "note": "The authors provide the exact CAMELS subsets in Part 2 - catchment data.mat with a separate workbook of catchment attributes."
+  },
+  {
+    "id": "npjcm-palmer-bootstrap-calibration-materials",
+    "title": "Calibration after bootstrap for accurate uncertainty quantification in regression models",
+    "authors": "Glenn Palmer, Siqi Du, Alexander Politowicz, Joshua Paul Emory, Xiyu Yang, Anupraas Gautam, Grishma Gupta, Zhelong Li, Ryan Jacobs, Dane Morgan",
+    "year": 2022,
+    "citations": 105,
+    "dataset": "Synthetic regression, diffusion, and perovskite examples for predictive uncertainty calibration",
+    "datasetUrl": "https://github.com/uw-cmg/ML-error/tree/HEAD/SI",
+    "paperUrl": "https://doi.org/10.1038/s41524-022-00794-8",
+    "access": "open",
+    "formats": [
+      "CSV",
+      "XLSX"
+    ],
+    "properties": [
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "resampling methods"
+    ],
+    "bestFor": "Using held-out residuals to calibrate bootstrap-based predictive uncertainty estimates.",
+    "note": "The SI directory lists Friedman_Training_Data.csv, Diffusion_Data.csv, and Perovskite_Data.csv by name. It also includes separate model residuals and calibrated uncertainty estimates."
+  },
+  {
+    "id": "tech-mccrimmon-ma-multifidelity-storm-surge",
+    "title": "Multivariate Gaussian process emulation for multifidelity computer models with high-dimensional spatial outputs",
+    "authors": "Cyrus S. McCrimmon, Pulong Ma",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Multifidelity storm-surge simulation outputs and emulator test examples",
+    "datasetUrl": "https://doi.org/10.6084/m9.figshare.34994859.v1",
+    "paperUrl": "https://doi.org/10.1080/00401706.2026.2763139",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "RData"
+    ],
+    "properties": [
+      "replication-data",
+      "simulation-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "spatial statistics",
+      "high-dimensional statistics"
+    ],
+    "bestFor": "Emulating high-dimensional mapped outputs from expensive runs using simulations at multiple fidelity levels.",
+    "note": "The journal's Figshare supplement links the exact paper, and the ZIP directory lists data/StormSurge.RData and separate simulator example objects."
+  },
+  {
+    "id": "aos-li-ding-rubin-factorial-rerandomization",
+    "title": "Rerandomization in 2^K factorial experiments",
+    "authors": "Li, Ding & Rubin",
+    "year": 2020,
+    "citations": 30,
+    "dataset": "Student Achievement and Retention Project public-use experiment data",
+    "datasetUrl": "https://economics.mit.edu/sites/default/files/publications/STARdatapost.zip",
+    "paperUrl": "https://doi.org/10.1214/18-AOS1790",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "stata dta"
+    ],
+    "properties": [
+      "repository-data",
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "factorial experimental design",
+      "randomized experiments",
+      "treatment effect estimation",
+      "causal inference"
+    ],
+    "bestFor": "Comparing complete randomization and covariate-balanced rerandomization for main and interaction effects in a two-factor experiment.",
+    "note": "Section 6 uses support-service and scholarship assignments from a Canadian college experiment. The MIT archive contains STAR_public_use.dta. The paper selects 1,398 complete cases and imputes missing potential outcomes for its rerandomization exercise; the archive supplies the observed inputs, not those imputations or the simulated assignments."
+  },
+  {
+    "id": "oxfmat-wang-feconi-adaptive-design",
+    "title": "Benchmarking active learning strategies for materials optimization and discovery",
+    "authors": "Wang et al.",
+    "year": 2022,
+    "citations": 43,
+    "dataset": "NIST REMI Fe-Co-Ni thin-film benchmark measurements",
+    "datasetUrl": "https://github.com/usnistgov/remi/tree/nist-pages/data/Combinatorial%20Libraries/Fe-Co-Ni",
+    "paperUrl": "https://doi.org/10.1093/oxfmat/itac006",
+    "access": "open",
+    "formats": [
+      "MATLAB",
+      "text documentation"
+    ],
+    "properties": [
+      "repository-data",
+      "benchmark",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "optimal experimental design"
+    ],
+    "bestFor": "Benchmarking sequential acquisition functions against a fixed, measured composition library.",
+    "note": "The NIST file FeCoNi_benchmark_dataset_220501a.mat supplies composition, diffraction, coercivity, and Kerr rotation for the benchmark described in the paper. The underlying measurements are observed; the adaptive search is a replay over those measurements, not a newly run adaptive laboratory campaign."
+  },
+  {
+    "id": "oceaneng-veitch-vessel-factorial-screening",
+    "title": "Human factor influences on supervisory control of remotely operated and autonomous vessels",
+    "authors": "Veitch et al.",
+    "year": 2024,
+    "citations": 43,
+    "dataset": "DataverseNO simulator logs for 32 human-participant trials across two scenarios",
+    "datasetUrl": "https://dataverse.no/dataset.xhtml?persistentId=doi%3A10.18710%2FWYFMMP&version=2.0",
+    "paperUrl": "https://doi.org/10.1016/j.oceaneng.2024.117257",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "simulator logs",
+      "text documentation"
+    ],
+    "properties": [
+      "repository-data",
+      "new-dataset",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "factorial experimental design",
+      "multilevel modeling"
+    ],
+    "bestFor": "Screening five two-level factors in an unreplicated split-plot design with paired scenario observations.",
+    "note": "The two public scenario ZIPs cover the same 32 trial configurations. The paper groups trials into four blocks based on pre-existing skillset and records handover and takeover outcomes. Participants operated a simulator; the logs are observed human performance, not synthetic participants or vessel field trials."
+  },
+  {
+    "id": "digdisc-cisse-closed-loop-petanque",
+    "title": "Can we automate scientific reasoning in closed-loop experiments using large language models?",
+    "authors": "Cissé et al.",
+    "year": 2026,
+    "citations": 6,
+    "dataset": "Author CSVs of saved sequential optimization runs for the seven-input petanque simulation",
+    "datasetUrl": "https://github.com/Ablatif6c/llm-closed-loop-experiments/tree/main/section_3.1.2",
+    "paperUrl": "https://doi.org/10.1039/D5DD00520E",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "repository-data",
+      "benchmark",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "optimal experimental design"
+    ],
+    "bestFor": "Comparing saved simulator scores and input selections across rounds of closed-loop optimization.",
+    "note": "Section 3.1.2 compares hybrid optimizers on the seven-input physics benchmark. The author repository carries run-level optimization_data_Petanque CSVs with batch identifiers, inputs, and simulated scores. This record covers those results, not observations of human players."
+  },
+  {
+    "id": "jrssb-li-ding-opportunity-knocks-rerandomization",
+    "title": "Rerandomization and Regression Adjustment",
+    "authors": "Li & Ding",
+    "year": 2020,
+    "citations": 87,
+    "dataset": "Opportunity Knocks college achievement-award experiment public-use data",
+    "datasetUrl": "https://economics.mit.edu/sites/default/files/inline-files/opportunity%20knocks%20replication%20files.zip",
+    "paperUrl": "https://doi.org/10.1111/rssb.12353",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "stata dta",
+      "xls"
+    ],
+    "properties": [
+      "repository-data",
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "randomized experiments",
+      "treatment effect estimation",
+      "causal inference"
+    ],
+    "bestFor": "Studying how covariate-balanced assignment and regression adjustment affect treatment-effect estimation.",
+    "note": "Section 9.2 selects 568 complete cases from second-year students and uses average grade as the outcome. The original experiment archive contains two anonymized grade files. It provides the observed inputs, not the paper's imputed potential outcomes, rerandomized assignments, or prepared analysis subset."
+  },
+  {
+    "id": "dib-jansson-shotcrete-factorial-loads",
+    "title": "Experimental dataset for loads on hard rock shotcrete tunnel linings in a laboratory environment",
+    "authors": "Jansson et al.",
+    "year": 2024,
+    "citations": 2,
+    "dataset": "Swedish National Data Service sensor measurements and images for 16 laboratory factorial configurations",
+    "datasetUrl": "https://researchdata.se/en/catalogue/dataset/2023-234",
+    "paperUrl": "https://doi.org/10.1016/j.dib.2024.110920",
+    "access": "open",
+    "formats": [
+      "archives",
+      "tsv",
+      "images"
+    ],
+    "properties": [
+      "repository-data",
+      "new-dataset",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "factorial experimental design"
+    ],
+    "bestFor": "Connecting a four-factor laboratory run matrix to measured strain, load, pressure, and displacement.",
+    "note": "Table 3 gives the 2^4 combinations of substrate preparation, loaded area, load type, and layer thickness. The repository lists the same 16 specimen identifiers and 18 openly accessible files totaling about 262 GiB. These are physical specimen measurements."
+  },
+  {
+    "id": "computers-smakova-fa-atf-machining-factorial",
+    "title": "FA-ATF: Leakage-Safe Factorial-Aware Multi-Output Learning for Small Hierarchical Experimental Data",
+    "authors": "Smakova et al.",
+    "year": 2026,
+    "citations": 1,
+    "dataset": "DaKS hard-turning surface hardness and roughness measurements for 51CrV4 steel",
+    "datasetUrl": "https://daks.uni-kassel.de/entities/dataset/14ec53e8-1bf9-42d2-b653-5d54b3962364",
+    "paperUrl": "https://doi.org/10.3390/computers15110828",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "repository-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "factorial experimental design",
+      "multilevel modeling"
+    ],
+    "bestFor": "Analyzing factorial responses and validating predictions with section measurements grouped by physical specimen.",
+    "note": "Section 2.1 names hardness_roughness_hard_turning.csv and uses 81 measurements from 27 specimens, three sections per specimen. DaKS lists that exact file. The separately released residual-stress profile is not the outcome dataset for this paper."
   }
 ]
