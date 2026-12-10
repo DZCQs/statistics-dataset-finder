@@ -59,6 +59,7 @@ Good label level:
 - `factorial experimental design`
 - `optimal experimental design`
 - `power analysis`
+- `global sensitivity analysis`
 - `multiple imputation`
 - `nonignorable missing data`
 - `nonresponse adjustment`
@@ -165,6 +166,7 @@ High-level topic families:
 
 Mid-level topic families without a current high-level parent:
 
+- `global sensitivity analysis`
 - `missing data`
   - `multiple imputation`
   - `nonignorable missing data`

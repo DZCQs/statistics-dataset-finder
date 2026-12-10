@@ -95654,7 +95654,9 @@
       "needs-review",
       "needs-label-review"
     ],
-    "topics": [],
+    "topics": [
+      "global sensitivity analysis"
+    ],
     "bestFor": "Estimating how uncertainty in the assumed inputs changes cost and emissions projections in an energy-system optimization model.",
     "note": "The publication links the Zenodo supplement and documents its model CSVs. The Zenodo file inventory lists Data.zip."
   },
@@ -95681,7 +95683,8 @@
       "needs-label-review"
     ],
     "topics": [
-      "spatial statistics"
+      "spatial statistics",
+      "global sensitivity analysis"
     ],
     "bestFor": "Examining the spatial inputs to a calibrated groundwater model and its Morris sensitivity analysis.",
     "note": "The linked folder contains verified elevation, recharge, and layer files. The paper locates the sensitivity outputs in the broader archive 10.5281/zenodo.10664413 and documents a second recharge archive, 10.5281/zenodo.10013442."
@@ -96012,5 +96015,372 @@
     ],
     "bestFor": "Analyzing factorial responses and validating predictions with section measurements grouped by physical specimen.",
     "note": "Section 2.1 names hardness_roughness_hard_turning.csv and uses 81 measurements from 27 specimens, three sections per specimen. DaKS lists that exact file. The separately released residual-stress profile is not the outcome dataset for this paper."
+  },
+  {
+    "id": "jors-ding-dgsa-park",
+    "title": "A Python Package for Distance-Based Generalized Sensitivity Analysis (DGSA)",
+    "authors": "Ding et al.",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Park reservoir simulation inputs and water-production response distances",
+    "datasetUrl": "https://github.com/Stanford-Mineral-X/DGSA/tree/v1.0.0/data",
+    "paperUrl": "https://doi.org/10.5334/jors.697",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "repository-data",
+      "simulation-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "global sensitivity analysis",
+      "clustering",
+      "resampling methods"
+    ],
+    "bestFor": "Estimating single and conditional input sensitivities using response clustering and bootstrap reference distances.",
+    "note": "The paper uses 1,000 runs with 15 model parameters. The v1.0.0 data directory contains Park2016_parameters.csv and Park2016_distance_matrix.csv. The distance matrix summarizes predicted water-production responses; it does not contain the underlying trajectories."
+  },
+  {
+    "id": "dib-azzini-sobol-analytic-functions",
+    "title": "A function dataset for benchmarking in sensitivity analysis",
+    "authors": "Ivano Azzini, Rossana Rosati",
+    "year": 2022,
+    "citations": 9,
+    "dataset": "Seventeen analytic test functions with reference Sobol indices",
+    "datasetUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8989694/",
+    "paperUrl": "https://doi.org/10.1016/j.dib.2022.108071",
+    "access": "open",
+    "formats": [
+      "article table"
+    ],
+    "properties": [
+      "benchmark",
+      "new-dataset",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "global sensitivity analysis"
+    ],
+    "bestFor": "Checking numerical first-order and total-order Sobol estimators against known reference values.",
+    "note": "The open data article supplies the test functions, input settings, and analytic sensitivity expressions and values in its tables and accompanying text. It is a reference collection, not a file of sampled model runs."
+  },
+  {
+    "id": "arxiv-ruan-global-sensitivity-porous-flow",
+    "title": "Surrogate-assisted global sensitivity analysis of a hybrid-dimensional Stokes--Brinkman--Darcy model",
+    "authors": "Ruan et al.",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "DaRUS sampled inputs, summary fields, and Sobol indices for two porous-flow simulations",
+    "datasetUrl": "https://doi.org/10.18419/DARUS-5251",
+    "paperUrl": "https://arxiv.org/abs/2602.21448",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "TXT",
+      "VTK"
+    ],
+    "properties": [
+      "repository-data",
+      "replication-data",
+      "simulation-data",
+      "preprint",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "global sensitivity analysis"
+    ],
+    "bestFor": "Comparing saved Sobol indices across polynomial-chaos surrogate settings and the two simulated flow cases.",
+    "note": "DaRUS provides Monte Carlo and Sobol-sequence input samples. Its two ZIPs contain post-processed pressure and velocity summaries and sensitivity indices in VTK format, not individual solver responses for refitting the surrogates."
+  },
+  {
+    "id": "gmd-ryan-gsa-atmospheric-emulator",
+    "title": "Fast sensitivity analysis methods for computationally expensive models with multi-dimensional output",
+    "authors": "Edmund Ryan, Oliver Wild, Apostolos Voulgarakis, Lindsay Lee",
+    "year": 2018,
+    "citations": 44,
+    "dataset": "FRSGC atmospheric model inputs, methane-lifetime outputs by grid cell, and sensitivity estimates",
+    "datasetUrl": "https://doi.org/10.5281/zenodo.1038670",
+    "paperUrl": "https://doi.org/10.5194/gmd-11-3131-2018",
+    "access": "open",
+    "formats": [
+      "CSV",
+      "XLSX"
+    ],
+    "properties": [
+      "repository-data",
+      "replication-data",
+      "simulation-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "global sensitivity analysis",
+      "dimension reduction",
+      "high-dimensional statistics"
+    ],
+    "bestFor": "Comparing output-wise sensitivity estimates with estimates based on a principal-component representation of the output grid.",
+    "note": "The paper identifies a data DOI distinct from its code DOI. The open Zenodo inventory includes model training inputs, simulator responses by grid cell, emulator predictions, and sensitivity indices with and without a PCA representation."
+  },
+  {
+    "id": "ncomms-mai-gsa-streamflow-processes",
+    "title": "The sensitivity of simulated streamflow to individual hydrologic processes across North America",
+    "authors": "Juliane Mai, James R. Craig, Bryan A. Tolson, Richard Arsenault",
+    "year": 2022,
+    "citations": 40,
+    "dataset": "North American catchment sensitivity results, basin metadata, and example streamflow and forcing series",
+    "datasetUrl": "https://github.com/julemai/xSSA-North-America/tree/v1.0",
+    "paperUrl": "https://doi.org/10.1038/s41467-022-28010-7",
+    "access": "open",
+    "formats": [
+      "CSV",
+      "TXT",
+      "Raven RVT"
+    ],
+    "properties": [
+      "repository-data",
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "global sensitivity analysis"
+    ],
+    "bestFor": "Comparing which model processes and parameters account for variation in simulated streamflow across basins and seasons.",
+    "note": "The linked v1.0 release contains a table relating sensitivity estimates to basin characteristics, basin calibration and validation metadata, and example basin streamflow and forcing files. The verified example series are not a complete time-series archive for every study basin."
+  },
+  {
+    "id": "discdata-sadeghi-matwin-gsa-mnist",
+    "title": "A comparative case study on the performance of global sensitivity analysis methods on digit classification",
+    "authors": "Zahra Sadeghi, Stan Matwin",
+    "year": 2025,
+    "citations": 0,
+    "dataset": "MNIST handwritten digit images distributed through TensorFlow Datasets",
+    "datasetUrl": "https://www.tensorflow.org/datasets/catalog/mnist",
+    "paperUrl": "https://doi.org/10.1007/s44248-025-00067-x",
+    "access": "open-link",
+    "formats": [
+      "images",
+      "TFRecord"
+    ],
+    "properties": [
+      "benchmark",
+      "existing-dataset",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "global sensitivity analysis"
+    ],
+    "bestFor": "Studying how global sensitivity estimators attribute variation in digit-classifier outputs when image inputs are perturbed.",
+    "note": "The paper's data statement points directly to TensorFlow Datasets, which documents downloadable labeled training and test images. The upstream data do not include the paper's perturbation results or fitted classifier."
+  },
+  {
+    "id": "dce-crusenberry-gsa-finite-element",
+    "title": "Evaluation of global sensitivity analysis methods for computational structural mechanics problems",
+    "authors": "Cody R. Crusenberry, Adam J. Sobey, Stephanie C. TerMaath",
+    "year": 2023,
+    "citations": 13,
+    "dataset": "Harvard Dataverse double-cantilever specimen simulation inputs and responses",
+    "datasetUrl": "https://doi.org/10.7910/DVN/G0MSLB",
+    "paperUrl": "https://doi.org/10.1017/dce.2023.23",
+    "access": "open",
+    "formats": [
+      "TAB"
+    ],
+    "properties": [
+      "repository-data",
+      "replication-data",
+      "simulation-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "global sensitivity analysis"
+    ],
+    "bestFor": "Comparing screening and sensitivity indices on inputs and responses from an adhesive-bond specimen simulation.",
+    "note": "The paper's data availability statement links Harvard Dataverse. The Case 2 double-cantilever input and output tables are listed as separate unrestricted files. The archive also lists two other simulation cases."
+  },
+  {
+    "id": "econ-staiger-stock-weak-instruments-1997",
+    "title": "Instrumental Variables Regression with Weak Instruments",
+    "authors": "Douglas Staiger, James H. Stock",
+    "year": 1997,
+    "citations": 6694,
+    "dataset": "Angrist-Krueger 1980 U.S. Census extract for men born in 1930-1939 and 1940-1949",
+    "datasetUrl": "https://economics.mit.edu/people/faculty/josh-angrist/angrist-data-archive",
+    "paperUrl": "https://doi.org/10.2307/2171753",
+    "access": "open",
+    "formats": [
+      "RAR",
+      "ASCII data"
+    ],
+    "properties": [
+      "existing-dataset",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "causal inference",
+      "quasi-experimental designs",
+      "treatment effect estimation",
+      "instrumental variables"
+    ],
+    "bestFor": "Comparing two-stage least squares, limited-information maximum likelihood, and weak-instrument confidence intervals in quarter-of-birth models of the returns to schooling.",
+    "note": "Section 7 and Table II analyze the two 1980 Census cohorts. MIT's QOB.rar contains the ASCII file QOB with both cohorts and covariates. The archive is the original data source, not a Staiger-Stock replication package."
+  },
+  {
+    "id": "econ-pustejovsky-tipton-cluster-robust-fixed-effects",
+    "title": "Small-Sample Methods for Cluster-Robust Variance Estimation and Hypothesis Testing in Fixed Effects Models",
+    "authors": "James E. Pustejovsky, Elizabeth Tipton",
+    "year": 2018,
+    "citations": 653,
+    "dataset": "State-level motor-vehicle mortality and school achievement award trial data",
+    "datasetUrl": "https://github.com/jepusto/clubSandwich/tree/main/data",
+    "paperUrl": "https://doi.org/10.1080/07350015.2016.1247004",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "existing-dataset",
+      "package-data",
+      "panel-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "robust statistics",
+      "panel data methods",
+      "longitudinal data analysis",
+      "randomized experiments",
+      "causal inference"
+    ],
+    "bestFor": "Comparing conventional and bias-reduced cluster-robust variances and small-sample tests for state and school clusters.",
+    "note": "The public data files AchievementAwardsRCT.RData and MortalityRates.RData match the education trial and drinking-age policy examples in Sections 5.1 and 5.2."
+  },
+  {
+    "id": "econ-aaskoven-fiscal-rules-electoral-turnout",
+    "title": "Fiscal rules and electoral turnout",
+    "authors": "Lasse Aaskoven",
+    "year": 2021,
+    "citations": 5,
+    "dataset": "Italian municipal election turnout and census population around the 5,000-inhabitant fiscal-rule threshold",
+    "datasetUrl": "https://github.com/Lasseaaskoven/Replication-fiscal-rules-turnout/blob/master/italian_municipal.dta",
+    "paperUrl": "https://doi.org/10.1017/psrm.2019.27",
+    "access": "open",
+    "formats": [
+      "Stata data"
+    ],
+    "properties": [
+      "replication-data",
+      "panel-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "causal inference",
+      "quasi-experimental designs",
+      "treatment effect estimation",
+      "regression discontinuity designs",
+      "panel data methods",
+      "longitudinal data analysis"
+    ],
+    "bestFor": "Estimating a difference in discontinuities when a fiscal-rule exemption starts at an existing population cutoff.",
+    "note": "The author's Italian tables and figures scripts read italian_municipal.dta for Table 3 and Figure 3. The record covers the 1999-2004 municipal analysis, not every input for the paper's European survey and cross-country analyses."
+  },
+  {
+    "id": "econ-clements-spf-inflation-forecasts-covid",
+    "title": "Survey respondents' inflation forecasts and the COVID period",
+    "authors": "Michael P. Clements",
+    "year": 2024,
+    "citations": 0,
+    "dataset": "Philadelphia Fed individual CPI and unemployment forecasts and quarterly vintages of realized monthly series",
+    "datasetUrl": "https://www.philadelphiafed.org/surveys-and-data/data-files",
+    "paperUrl": "https://doi.org/10.1002/for.3169",
+    "access": "open",
+    "formats": [
+      "XLSX"
+    ],
+    "properties": [
+      "existing-dataset",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "time series forecasting"
+    ],
+    "bestFor": "Comparing respondent-level Phillips-curve forecasts with reported forecasts and first-release realizations across forecast horizons.",
+    "note": "Appendix B specifies individual SPF forecasts for 1981Q3-2022Q4. The Fed distributes Individual_CPI.xlsx and Individual_UNEMP.xlsx, plus cpiQvMd.xlsx and rucQvMd.xlsx in its Real-Time Data Set for Macroeconomists. The four workbooks are source inputs, not the author's frozen analysis file."
+  },
+  {
+    "id": "econ-de-chaisemartin-dhaultfoeuille-several-treatments",
+    "title": "Two-way fixed effects and differences-in-differences estimators with several treatments",
+    "authors": "Clément de Chaisemartin, Xavier D'Haultfœuille",
+    "year": 2023,
+    "citations": 200,
+    "dataset": "U.S. state child-care regulation and family day-care panel, 1987, 1992, and 1997",
+    "datasetUrl": "https://github.com/Credible-Answers/ApplicationData#hotz-and-xiao-2011",
+    "paperUrl": "https://doi.org/10.1016/j.jeconom.2023.105480",
+    "access": "open",
+    "formats": [
+      "Stata data"
+    ],
+    "properties": [
+      "replication-data",
+      "panel-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "causal inference",
+      "quasi-experimental designs",
+      "treatment effect estimation",
+      "difference-in-differences",
+      "panel data methods",
+      "longitudinal data analysis"
+    ],
+    "bestFor": "Comparing two-way fixed effects with a difference-in-differences estimator that addresses treatment effect heterogeneity and overlapping policy changes.",
+    "note": "The authors' application repository provides Hotz_cleaned.dta for the child-care example in Section 6, which revisits Hotz and Xiao's Table 11. It does not contain the proprietary inputs for other tables in Hotz and Xiao."
+  },
+  {
+    "id": "econ-kilian-oil-market-svar-2009",
+    "title": "Not All Oil Price Shocks Are Alike: Disentangling Demand and Supply Shocks in the Crude Oil Market",
+    "authors": "Lutz Kilian",
+    "year": 2009,
+    "citations": 3942,
+    "dataset": "Original monthly global oil-market structural VAR inputs archived at the University of Wisconsin-Madison",
+    "datasetUrl": "https://users.ssc.wisc.edu/~behansen/econometrics/",
+    "paperUrl": "https://doi.org/10.1257/aer.99.3.1053",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "TXT",
+      "XLSX",
+      "Stata data"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "time series analysis"
+    ],
+    "bestFor": "Estimating a structural VAR and separating oil supply, global demand, and oil-specific demand shocks.",
+    "note": "The Wisconsin archive contains Kilian2009.txt, Kilian2009.xlsx, and Kilian2009.dta under Kilian2009/. The file's February 1973-December 2007 rows contain the three transformed VAR series from Section II.A. The paper describes a January 1973 start for the underlying sample. The archive does not establish access to the paper's later U.S. macro response inputs."
   }
 ]
