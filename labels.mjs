@@ -1317,7 +1317,26 @@ export const LABEL_REGISTRY = [
   }
 ];
 
-export const LABEL_CANDIDATES = [];
+export const LABEL_CANDIDATES = [
+  {
+    name: "occupancy models",
+    status: "candidate",
+    proposedLevel: "mid",
+    proposedParents: [],
+    definition: "Datasets for estimating a latent presence or absence state separately from its imperfect observation or detection process.",
+    evidenceTerms: ["occupancy model", "occupancy-detection", "site occupancy", "multispecies occupancy"],
+    currentEvidence: [
+      { paperId: "mee-spoccupancy-spatial-occupancy" },
+      { paperId: "zenodo-21676368-evaluating-multi-season-occupancy-models-with-autocorrelation-fitted-to-heteroge" },
+      { paperId: "ecography-medina-romero-detection-heterogeneity" },
+      { paperId: "jae-thornton-ai-community-occupancy" }
+    ],
+    admissionConditions: [
+      "Verify a likelihood-based repeated-survey example with accessible presence or detection histories to establish a reusable search scope beyond Bayesian hierarchical applications.",
+      "Review the distinction from latent variable models and measurement error models. Do not treat abundance-only, capture-recapture-only, or building occupancy papers as evidence."
+    ]
+  }
+];
 
 export const LABEL_RULES = {
   minLabelsPerPaper: 3,

@@ -96382,5 +96382,627 @@
     ],
     "bestFor": "Estimating a structural VAR and separating oil supply, global demand, and oil-specific demand shocks.",
     "note": "The Wisconsin archive contains Kilian2009.txt, Kilian2009.xlsx, and Kilian2009.dta under Kilian2009/. The file's February 1973-December 2007 rows contain the three transformed VAR series from Section II.A. The paper describes a January 1973 start for the underlying sample. The archive does not establish access to the paper's later U.S. macro response inputs."
+  },
+  {
+    "id": "qjrms-allen-multivariate-forecast-calibration",
+    "title": "Assessing the calibration of multivariate probabilistic forecasts",
+    "authors": "Sam Allen, Johanna Ziegel, David Ginsbourger",
+    "year": 2024,
+    "citations": 19,
+    "dataset": "EUPPBench wind-speed reforecasts, post-processed ensembles, and ERA5 verification fields",
+    "datasetUrl": "https://github.com/sallen12/MultivCalibration/blob/54f16966dd6def0b74584019eefd117285553db0/data/wind_dat.rda",
+    "paperUrl": "https://doi.org/10.1002/qj.4647",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "existing-dataset",
+      "package-data",
+      "time-series-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "time series forecasting",
+      "probabilistic time series forecasting",
+      "spatial statistics",
+      "forecasting competitions"
+    ],
+    "bestFor": "Using complementary rank histograms to distinguish errors in marginal calibration and spatial dependence.",
+    "note": "The paper cites MultivCalibration. Its wind_dat documentation identifies 1,045 forecast cases, 11 ensemble members, and ERA5 verification fields on a central-European grid. The linked repository file is stored in Git LFS; its download returned a 282 MB data object."
+  },
+  {
+    "id": "essd-demaeyer-euppbench-stations",
+    "title": "The EUPPBench postprocessing benchmark dataset v1.0",
+    "authors": "Demaeyer et al.",
+    "year": 2023,
+    "citations": 26,
+    "dataset": "EUPPBench station observations matched to ECMWF ensemble forecasts and reforecasts",
+    "datasetUrl": "https://doi.org/10.5281/zenodo.7708362",
+    "paperUrl": "https://doi.org/10.5194/essd-15-2635-2023",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "Zarr"
+    ],
+    "properties": [
+      "repository-data",
+      "new-dataset",
+      "benchmark",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "time series forecasting",
+      "probabilistic time series forecasting",
+      "forecasting competitions"
+    ],
+    "bestFor": "Comparing ensemble post-processing methods on aligned forecasts and weather-station observations.",
+    "note": "The paper evaluates post-processing of 2 m temperature. The open ZIP does not include Swiss station observations, which are available separately from MeteoSwiss. The larger grid archive begins at 10.5281/zenodo.7429236."
+  },
+  {
+    "id": "we-dantas-seamless-wind-power-forecasts",
+    "title": "Seamless Short- to Mid-Term Probabilistic Wind Power Forecasting",
+    "authors": "Gabriel Dantas, Jethro Browell",
+    "year": 2026,
+    "citations": 8,
+    "dataset": "Wind-farm power forecast distributions, aligned targets, and evaluation series",
+    "datasetUrl": "https://doi.org/10.5281/zenodo.13256016",
+    "paperUrl": "https://doi.org/10.1002/we.70079",
+    "access": "open",
+    "formats": [
+      "tar.gz archive",
+      "pickle"
+    ],
+    "properties": [
+      "repository-data",
+      "replication-data",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "time series forecasting",
+      "probabilistic time series forecasting"
+    ],
+    "bestFor": "Comparing calibration and continuous ranked probability scores across forecast methods and lead times.",
+    "note": "The paper identifies the forecast-results deposit separately from raw weather and generation data. ForecastResult.tar.gz is approximately 31 GB. The deposit documents saved quantiles, CDFs, PDFs, and aligned observations by farm and lead time."
+  },
+  {
+    "id": "we-phipps-evaluating-ensemble-postprocessing",
+    "title": "Evaluating ensemble post-processing for wind power forecasts",
+    "authors": "Phipps et al.",
+    "year": 2022,
+    "citations": 20,
+    "dataset": "Synthetic wind-power benchmarks and Swedish bidding-zone inputs for ensemble post-processing",
+    "datasetUrl": "https://github.com/KIT-IAI/EvaluatingEnsemblePostProcessing/tree/HEAD/pre_processing/Data",
+    "paperUrl": "https://doi.org/10.1002/we.2736",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "repository-data",
+      "replication-data",
+      "time-series-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "time series forecasting",
+      "probabilistic time series forecasting"
+    ],
+    "bestFor": "Comparing calibration before and after converting weather predictions into wind-power forecasts.",
+    "note": "The KIT repository contains paired power, deterministic control, and weather-ensemble CSVs for the synthetic benchmarks and two Swedish bidding zones. Section 4 identifies the separate ERA5 reanalysis inputs used for weather verification."
+  },
+  {
+    "id": "photovoltaics-siwek-emsx-residual-quantiles",
+    "title": "Probabilistic Residual Correction of Issued Photovoltaic Forecast Profiles Without Plant Metadata",
+    "authors": "Krzysztof Siwek",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "EMSx issued quarter-hourly photovoltaic profiles and realized production",
+    "datasetUrl": "https://doi.org/10.5281/zenodo.5510400",
+    "paperUrl": "https://doi.org/10.3390/photovoltaics1010003",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "existing-dataset",
+      "time-series-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "time series forecasting",
+      "probabilistic time series forecasting",
+      "quantile regression"
+    ],
+    "bestFor": "Fitting and comparing residual quantile corrections to already-issued photovoltaic forecasts.",
+    "note": "The data statement links the EMSx deposit. The site files contain actual_pv and issued pv_00 through pv_95 forecasts. The deposit contains inputs rather than the paper's fitted residual models."
+  },
+  {
+    "id": "hess-arnal-frostbyte-snow-fed-rivers",
+    "title": "FROSTBYTE: a reproducible data-driven workflow for probabilistic seasonal streamflow forecasting in snow-fed river basins across North America",
+    "authors": "Arnal et al.",
+    "year": 2024,
+    "citations": 8,
+    "dataset": "FROSTBYTE example streamflow, snow water equivalent, and precipitation series",
+    "datasetUrl": "https://github.com/CH-Earth/FROSTBYTE/tree/v1.0.0/test_case_data/input_data",
+    "paperUrl": "https://doi.org/10.5194/hess-28-4127-2024",
+    "access": "open",
+    "formats": [
+      "NetCDF"
+    ],
+    "properties": [
+      "repository-data",
+      "replication-data",
+      "time-series-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "time series forecasting",
+      "probabilistic time series forecasting"
+    ],
+    "bestFor": "Building hindcast ensembles for snowmelt-season streamflow volumes from historical station records.",
+    "note": "Section 2.2 names the Bow and Crystal River cases. The v1.0.0 directory contains Qobs, SWE, and SCDNA NetCDF files for the examples. The paper links a separate broader archive, 10.5281/zenodo.12100921, with compiled streamflow observations and basin shapes."
+  },
+  {
+    "id": "hess-araya-seasonal-chile-calibration-metrics",
+    "title": "Towards robust seasonal streamflow forecasts in mountainous catchments: impact of calibration metric selection in hydrological modeling",
+    "authors": "Diego Araya, Pablo A. Mendoza, Eduardo Muñoz-Castro, James McPhee",
+    "year": 2023,
+    "citations": 29,
+    "dataset": "Hydrologic forcings, catchment data, and calibrated parameter sets for 22 Chilean basins",
+    "datasetUrl": "https://doi.org/10.5281/zenodo.7853556",
+    "paperUrl": "https://doi.org/10.5194/hess-27-4385-2023",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "CSV",
+      "TXT"
+    ],
+    "properties": [
+      "repository-data",
+      "replication-data",
+      "time-series-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "time series forecasting",
+      "probabilistic time series forecasting"
+    ],
+    "bestFor": "Studying how hydrological calibration objectives affect ensemble streamflow forecasts.",
+    "note": "The paper links the Zenodo deposit containing the forcings, basin hypsometry, calibrated parameters, and catchment attributes. It provides data for generating hindcasts rather than a bundle of finished forecast distributions."
+  },
+  {
+    "id": "hess-moulds-uk-seasonal-flood-forecasts",
+    "title": "Skilful probabilistic predictions of UK flood risk months ahead using a large-sample machine learning model trained on multimodel ensemble climate forecasts",
+    "authors": "Simon Moulds, Louise Slater, Louise Arnal, Andrew W. Wood",
+    "year": 2025,
+    "citations": 11,
+    "dataset": "Processed inputs for UK catchment streamflow forecasts from seasonal climate ensembles",
+    "datasetUrl": "https://doi.org/10.5281/zenodo.15026344",
+    "paperUrl": "https://doi.org/10.5194/hess-29-2393-2025",
+    "access": "open",
+    "formats": [
+      "tar.gz archive"
+    ],
+    "properties": [
+      "repository-data",
+      "replication-data",
+      "time-series-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "time series forecasting",
+      "probabilistic time series forecasting",
+      "quantile regression"
+    ],
+    "bestFor": "Comparing site-specific and pooled quantile forecasts of monthly maximum streamflow.",
+    "note": "The paper links the Zenodo workflow archive. The deposit includes processed inputs under results/preprocessing; upstream inputs that the authors cannot redistribute are excluded. The archive is approximately 21 GB."
+  },
+  {
+    "id": "hess-matthews-efas-postprocessed-reforecasts",
+    "title": "Evaluating the impact of post-processing medium-range ensemble streamflow forecasts from the European Flood Awareness System",
+    "authors": "Matthews et al.",
+    "year": 2022,
+    "citations": 29,
+    "dataset": "European Flood Awareness System post-processed streamflow reforecasts and verification data",
+    "datasetUrl": "https://doi.org/10.17864/1947.333",
+    "paperUrl": "https://doi.org/10.5194/hess-26-2939-2022",
+    "access": "open",
+    "formats": [
+      "ZIP"
+    ],
+    "properties": [
+      "repository-data",
+      "replication-data",
+      "time-series-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "time series forecasting",
+      "probabilistic time series forecasting"
+    ],
+    "bestFor": "Assessing how forecast post-processing changes calibration and skill for multiple lead times.",
+    "note": "The University of Reading archive provides the twice-weekly, 2017-2018 post-processed reforecasts and associated evaluation data. The anonymous data.zip download returned HTTP 200 and is separate from scripts.zip."
+  },
+  {
+    "id": "arxiv-su-regularized-ensemble-macro-forecasts",
+    "title": "Regularized Ensemble Forecasting for Learning Weights from Historical and Current Forecasts",
+    "authors": "Han Su, Xiaojia Guo, Xiaoke Zhang",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Philadelphia Fed individual forecasts and real-time macroeconomic data vintages",
+    "datasetUrl": "https://github.com/hansu-gw/regularized-ensemble-forecasting/tree/f549601c06daec983143473a7396d0e631991c38/SPF/Data/raw_data",
+    "paperUrl": "https://arxiv.org/abs/2602.11379",
+    "access": "open",
+    "formats": [
+      "XLSX"
+    ],
+    "properties": [
+      "repository-data",
+      "replication-data",
+      "time-series-data",
+      "preprint",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "time series forecasting",
+      "forecast combination"
+    ],
+    "bestFor": "Learning regularized combination weights for macroeconomic point forecasts in rolling evaluation.",
+    "note": "Section 5.3 specifies CPI, national output, and unemployment. The author repository contains the individual-forecast and vintage workbooks for those series. This link covers the SPF study, not the separate retail exercise."
+  },
+  {
+    "id": "ome-thompson-global-combinations-ecb",
+    "title": "Flexible global forecast combinations",
+    "authors": "Ryan Thompson, Yilin Qian, Andrey L. Vasnev",
+    "year": 2024,
+    "citations": 7,
+    "dataset": "ECB Survey of Professional Forecasters individual euro-area forecasts",
+    "datasetUrl": "https://www.ecb.europa.eu/stats/ecb_surveys/survey_of_professional_forecasters/html/all_data.en.html",
+    "paperUrl": "https://doi.org/10.1016/j.omega.2024.103073",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "CSV"
+    ],
+    "properties": [
+      "existing-dataset",
+      "time-series-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "time series forecasting",
+      "forecast combination"
+    ],
+    "bestFor": "Estimating shared combination weights across forecasts of growth, inflation, and unemployment.",
+    "note": "Section 5.1 identifies the ECB survey data and explains how to filter forecasters. The ECB offers the raw survey archive, not the paper's filtered matrix. Realized GDP growth comes separately from Eurostat."
+  },
+  {
+    "id": "frbc-clark-predictive-value-spf-densities",
+    "title": "What is the Predictive Value of SPF Point and Density Forecasts?",
+    "authors": "Todd E. Clark, Gergely Ganics, Elmar Mertens",
+    "year": 2022,
+    "citations": 4,
+    "dataset": "Philadelphia Fed SPF density histograms and real-time macroeconomic vintages",
+    "datasetUrl": "https://github.com/elmarmertens/ClarkGanicsMertensSPFfancharts/tree/EntropicTiltingPaper2022/kensingtonDataUSSPF",
+    "paperUrl": "https://doi.org/10.26509/frbc-wp-202237",
+    "access": "open",
+    "formats": [
+      "XLSX"
+    ],
+    "properties": [
+      "repository-data",
+      "replication-data",
+      "time-series-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "time series forecasting",
+      "probabilistic time series forecasting"
+    ],
+    "bestFor": "Evaluating how incorporating survey probability bins changes macroeconomic predictive distributions.",
+    "note": "The companion-paper branch contains prob.xlsx and the real GDP and GDP price index vintage workbooks ROUTPUTQvQd.xlsx and PQvQd.xlsx. The data are inputs, not the full set of saved fitted fan charts."
+  },
+  {
+    "id": "gdj-lerch-ciens-weather-ensembles",
+    "title": "Operational Convection-Permitting COSMO/ICON Ensemble Predictions at Observation Sites (CIENS)",
+    "authors": "Lerch et al.",
+    "year": 2026,
+    "citations": 1,
+    "dataset": "CIENS 00 UTC operational weather ensemble forecasts and matched station measurements",
+    "datasetUrl": "https://doi.org/10.35097/zzfEJPxDILXwSNPH",
+    "paperUrl": "https://doi.org/10.1002/gdj3.70051",
+    "access": "open",
+    "formats": [
+      "NetCDF"
+    ],
+    "properties": [
+      "repository-data",
+      "new-dataset",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "time series forecasting",
+      "probabilistic time series forecasting"
+    ],
+    "bestFor": "Training and checking statistical post-processing of short-range weather forecast ensembles.",
+    "note": "This is the 00 UTC standard-variable part of the four-part CIENS release. The data paper documents daily ensemble files and yearly observation files for wind, temperature, and precipitation at 170 stations. Related releases are indexed at 10.35097/EOvvQEsgILoXpYTK."
+  },
+  {
+    "id": "ecography-medina-romero-detection-heterogeneity",
+    "title": "Effect of detection heterogeneity in occupancy-detection models: an experimental test of time-to-first-detection methods",
+    "authors": "Medina-Romero et al.",
+    "year": 2019,
+    "citations": 10,
+    "dataset": "Known placement counts and observer times to first detection in a controlled occupancy experiment",
+    "datasetUrl": "https://doi.org/10.5061/dryad.jq46143",
+    "paperUrl": "https://doi.org/10.1111/ecog.04321",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "repository-data",
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "bayesian inference",
+      "measurement error models"
+    ],
+    "bestFor": "Checking occupancy estimates against known presence when the chance of detection varies across observers and sites.",
+    "note": "Dryad lists hide_seek_scat.csv with 319 trees, known placement counts, observed detection times, and indicators of no detection within 10 minutes. Counts reflect controlled placements rather than naturally observed occupancy."
+  },
+  {
+    "id": "jae-thornton-ai-community-occupancy",
+    "title": "Identification of camera trap images by artificial intelligence and human experts produces similar multi-species occupancy models",
+    "authors": "Daniel Thornton, Dan Morris, Travis King, Lucy Perera-Romero, Alissa Anderson, Rony Garcia-Anleu, Scott Fitkin, Carly Vynne",
+    "year": 2026,
+    "citations": 5,
+    "dataset": "De-identified Washington camera-trap detections, deployments, and model covariates",
+    "datasetUrl": "https://doi.org/10.5281/zenodo.19560799",
+    "paperUrl": "https://doi.org/10.1111/1365-2664.70370",
+    "access": "open",
+    "formats": [
+      "CSV",
+      "ZIP"
+    ],
+    "properties": [
+      "replication-data",
+      "multilevel-data",
+      "zenodo",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "bayesian hierarchical models",
+      "bayesian inference",
+      "multilevel modeling"
+    ],
+    "bestFor": "Comparing Bayesian multispecies occupancy and detection estimates obtained from expert and automated camera-image labels.",
+    "note": "The paper cites the Zenodo concept DOI 10.5281/zenodo.19073127. Version 1.0.1 supplies Washington expert and AI detection tables with camera deployment and covariate tables. The camera-operation latitude and longitude fields are zero placeholders. Other study areas and raw images are outside this verification."
+  },
+  {
+    "id": "peerj-korhonen-gllvm2-ordination",
+    "title": "gllvm 2.0: fast fitting of advanced ordination methods and joint species distribution models",
+    "authors": "Pekka Korhonen, Francis K. C. Hui, Jenni Niku, Sara Taskinen, Bert van der Veen",
+    "year": 2025,
+    "citations": 7,
+    "dataset": "gllvm V2.0.4 beetle counts, covariates and traits, and kelp-forest cover and predictors",
+    "datasetUrl": "https://doi.org/10.5281/zenodo.15720641",
+    "paperUrl": "https://doi.org/10.7717/peerj.20338",
+    "access": "open",
+    "formats": [
+      "RData",
+      "ZIP"
+    ],
+    "properties": [
+      "package-data",
+      "count-data",
+      "multivariate-data",
+      "worked-examples",
+      "zenodo",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "latent variable models",
+      "dimension reduction",
+      "high-dimensional statistics"
+    ],
+    "bestFor": "Model-based constrained and concurrent ordination of overdispersed species counts, and latent-factor modeling of community cover data.",
+    "note": "Worked Examples identifies the release and both package objects. The data files beetle.RData and kelpforest.RData can be retrieved separately from the same V2.0.4 tag."
+  },
+  {
+    "id": "oecologia-gibb-ant-trait-environment",
+    "title": "Does morphology predict trophic position and habitat use of ant species and assemblages?",
+    "authors": "H. Gibb, J. Stoklosa, D. I. Warton, A. M. Brown, N. R. Andrew, S. A. Cunningham",
+    "year": 2015,
+    "citations": 96,
+    "dataset": "mvabund antTraits: ant occurrence counts, habitat covariates, and species traits",
+    "datasetUrl": "https://raw.githubusercontent.com/cran/mvabund/master/data/antTraits.RData",
+    "paperUrl": "https://doi.org/10.1007/s00442-014-3101-9",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "count-data",
+      "multivariate-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "variable selection",
+      "high-dimensional statistics"
+    ],
+    "bestFor": "Selecting trait-by-environment interactions in fourth-corner models of ant assemblage counts.",
+    "note": "The package manual explicitly attributes antTraits to this paper. The package data support the 30-site assemblage analysis, not the paper's full isotope or phylogenetic analyses."
+  },
+  {
+    "id": "mee-wang-mvabund-copepod-counts",
+    "title": "mvabund– an R package for model-based analysis of multivariate abundance data",
+    "authors": "Yi Wang, Ulrike Naumann, Stephen T. Wright, David I. Warton",
+    "year": 2012,
+    "citations": 1424,
+    "dataset": "mvabund Tasmania: copepod counts, disturbance treatment, and sampling block",
+    "datasetUrl": "https://raw.githubusercontent.com/cran/mvabund/master/data/Tasmania.RData",
+    "paperUrl": "https://doi.org/10.1111/j.2041-210X.2012.00190.x",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "count-data",
+      "multivariate-data",
+      "experimental-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "resampling methods",
+      "multiple testing"
+    ],
+    "bestFor": "Testing treatment effects in correlated species counts with row-wise resampling and familywise error control.",
+    "note": "The paper's worked example uses the 16-sample, 12-copepod subset of Tasmania; the package object also contains other taxa. No randomized assignment claim is needed for this record."
+  },
+  {
+    "id": "jss-fiske-chandler-unmarked-mallard",
+    "title": "unmarked: An R Package for Fitting Hierarchical Models of Wildlife Occurrence and Abundance",
+    "authors": "Ian Fiske, Richard Chandler",
+    "year": 2011,
+    "citations": 2039,
+    "dataset": "unmarked mallard: repeated counts and site covariates",
+    "datasetUrl": "https://raw.githubusercontent.com/cran/unmarked/master/data/mallard.RData",
+    "paperUrl": "https://doi.org/10.18637/jss.v043.i10",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "count-data",
+      "worked-examples",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "latent variable models",
+      "multilevel modeling",
+      "measurement error models"
+    ],
+    "bestFor": "Estimating latent abundance from repeated counts with imperfect detection and site-level covariates.",
+    "note": "The worked example names mallard.y and mallard.site for 239 sites and three visits. Those objects are present in the downloadable CRAN-mirror data file. Only the mallard example was verified."
+  },
+  {
+    "id": "mee-kellner-unmarked-flycatcher-counts",
+    "title": "The unmarked R package: Twelve years of advances in occurrence and abundance modelling in ecology",
+    "authors": "Kenneth F. Kellner, Adam D. Smith, J. Andrew Royle, Marc Kéry, Jerrold L. Belant, Richard B. Chandler",
+    "year": 2023,
+    "citations": 187,
+    "dataset": "Acadian Flycatcher point counts with time and distance bins",
+    "datasetUrl": "https://doi.org/10.5281/zenodo.7795896",
+    "paperUrl": "https://doi.org/10.1111/2041-210X.14123",
+    "access": "open",
+    "formats": [
+      "CSV",
+      "ZIP"
+    ],
+    "properties": [
+      "replication-data",
+      "count-data",
+      "longitudinal-data",
+      "zenodo",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "measurement error models",
+      "latent variable models",
+      "multilevel modeling",
+      "longitudinal data analysis",
+      "power analysis"
+    ],
+    "bestFor": "Estimating abundance trends with a joint removal-distance detection model, repeated point surveys, and point-level random intercepts.",
+    "note": "The open CSV contains 6,450 point-year-distance-time bin rows. The paper's complete-effort subset is 4,950 rows across 15 years; its separate power example uses simulated counts. Distinct data from the 2011 mallard package paper."
+  },
+  {
+    "id": "ecology-efford-relative-density-scr",
+    "title": "Spatially explicit capture–recapture models for relative density",
+    "authors": "Murray G. Efford",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Brushtail possum multi-session capture histories and trap layout",
+    "datasetUrl": "https://zenodo.org/records/17402993",
+    "paperUrl": "https://doi.org/10.1002/ecy.70455",
+    "access": "open",
+    "formats": [
+      "TXT"
+    ],
+    "properties": [
+      "replication-data",
+      "spatial-data",
+      "longitudinal-data",
+      "zenodo",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "spatial statistics",
+      "longitudinal data analysis"
+    ],
+    "bestFor": "Comparing conditional and full-likelihood spatial capture-recapture estimates of relative density across repeated sessions.",
+    "note": "The paper links this data and code deposit. The checked possum inputs for Appendix S3 are chJune9605capt.txt and chJune9605trap.txt. Verification did not cover the other study case."
   }
 ]
