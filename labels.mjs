@@ -707,6 +707,7 @@ export const LABEL_REGISTRY = [
     definition: "Datasets, software examples, and replication packages for factor analysis, structural equation models, latent growth or process models, and related measurement models with unobserved constructs.",
     includeWhen: [
       "factor analysis, structural equation modeling, latent growth or process modeling, measurement models, or latent-variable network models are central",
+      "site occupancy is a latent state modeled separately from the detection process",
       "the resource provides observed indicators, covariance structures, simulations, package data, code, or replication material for estimating latent-variable models"
     ],
     avoidWhen: [
@@ -715,6 +716,21 @@ export const LABEL_REGISTRY = [
       "item response theory is the sole modeling purpose and no broader factor, structural-equation, or latent-process analysis is supported"
     ],
     evidenceTerms: ["latent variable model", "latent variable models", "factor analysis", "confirmatory factor analysis", "structural equation model", "structural equation modeling", "structural equation modelling", "measurement model", "latent growth model", "latent process", "latent network", "lavaan", "openmx", "psychonetrics", "blavaan"]
+  },
+  {
+    name: "occupancy models",
+    level: "low",
+    parents: ["latent variable models"],
+    definition: "Datasets for estimating latent presence or absence at a site separately from its imperfect observation or detection process.",
+    includeWhen: [
+      "single-season, dynamic, or multispecies occupancy is estimated separately from detection",
+      "the resource provides repeat-survey or repeat-observer histories, relevant covariates, or benchmark data for an occupancy observation process"
+    ],
+    avoidWhen: [
+      "the analysis models abundance, encounter rates, or individual capture histories without a separate latent presence or absence state",
+      "presence is taken as directly observed, or occupancy refers to building use without a separate detection process"
+    ],
+    evidenceTerms: ["occupancy model", "occupancy-detection", "site occupancy", "multispecies occupancy"]
   },
   {
     name: "survival models",
@@ -1317,26 +1333,7 @@ export const LABEL_REGISTRY = [
   }
 ];
 
-export const LABEL_CANDIDATES = [
-  {
-    name: "occupancy models",
-    status: "candidate",
-    proposedLevel: "mid",
-    proposedParents: [],
-    definition: "Datasets for estimating a latent presence or absence state separately from its imperfect observation or detection process.",
-    evidenceTerms: ["occupancy model", "occupancy-detection", "site occupancy", "multispecies occupancy"],
-    currentEvidence: [
-      { paperId: "mee-spoccupancy-spatial-occupancy" },
-      { paperId: "zenodo-21676368-evaluating-multi-season-occupancy-models-with-autocorrelation-fitted-to-heteroge" },
-      { paperId: "ecography-medina-romero-detection-heterogeneity" },
-      { paperId: "jae-thornton-ai-community-occupancy" }
-    ],
-    admissionConditions: [
-      "Verify a likelihood-based repeated-survey example with accessible presence or detection histories to establish a reusable search scope beyond Bayesian hierarchical applications.",
-      "Review the distinction from latent variable models and measurement error models. Do not treat abundance-only, capture-recapture-only, or building occupancy papers as evidence."
-    ]
-  }
-];
+export const LABEL_CANDIDATES = [];
 
 export const LABEL_RULES = {
   minLabelsPerPaper: 3,

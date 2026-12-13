@@ -106,6 +106,7 @@ Good label level:
 - `mixture models`
 - `clustering`
 - `latent variable models`
+- `occupancy models`
 - `network meta-analysis`
 - `diagnostic meta-analysis`
 - `publication bias`
@@ -176,6 +177,8 @@ Mid-level topic families without a current high-level parent:
   - `joint models` (also under `survival models`)
 - `multilevel modeling`
   - `bayesian hierarchical models`
+- `latent variable models`
+  - `occupancy models`
 - `item response theory`
   - `computerized adaptive testing`
 - `test equating`

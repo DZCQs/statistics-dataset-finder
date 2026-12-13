@@ -41628,7 +41628,9 @@
       "time series analysis",
       "spatial statistics",
       "multilevel modeling",
-      "missing data"
+      "missing data",
+      "latent variable models",
+      "occupancy models"
     ],
     "bestFor": "time series analysis, spatial statistics examples with an explicitly accessible dataset or replication archive.",
     "note": "Auto-discovered from zenodo. Metadata indicates an accessible dataset or replication resource; curator review remains marked until later cleanup."
@@ -60720,21 +60722,20 @@
       "package-data",
       "code",
       "simulation-data",
-      "longitudinal-data",
       "worked-examples",
       "auto-discovered",
       "needs-review"
     ],
     "topics": [
       "spatial statistics",
-      "spatio-temporal models",
       "bayesian inference",
       "bayesian hierarchical models",
       "multilevel modeling",
-      "longitudinal data analysis"
+      "latent variable models",
+      "occupancy models"
     ],
-    "bestFor": "Evaluating Bayesian spatial and multi-season occupancy models with imperfect detection, multiple species, integrated datasets, and real bird surveys.",
-    "note": "Verified from the Methods in Ecology and Evolution paper, arXiv preprint, and official public repository; the package includes hbef2015 detections, hbefElev covariates, vignettes, simulations, and multi-season spatial examples."
+    "bestFor": "Evaluating Bayesian single-season spatial and integrated occupancy models with imperfect detection and multiple species.",
+    "note": "The paper and public repository supply hbef2015 detections, hbefElev covariates, and simulation examples. The 2022 paper focuses on spatial and integrated models; the current package documentation also covers later multi-season models."
   },
   {
     "id": "jss-catr-response-patterns-cat",
@@ -96785,12 +96786,13 @@
       "replication-data",
       "code",
       "auto-discovered",
-      "needs-review",
-      "needs-label-review"
+      "needs-review"
     ],
     "topics": [
       "bayesian inference",
-      "measurement error models"
+      "measurement error models",
+      "latent variable models",
+      "occupancy models"
     ],
     "bestFor": "Checking occupancy estimates against known presence when the chance of detection varies across observers and sites.",
     "note": "Dryad lists hide_seek_scat.csv with 319 trees, known placement counts, observed detection times, and indicators of no detection within 10 minutes. Counts reflect controlled placements rather than naturally observed occupancy."
@@ -96820,7 +96822,9 @@
     "topics": [
       "bayesian hierarchical models",
       "bayesian inference",
-      "multilevel modeling"
+      "multilevel modeling",
+      "latent variable models",
+      "occupancy models"
     ],
     "bestFor": "Comparing Bayesian multispecies occupancy and detection estimates obtained from expert and automated camera-image labels.",
     "note": "The paper cites the Zenodo concept DOI 10.5281/zenodo.19073127. Version 1.0.1 supplies Washington expert and AI detection tables with camera deployment and covariate tables. The camera-operation latitude and longitude fields are zero placeholders. Other study areas and raw images are outside this verification."
@@ -97004,5 +97008,386 @@
     ],
     "bestFor": "Comparing conditional and full-likelihood spatial capture-recapture estimates of relative density across repeated sessions.",
     "note": "The paper links this data and code deposit. The checked possum inputs for Appendix S3 are chJune9605capt.txt and chJune9605trap.txt. Verification did not cover the other study case."
+  },
+  {
+    "id": "pa-arel-bundock-pelc-imputation-regression",
+    "title": "When Can Multiple Imputation Improve Regression Estimates?",
+    "authors": "Vincent Arel-Bundock, Krzysztof J. Pelc",
+    "year": 2018,
+    "citations": 34,
+    "dataset": "Trade-policy regression inputs with pre-imputation and multiply imputed tariff observations",
+    "datasetUrl": "https://doi.org/10.7910/DVN/S9G9XS",
+    "paperUrl": "https://doi.org/10.1017/pan.2017.43",
+    "access": "open",
+    "formats": [
+      "Stata data"
+    ],
+    "properties": [
+      "repository-data",
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "missing data",
+      "multiple imputation"
+    ],
+    "bestFor": "Comparing regression estimates with complete cases, imputed outcomes, and imputed covariates.",
+    "note": "The article links Harvard Dataverse. Its replication script reads P2011 WP Imp Data.dta and uses imp == 0 for the pre-imputation data. The original-format Stata file is about 2 GB."
+  },
+  {
+    "id": "pa-li-callback-nonignorable-nonresponse",
+    "title": "Correcting Nonignorable Nonresponse Bias in Turnout Estimation Using Callback Data",
+    "authors": "Xinyu Li, Naiwen Ying, Kendrick Qijun Li, Xu Shi, Wang Miao",
+    "year": 2026,
+    "citations": 1,
+    "dataset": "ANES 2020 Non-Response Follow-Up data and turnout validation tables",
+    "datasetUrl": "https://doi.org/10.7910/DVN/TNABTF",
+    "paperUrl": "https://doi.org/10.1017/pan.2026.10035",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "CSV",
+      "XLSX"
+    ],
+    "properties": [
+      "repository-data",
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "nonresponse adjustment",
+      "nonignorable missing data",
+      "survey methodology",
+      "missing data"
+    ],
+    "bestFor": "Estimating and checking nonresponse adjustments that use the number of contact attempts.",
+    "note": "The paper cites the 2020 ANES follow-up study. The replication ZIP includes the named ANES CSV, separate tabulations, and analysis scripts."
+  },
+  {
+    "id": "jss-lall-robinson-midas-imputation",
+    "title": "Efficient Multiple Imputation for Diverse Data in Python and R: MIDASpy and rMIDAS",
+    "authors": "Ranjit Lall, Thomas Robinson",
+    "year": 2023,
+    "citations": 16,
+    "dataset": "Formatted 2018 Cooperative Congressional Election Study data for the MIDAS worked example",
+    "datasetUrl": "https://github.com/MIDASverse/rMIDAS/blob/f11dc0b3e20bad39a67f79e8f365f03a02ae5a67/examples/cces_jss_format.csv",
+    "paperUrl": "https://doi.org/10.18637/jss.v107.i09",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "package-data",
+      "existing-dataset",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "missing data",
+      "multiple imputation"
+    ],
+    "bestFor": "Comparing multiple-imputation settings for mixed-type survey variables and pooling downstream estimates.",
+    "note": "Section 4 reads cces_jss_format.csv. The versioned rMIDAS repository provides that file with the documented example variables; it is a prepared input, not the set of completed imputations."
+  },
+  {
+    "id": "brm-grund-mdmb-daily-stress",
+    "title": "Multiple imputation of missing data in multilevel models with the R package mdmb: a flexible sequential modeling approach",
+    "authors": "Simon Grund, Oliver Lüdtke, Alexander Robitzsch",
+    "year": 2021,
+    "citations": 45,
+    "dataset": "MIDUS 2 Daily Stress Project public-use diary data",
+    "datasetUrl": "https://doi.org/10.3886/ICPSR26841.v2",
+    "paperUrl": "https://doi.org/10.3758/s13428-020-01530-0",
+    "access": "open-link",
+    "formats": [
+      "Stata data",
+      "SPSS",
+      "SAS"
+    ],
+    "properties": [
+      "existing-dataset",
+      "longitudinal-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "missing data",
+      "multiple imputation",
+      "multilevel modeling",
+      "longitudinal data analysis"
+    ],
+    "bestFor": "Imputing repeated covariates while preserving random slopes and cross-level interactions.",
+    "note": "The paper cites the MIDUS 2 diary study. The authors' OSF format_data.R selects seven variables from da26841.0001 in the public-use ICPSR release, then recodes and centers them. The link provides original inputs, not the centered extract."
+  },
+  {
+    "id": "brm-grund-adjusted-group-means-imputation",
+    "title": "Multiple imputation of multilevel data with single-level models: A fully conditional specification approach using adjusted group means",
+    "authors": "Simon Grund, Oliver Lüdtke, Alexander Robitzsch",
+    "year": 2026,
+    "citations": 1,
+    "dataset": "Simulated clustered worked-example table for adjusted-group-mean imputation",
+    "datasetUrl": "https://osf.io/download/78auj/",
+    "paperUrl": "https://doi.org/10.3758/s13428-025-02915-9",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "repository-data",
+      "simulation-data",
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "missing data",
+      "multiple imputation",
+      "multilevel modeling"
+    ],
+    "bestFor": "Comparing imputation based on adjusted group means with fully multilevel imputation.",
+    "note": "The paper's Open Practices Statement points to OSF project mpfzu. The linked example_data.csv represents 250 simulated groups of 10 observations with missing values in two variables. The same folder contains example_analysis.R."
+  },
+  {
+    "id": "jasa-dai-heng-smc-covtype",
+    "title": "An Invitation to Sequential Monte Carlo Samplers",
+    "authors": "Chenguang Dai, Jeremy Heng, Pierre E. Jacob, Nick Whiteley",
+    "year": 2022,
+    "citations": 53,
+    "dataset": "LIBSVM scaled binary forest-cover-type table used in the Bayesian logistic-regression example",
+    "datasetUrl": "https://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/binary/covtype.libsvm.binary.scale.bz2",
+    "paperUrl": "https://doi.org/10.1080/01621459.2022.2087659",
+    "access": "open",
+    "formats": [
+      "LIBSVM"
+    ],
+    "properties": [
+      "existing-dataset",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "bayesian inference"
+    ],
+    "bestFor": "Using sequential Monte Carlo to compare posterior updating paths as observations accumulate.",
+    "note": "Section 5.1 cites the binary forest-cover preprocessing. The authors' covtype_process.R names this exact LIBSVM file. The link serves this example only, not other tutorial examples or saved posterior draws."
+  },
+  {
+    "id": "aoas-mccartan-imai-redistricting-smc",
+    "title": "Sequential Monte Carlo for Sampling Balanced and Compact Redistricting Plans",
+    "authors": "Cory McCartan, Kosuke Imai",
+    "year": 2023,
+    "citations": 32,
+    "dataset": "Pennsylvania map inputs, Florida precinct clusters, and enumerated reference maps",
+    "datasetUrl": "https://doi.org/10.7910/DVN/O38OCG",
+    "paperUrl": "https://doi.org/10.1214/23-AOAS1763",
+    "access": "open",
+    "formats": [
+      "RDS",
+      "ZIP",
+      "DAT"
+    ],
+    "properties": [
+      "repository-data",
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "spatial statistics"
+    ],
+    "bestFor": "Studying probability sampling over spatial partitions with contiguity and population-balance constraints.",
+    "note": "The article's replication deposit lists unrestricted pa_map.rds, fl50_cluster.rds, fl50_enum4.dat, and enum_6x6_6.txt.zip. The associated scripts cover the state examples and the enumerated grid comparison."
+  },
+  {
+    "id": "jcgs-qian-correlated-abc-growth",
+    "title": "A New Sampling Method via Approximate Bayesian Computation with Correlated Random Numbers",
+    "authors": "Hang Qian",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Repeated growth measurements and saved numerical comparison tables for correlated ABC sampling",
+    "datasetUrl": "https://doi.org/10.6084/m9.figshare.33008467.v2",
+    "paperUrl": "https://doi.org/10.1080/10618600.2026.2705296",
+    "access": "open",
+    "formats": [
+      "XLSX",
+      "XLS"
+    ],
+    "properties": [
+      "repository-data",
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "approximate Bayesian computation",
+      "simulation-based inference",
+      "bayesian inference",
+      "longitudinal data analysis",
+      "multilevel modeling"
+    ],
+    "bestFor": "Using repeated growth measurements to evaluate likelihood-free sampling for random-effects models.",
+    "note": "The journal supplement lists RatGrowth.xlsx, analysis scripts, and numerical comparison workbooks. The input workbook contains repeated day measurements; the results workbooks do not supply full posterior chains."
+  },
+  {
+    "id": "jss-carrigan-winbugs-longitudinal-imputation",
+    "title": "Compensating for Missing Data from Longitudinal Studies Using WinBUGS",
+    "authors": "Gretchen Carrigan, Adrian G. Barnett, Annette J. Dobson, Gita Mishra",
+    "year": 2007,
+    "citations": 21,
+    "dataset": "Repeated interview measurements for the WinBUGS and SAS imputation example",
+    "datasetUrl": "https://www.jstatsoft.org/article/download/v019i07/1593",
+    "paperUrl": "https://doi.org/10.18637/jss.v019.i07",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "repository-data",
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "missing data",
+      "multiple imputation",
+      "longitudinal data analysis",
+      "multilevel modeling",
+      "bayesian inference"
+    ],
+    "bestFor": "Comparing longitudinal and complete-case analysis when repeated covariates are missing.",
+    "note": "The JSS example-data link returns CSV containing the repeated carer interviews. The accompanying SAS example reads these variables. This file is not the larger Australian women's health survey used elsewhere in the paper."
+  },
+  {
+    "id": "neurips-yao-domke-discriminative-calibration",
+    "title": "Discriminative Calibration: Check Bayesian Computation from Simulations and Flexible Classifier",
+    "authors": "Yuling Yao, Justin Domke",
+    "year": 2023,
+    "citations": 13,
+    "dataset": "Subsampled simulation inputs for the galaxy-model posterior calibration example",
+    "datasetUrl": "https://github.com/yao-yl/DiscCalibration/tree/d8f9df8c60c1e10340bd00734c6499a31bbcd773/data",
+    "paperUrl": "https://proceedings.nips.cc/paper_files/paper/2023/hash/7103cd82de95a7b30983fcf74ba499ac-Abstract-Conference.html",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "NPZ"
+    ],
+    "properties": [
+      "repository-data",
+      "simulation-data",
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "bayesian inference",
+      "simulation-based inference"
+    ],
+    "bestFor": "Evaluating classifier-based calibration diagnostics against an approximate posterior in a simulator-based example.",
+    "note": "Section 5 calibrates normalizing-flow posteriors fit to simulated galaxy clustering summaries. The authors' loader identifies galaxy.npz.zip as a subsampled release; it contains calibration inputs rather than raw observations."
+  },
+  {
+    "id": "ecology-mackenzie-maryland-anuran-occupancy",
+    "title": "Estimating site occupancy rates when detection probabilities are less than one",
+    "authors": "Darryl I. MacKenzie, James D. Nichols, Gideon B. Lachman, Sam Droege, J. Andrew Royle, Catherine A. Langtimm",
+    "year": 2002,
+    "citations": 3796,
+    "dataset": "FrogwatchUSA American toad and spring peeper detection histories and covariates",
+    "datasetUrl": "https://esapubs.org/archive/ecol/E083/041/suppl-1.htm",
+    "paperUrl": "https://doi.org/10.1890/0012-9658%282002%29083%5B2248%3AESORWD%5D2.0.CO%3B2",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "TXT"
+    ],
+    "properties": [
+      "replication-data",
+      "supplementary-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "occupancy models",
+      "latent variable models",
+      "multilevel modeling"
+    ],
+    "bestFor": "Estimating single-season occupancy and detection separately by maximum likelihood from repeated site visits.",
+    "note": "The paper's field-study section points to ESA supplement E083-041-S1. Its data-only ZIP contains AmToad.txt and SpPeep.txt plus pond and temperature covariates. The toad file has 29 histories and 10 sites with a detection, matching Table 1's field example."
+  },
+  {
+    "id": "ecology-kendall-staggered-arrival-occupancy",
+    "title": "Relaxing the closure assumption in occupancy models: staggered arrival and departure times",
+    "authors": "William L. Kendall, James E. Hines, James D. Nichols, Evan H. Campbell Grant",
+    "year": 2013,
+    "citations": 69,
+    "dataset": "Four-visit Maryland wetland amphibian detection histories, including green frog",
+    "datasetUrl": "https://esapubs.org/archive/ecol/E094/053/suppl-1.php",
+    "paperUrl": "https://doi.org/10.1890/12-1720.1",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "supplementary-data",
+      "longitudinal-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "occupancy models",
+      "latent variable models",
+      "longitudinal data analysis"
+    ],
+    "bestFor": "Comparing closed and open single-season occupancy likelihoods when animals can arrive or depart between visits.",
+    "note": "ESA's data_examples.zip contains three field data CSVs. The checked green frog table, RCLA2005.csv, has 33 sites and four visit columns. The paper compares maximum-likelihood models in PRESENCE."
+  },
+  {
+    "id": "mee-fidino-chicago-dynamic-cooccurrence",
+    "title": "A multistate dynamic occupancy model to estimate local colonization-extinction rates and patterns of co-occurrence between two or more interacting species",
+    "authors": "Mason Fidino, Juniper L. Simonis, Seth B. Magle",
+    "year": 2019,
+    "citations": 53,
+    "dataset": "Chicago coyote, opossum and raccoon camera detections and site covariates",
+    "datasetUrl": "https://github.com/mfidino/dcom/tree/master/data",
+    "paperUrl": "https://doi.org/10.1111/2041-210X.13117",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "longitudinal-data",
+      "multivariate-data",
+      "github",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "occupancy models",
+      "bayesian inference",
+      "latent variable models",
+      "longitudinal data analysis"
+    ],
+    "bestFor": "Estimating joint species occupancy and between-season state transitions while allowing imperfect detection within each season.",
+    "note": "The article's Data Accessibility statement links this author repository. Verified the detection and covariate CSVs; the paper uses four weekly repeat surveys per season. This example uses Bayesian JAGS estimation."
   }
 ]
