@@ -97389,5 +97389,537 @@
     ],
     "bestFor": "Estimating joint species occupancy and between-season state transitions while allowing imperfect detection within each season.",
     "note": "The article's Data Accessibility statement links this author repository. Verified the detection and covariate CSVs; the paper uses four weekly repeat surveys per season. This example uses Bayesian JAGS estimation."
+  },
+  {
+    "id": "restat-gimenes-timber-quantile-auctions",
+    "title": "Econometrics of Ascending Auctions by Quantile Regression",
+    "authors": "Nathalie Gimenes",
+    "year": 2017,
+    "citations": 8,
+    "dataset": "U.S. Forest Service ascending timber-auction analysis table",
+    "datasetUrl": "https://doi.org/10.7910/DVN/MCAVFP",
+    "paperUrl": "https://doi.org/10.1162/REST_a_00658",
+    "access": "open",
+    "formats": [
+      "matlab data"
+    ],
+    "properties": [
+      "repository-data",
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "quantile regression",
+      "distributional regression"
+    ],
+    "bestFor": "Estimating conditional valuation distributions from winning bids and auction covariates.",
+    "note": "Harvard Dataverse links the deposit to the journal paper. The empirical script EA_CIboot.m loads the downloadable data.mat as its timber dataset. The deposit also has separate simulation scripts."
+  },
+  {
+    "id": "econometrica-angrist-census-wage-quantile",
+    "title": "Quantile Regression under Misspecification, with an Application to the U.S. Wage Structure",
+    "authors": "Joshua Angrist, Victor Chernozhukov, Iván Fernández-Val",
+    "year": 2006,
+    "citations": 285,
+    "dataset": "U.S. Census earnings regression extracts for 1980, 1990, and 2000",
+    "datasetUrl": "https://doi.org/10.7910/DVN/JNEOLQ",
+    "paperUrl": "https://doi.org/10.1111/j.1468-0262.2006.00671.x",
+    "access": "open",
+    "formats": [
+      "TSV",
+      "ZIP",
+      "Stata data"
+    ],
+    "properties": [
+      "repository-data",
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "quantile regression",
+      "robust statistics"
+    ],
+    "bestFor": "Estimating earnings quantile processes and using inference that allows misspecified conditional quantiles.",
+    "note": "The author README identifies the census extracts used for both empirical components. The public archive lists separate data and software downloads; a sampled census table has the documented wage, schooling, experience, and survey-weight fields."
+  },
+  {
+    "id": "jpe-chernozhukov-fernandez-val-luo-selection-wages",
+    "title": "Distribution Regression with Sample Selection and UK Wage Decomposition",
+    "authors": "Victor Chernozhukov, Iván Fernández-Val, Siyi Luo",
+    "year": 2025,
+    "citations": 7,
+    "dataset": "UK Data Service study 9355: prepared wage and selection inputs, 1978 to 2013",
+    "datasetUrl": "https://doi.org/10.5255/UKDA-SN-9355-1",
+    "paperUrl": "https://doi.org/10.1086/738148",
+    "access": "credentialed",
+    "formats": [
+      "Stata data"
+    ],
+    "properties": [
+      "repository-data",
+      "replication-data",
+      "existing-dataset",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "distributional regression",
+      "missing data",
+      "nonignorable missing data"
+    ],
+    "bestFor": "Estimating wage distributions when entry into the observed wage sample depends on latent outcomes.",
+    "note": "The article links a code-only Dataverse deposit. UK Data Service study 9355 separately documents drs_fesdata.dta and its construction. Access requires UK Data Service registration and acceptance of the End User Licence."
+  },
+  {
+    "id": "rac-miquelluti-quantile-lasso-crop-insurance",
+    "title": "An Application of Geographically Weighted Quantile Lasso to Weather Index Insurance Design",
+    "authors": "Daniel Lima Miquelluti, Vitor Augusto Ozaki, David José Miquelluti",
+    "year": 2022,
+    "citations": 4,
+    "dataset": "Daily precipitation and municipal soybean yields for a spatial quantile lasso example",
+    "datasetUrl": "https://doi.org/10.7910/DVN/UEZMJT",
+    "paperUrl": "https://doi.org/10.1590/1982-7849rac2022200387.en",
+    "access": "open",
+    "formats": [
+      "TSV",
+      "CSV"
+    ],
+    "properties": [
+      "repository-data",
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "quantile regression",
+      "spatial statistics",
+      "variable selection",
+      "high-dimensional statistics",
+      "resampling methods"
+    ],
+    "bestFor": "Fitting geographically weighted penalized quantile regressions and assessing risk estimates via a Bayesian bootstrap.",
+    "note": "The paper links Dataverse. Both precipitation_data.tab and soybean_yields_brazil.tab are downloadable; their headers identify weather station/date and municipality/year fields, respectively."
+  },
+  {
+    "id": "pa-keele-titiunik-geographic-boundaries",
+    "title": "Geographic Boundaries as Regression Discontinuities",
+    "authors": "Luke J. Keele, Rocío Titiunik",
+    "year": 2015,
+    "citations": 348,
+    "dataset": "Geographic boundary analysis inputs, housing outcomes, and matching files",
+    "datasetUrl": "https://doi.org/10.7910/DVN/26453",
+    "paperUrl": "https://doi.org/10.1093/pan/mpu014",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "Stata data",
+      "RData",
+      "DBF"
+    ],
+    "properties": [
+      "repository-data",
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "regression discontinuity designs",
+      "quasi-experimental designs",
+      "treatment effect estimation",
+      "causal inference",
+      "spatial statistics"
+    ],
+    "bestFor": "Studying treatment assignment along a geographic boundary, location-based matching, and local polynomial estimation.",
+    "note": "The paper links this Dataverse ZIP. The archive includes NJ_House_Final.dta, House_Buffer_Final.dta, boundary data, and separate estimation scripts for the housing example."
+  },
+  {
+    "id": "spasta-wadsworth-tawn-conditional-australia-extremes",
+    "title": "Higher-dimensional spatial extremes via single-site conditioning",
+    "authors": "Jennifer L. Wadsworth, Jonathan A. Tawn",
+    "year": 2022,
+    "citations": 48,
+    "dataset": "Australian summer temperatures and the Nino 3.4 index used in Section 6",
+    "datasetUrl": "https://ars.els-cdn.com/content/image/1-s2.0-S2211675322000471-mmc1.zip",
+    "paperUrl": "https://doi.org/10.1016/j.spasta.2022.100677",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "RData",
+      "TXT"
+    ],
+    "properties": [
+      "supplementary-data",
+      "spatial-data",
+      "repository-data",
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "extreme value analysis",
+      "spatial statistics"
+    ],
+    "bestFor": "Fitting conditional models for joint temperature extremes over many spatial locations.",
+    "note": "The publisher's Section 6 supplement downloads as a ZIP with AustraliaSummerTemperatures.Rdata, Nino34An.txt, and Section6-fullcode.r. It contains the study inputs rather than a live weather-data feed."
+  },
+  {
+    "id": "neurips-dombry-zaoui-crps-distributional-regression",
+    "title": "Distributional regression: CRPS-error bounds for model fitting, model selection and convex aggregation",
+    "authors": "Clément Dombry, Ahmed Zaoui",
+    "year": 2024,
+    "citations": 0,
+    "dataset": "Prepared Airfoil Self-Noise and QSAR Aquatic Toxicity inputs for CRPS estimation",
+    "datasetUrl": "https://github.com/ZaouiAmed/Neurips2024_DistributionalRegression/tree/3177fdae75a6746f004a14a9bf92b5aea2695c3f/DataSets",
+    "paperUrl": "https://doi.org/10.52202/079017-1027",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "repository-data",
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "distributional regression"
+    ],
+    "bestFor": "Comparing distributional regression fits selected or combined using the continuous ranked probability score.",
+    "note": "The proceedings identify both examples. The analysis script reads airfoil.Rda and qsar.Rda, and the versioned repository supplies both files as downloadable R objects."
+  },
+  {
+    "id": "arxiv-tedesco-finazzi-agentic-distributional-regression",
+    "title": "Agentic Distributional Regression: Conditional Density Estimation through Agent-Written Programs",
+    "authors": "Lorenzo Tedesco, Francesco Finazzi",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Prepared UCI tables and a multivariate conditional density simulation",
+    "datasetUrl": "https://github.com/tedescolor/ADR_replication/tree/419a72dd331e17c00b637292921f4f67abed336b",
+    "paperUrl": "https://arxiv.org/abs/2610.37611v3",
+    "access": "open",
+    "formats": [
+      "CSV",
+      "NPY"
+    ],
+    "properties": [
+      "simulation-data",
+      "repository-data",
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "distributional regression",
+      "density estimation"
+    ],
+    "bestFor": "Comparing conditional density estimates on known multivariate reference distributions and regression datasets.",
+    "note": "The paper links the replication repository. The checked concrete.csv and blobs_train.csv are prepared benchmark inputs; source files document upstream datasets and held-out simulation samples."
+  },
+  {
+    "id": "jmarketing-qian-koschmann-xie-copula-endogeneity",
+    "title": "A Practical Guide to Endogeneity Correction Using Copulas",
+    "authors": "Yi Qian, Anthony Koschmann, Hui Xie",
+    "year": 2026,
+    "citations": 9,
+    "dataset": "Perturbed weekly retail sales and prices for two copula endogeneity examples",
+    "datasetUrl": "https://copula-correction.github.io/Webpage/code%20and%20examples.html",
+    "paperUrl": "https://doi.org/10.1177/00222429251410844",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "repository-data",
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "copula models",
+      "causal inference"
+    ],
+    "bestFor": "Examining how copula corrections handle an endogenous price and its interaction with feature advertising.",
+    "note": "Both Example1.csv and Example2.csv download from the paper-linked site. The README states that the authors perturbed values to protect the source data, so outputs need not exactly reproduce the journal tables."
+  },
+  {
+    "id": "jasa-oesting-huser-patterns-spatiotemporal-extremes",
+    "title": "Patterns in Spatio-Temporal Extremes",
+    "authors": "Marco Oesting, Raphaël Huser",
+    "year": 2026,
+    "citations": 1,
+    "dataset": "Copernicus OSTIA gridded sea surface temperatures for the Red Sea",
+    "datasetUrl": "https://data.marine.copernicus.eu/product/SST_GLO_SST_L4_REP_OBSERVATIONS_010_011/description",
+    "paperUrl": "https://doi.org/10.1080/01621459.2026.2649608",
+    "access": "credentialed",
+    "formats": [
+      "NetCDF"
+    ],
+    "properties": [
+      "existing-dataset",
+      "spatial-data",
+      "longitudinal-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "extreme value analysis",
+      "spatio-temporal models",
+      "spatial statistics",
+      "time series analysis",
+      "resampling methods",
+      "longitudinal data analysis"
+    ],
+    "bestFor": "Estimating the spatial extent and persistence of temperature extremes with multiplier block bootstrapping.",
+    "note": "The paper identifies the OSTIA product and the southern Red Sea crop used for 1985 to 2015. Copernicus Marine requires sign-in to download the current daily 0.05-degree release. The product is not a frozen copy of the paper's detrended array."
+  },
+  {
+    "id": "jge-graffelman-compositional-canonical-biplots",
+    "title": "Exploration of geochemical data with compositional canonical biplots",
+    "authors": "Jan Graffelman, Vera Pawlowsky-Glahn, Juan José Egozcue, Antonella Buccianti",
+    "year": 2018,
+    "citations": 24,
+    "dataset": "Two paired 3-part compositions for the paper's synthetic canonical-biplot example",
+    "datasetUrl": "https://github.com/cran/ToolsForCoDa/blob/118e968f78292cd20e1591c92b3cea00bff2b49c/data/Artificial.rda",
+    "paperUrl": "https://doi.org/10.1016/j.gexplo.2018.07.014",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "simulation-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "compositional data analysis"
+    ],
+    "bestFor": "Exploring the relationships between two sets of compositional measurements with canonical variates and biplots.",
+    "note": "The paper's first example uses two synthetic 3-part compositions. ToolsForCoDa documents and ships Artificial, two data frames with 100 observations each. This source does not contain the separate floodplain application."
+  },
+  {
+    "id": "jrssb-engelke-hitz-graphical-extremes-danube",
+    "title": "Graphical Models for Extremes",
+    "authors": "Sebastian Engelke, Adrien S. Hitz",
+    "year": 2020,
+    "citations": 106,
+    "dataset": "Danube river discharge tables, declustered peaks, and station network",
+    "datasetUrl": "https://github.com/sebastian-engelke/graphicalExtremes/blob/ba40aec100826e54b36cc5c10d511a30e816f203/data/danube.rda",
+    "paperUrl": "https://doi.org/10.1111/rssb.12355",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "spatial-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "extreme value analysis",
+      "graphical models",
+      "high-dimensional statistics",
+      "spatial statistics"
+    ],
+    "bestFor": "Fitting sparse multivariate Pareto graphical models and comparing estimated structure with river connectivity.",
+    "note": "Section 6 uses 31 Danube gauge stations. The package vignette demonstrates the same worked example using danube$data_clustered. The linked data object also contains river-network information."
+  },
+  {
+    "id": "jrssb-rottger-coons-grosdos-extreme-flight-delays",
+    "title": "Parametric and nonparametric symmetries in graphical models for extremes",
+    "authors": "Frank Röttger, Jane Ivy Coons, Alexandros Grosdos",
+    "year": 2026,
+    "citations": 1,
+    "dataset": "Prepared daily airport-delay matrices and connection counts for the flight-delay example",
+    "datasetUrl": "https://github.com/sebastian-engelke/graphicalExtremes/blob/ba40aec100826e54b36cc5c10d511a30e816f203/data/flights.rda",
+    "paperUrl": "https://doi.org/10.1093/jrsssb/qkag079",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "existing-dataset",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "extreme value analysis",
+      "graphical models",
+      "high-dimensional statistics",
+      "clustering"
+    ],
+    "bestFor": "Comparing parameter sharing in sparse extremal graphs learned from groups of airports.",
+    "note": "Section 5 names the graphicalExtremes flight dataset and describes the subset of 79 airports and three time splits. The downloadable package object is the broader prepared data, not the paper's filtered matrices."
+  },
+  {
+    "id": "econ-abadie-angrist-imbens-jtpa-quantiles",
+    "title": "Instrumental Variables Estimates of the Effect of Subsidized Training on the Quantiles of Trainee Earnings",
+    "authors": "Alberto Abadie, Joshua Angrist, Guido Imbens",
+    "year": 2002,
+    "citations": 466,
+    "dataset": "National JTPA Study replication sample for earnings quantiles",
+    "datasetUrl": "https://economics.mit.edu/sites/default/files/publications/jtpa.raw",
+    "paperUrl": "https://doi.org/10.1111/1468-0262.00270",
+    "access": "open",
+    "formats": [
+      "TXT"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "causal inference",
+      "treatment effect estimation",
+      "instrumental variables",
+      "randomized experiments",
+      "quantile regression",
+      "quasi-experimental designs"
+    ],
+    "bestFor": "Estimating the effect of job training across earnings quantiles when randomized access to training instruments for participation.",
+    "note": "The MIT Angrist Data Archive identifies jtpa.raw as the input for all estimates and links the scripts for Tables 2 and 3. The public file has 11,204 rows and 19 whitespace-delimited fields. Assignment to training access was randomized; actual participation was instrumented rather than assigned."
+  },
+  {
+    "id": "sj-bertanha-mccallum-payne-seegert-bunching",
+    "title": "Bunching estimation of elasticities using Stata",
+    "authors": "Marinho Bertanha, Andrew H. McCallum, Alexis Payne, Nathan Seegert",
+    "year": 2022,
+    "citations": 8,
+    "dataset": "Simulated income with a mass point at a budget kink for the Stata bunching examples",
+    "datasetUrl": "https://andrewhmccallum.com/assets/files/BMPS_SJ_replication.zip",
+    "paperUrl": "https://doi.org/10.1177/1536867X221124534",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "Stata data"
+    ],
+    "properties": [
+      "replication-data",
+      "simulation-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "density estimation"
+    ],
+    "bestFor": "Comparing elasticity bounds and truncated Tobit estimates when outcomes bunch at a kink in the incentive schedule.",
+    "note": "The authors' article archive includes bunching.dta, which the article script reads directly. Its Stata header reports 100,000 unweighted observations. This file contains simulated values rather than administrative tax microdata."
+  },
+  {
+    "id": "aer-kolesar-rothe-discrete-running-variable",
+    "title": "Inference in Regression Discontinuity Designs with a Discrete Running Variable",
+    "authors": "Michal Kolesár, Christoph Rothe",
+    "year": 2018,
+    "citations": 296,
+    "dataset": "British General Household Survey earnings and birth cohorts for the 1947 school-leaving-age reform",
+    "datasetUrl": "https://github.com/kolesarm/RDHonest/blob/master/data/cghs.rda",
+    "paperUrl": "https://doi.org/10.1257/aer.20160945",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "replication-data",
+      "github",
+      "auto-discovered",
+      "needs-review",
+      "package-data"
+    ],
+    "topics": [
+      "causal inference",
+      "treatment effect estimation",
+      "quasi-experimental designs",
+      "regression discontinuity designs"
+    ],
+    "bestFor": "Comparing confidence intervals for a sharp regression discontinuity design when the running variable is recorded in whole years.",
+    "note": "The maintainer's RDHonest vignette maps cghs to Table 2, column 10. The documented 73,954-row extract contains earnings and yearat14. This verifies the British earnings example, not every application in the article."
+  },
+  {
+    "id": "qe-hyytinen-etal-election-lottery-rd-benchmark",
+    "title": "When does regression discontinuity design work? Evidence from random election outcomes",
+    "authors": "Ari Hyytinen, Jaakko Meriläinen, Tuukka Saarimaa, Otto Toivanen, Janne Tukiainen",
+    "year": 2018,
+    "citations": 82,
+    "dataset": "Finnish municipal election candidate records and tie-break lotteries for a regression discontinuity benchmark",
+    "datasetUrl": "https://www.econometricsociety.org/publications/quantitative-economics/2018/07/01/When-does-regression-discontinuity-design-work-Evidence-from-random-election-outcomes/supp/614-2926-1-SP.zip",
+    "paperUrl": "https://doi.org/10.3982/QE864",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "Stata data"
+    ],
+    "properties": [
+      "replication-data",
+      "supplementary-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "causal inference",
+      "treatment effect estimation",
+      "quasi-experimental designs",
+      "regression discontinuity designs",
+      "randomized experiments"
+    ],
+    "bestFor": "Comparing close-election regression discontinuity estimates of incumbency with a randomized estimate from exact vote ties.",
+    "note": "The publisher ZIP includes the 198,118-row Stata analysis file. The script documents support for the main-text figures, Tables 3 and 4, and Table 2 column 1. Proprietary candidate covariates used in the other columns are not included."
+  },
+  {
+    "id": "jep-goldsmith-pinkham-hull-kolesar-patent-leniency",
+    "title": "Leniency Designs: An Operator's Manual",
+    "authors": "Paul Goldsmith-Pinkham, Peter Hull, Michal Kolesár",
+    "year": 2026,
+    "citations": 3,
+    "dataset": "U.S. patent applications, examiner-group assignments and patent art-class groupings for the leniency-design worked example",
+    "datasetUrl": "https://github.com/paulgp/GPHK_JEP_Replication_Package",
+    "paperUrl": "https://doi.org/10.1257/jep.20251480",
+    "access": "open",
+    "formats": [
+      "Stata data",
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "github",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "causal inference",
+      "treatment effect estimation",
+      "quasi-experimental designs",
+      "instrumental variables",
+      "resampling methods"
+    ],
+    "bestFor": "Applying unbiased jackknife IV and checking identification assumptions in a patent-examiner leniency design with many instruments.",
+    "note": "The AEA links OpenICPSR deposit 10.3886/E249898V1. The authors' public repository supplies the verified 34,435-row Stata file and 505-row art-class CSV. The original firm's NETS variables are scrambled; the guide does not use those variables."
   }
 ]
