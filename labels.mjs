@@ -1333,7 +1333,32 @@ export const LABEL_REGISTRY = [
   }
 ];
 
-export const LABEL_CANDIDATES = [];
+export const LABEL_CANDIDATES = [
+  {
+    name: "selective inference",
+    status: "candidate",
+    proposedLevel: "mid",
+    proposedParents: [],
+    definition: "Datasets for valid tests, intervals, or uncertainty statements about targets chosen using the data, including selected regressors, fitted clusters, and detected change points.",
+    evidenceTerms: ["selective inference", "post-selection inference", "post-selective inference", "data carving", "inference after model selection"],
+    currentEvidence: [
+      { paperId: "aos-lee-sun-sun-taylor-selective-lasso" },
+      { paperId: "ejs-schultheiss-renaux-buhlmann-multicarving" },
+      { paperId: "aos-wang-panigrahi-he-selective-quantile-natality" },
+      { paperId: "jrssb-jewell-fearnhead-witten-selective-mean-changepoints" },
+      { paperId: "jasa-liu-panigrahi-flow-selective-inference" },
+      { paperId: "ejs-huang-pirenne-panigrahi-claeskens-randomized-group-lasso" },
+      { paperId: "jcgs-chen-graph-fused-lasso-state-rates" },
+      { paperId: "jscs-pirenne-adaptive-lasso-selective-inference" },
+      { paperId: "jmlr-kmeans-selective-inference-mnist" }
+    ],
+    admissionConditions: [
+      "Distinguish inference for data-selected targets from multiplicity adjustment for a fixed family. A single data-selected contrast need not be a multiple-testing problem; false discovery control alone is not evidence for this label.",
+      "Audit the existing multiple testing assignments and matching rule before promotion. Document examples unique to each topic and retain both labels where both methods are central.",
+      "Confirm that the label remains useful across regression, clustering, and change-point examples without requiring a parent that covers only some of those applications."
+    ]
+  }
+];
 
 export const LABEL_RULES = {
   minLabelsPerPaper: 3,

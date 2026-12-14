@@ -97921,5 +97921,371 @@
     ],
     "bestFor": "Applying unbiased jackknife IV and checking identification assumptions in a patent-examiner leniency design with many instruments.",
     "note": "The AEA links OpenICPSR deposit 10.3886/E249898V1. The authors' public repository supplies the verified 34,435-row Stata file and 505-row art-class CSV. The original firm's NETS variables are scrambled; the guide does not use those variables."
+  },
+  {
+    "id": "aos-lee-sun-sun-taylor-selective-lasso",
+    "title": "Exact post-selection inference, with application to the lasso",
+    "authors": "Jason D. Lee, Dennis L. Sun, Yuekai Sun, Jonathan E. Taylor",
+    "year": 2016,
+    "citations": 518,
+    "dataset": "Efron et al. diabetes predictors and progression outcome used in the lasso interval example",
+    "datasetUrl": "https://github.com/cran/lars/blob/b2e7a9036b4a89d51a9a60c9d42b7a3855e5517c/data/diabetes.RData",
+    "paperUrl": "https://doi.org/10.1214/15-AOS1371",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "existing-dataset",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "high-dimensional statistics",
+      "variable selection",
+      "multiple testing"
+    ],
+    "bestFor": "Comparing conditional confidence intervals with intervals that ignore how the predictors were selected.",
+    "note": "Section 7 names the Efron et al. data. The lars object contains the full predictor data and response before standardization for Figure 6, not the plotted intervals."
+  },
+  {
+    "id": "ejs-schultheiss-renaux-buhlmann-multicarving",
+    "title": "Multicarving for high-dimensional post-selection inference",
+    "authors": "Christoph Schultheiss, Claude Renaux, Peter Bühlmann",
+    "year": 2021,
+    "citations": 9,
+    "dataset": "Riboflavin design matrix with 4,088 predictors, used with simulated responses",
+    "datasetUrl": "https://github.com/cran/hdi/blob/3eb71fb52b3c0f5213b1283d5f0317b91f6a133a/data/riboflavin.RData",
+    "paperUrl": "https://doi.org/10.1214/21-EJS1825",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "existing-dataset",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "high-dimensional statistics",
+      "variable selection",
+      "multiple testing"
+    ],
+    "bestFor": "Comparing data carving and repeated splitting when inference follows sparse variable selection.",
+    "note": "Section 4.1.2 names the 71-by-4,088 public design. The hdi object supplies the observed response as well. The authors use the design with simulated responses in their semi-synthetic experiment."
+  },
+  {
+    "id": "aos-wang-panigrahi-he-selective-quantile-natality",
+    "title": "Asymptotically-exact selective inference for quantile regression",
+    "authors": "Yumeng Wang, Snigdha Panigrahi, Xuming He",
+    "year": 2025,
+    "citations": 1,
+    "dataset": "2022 U.S. public-use natality records for the birth-weight quantile example",
+    "datasetUrl": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/DVS/natality/Nat2022us.zip",
+    "paperUrl": "https://doi.org/10.1214/24-AOS2488",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "TXT"
+    ],
+    "properties": [
+      "existing-dataset",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "quantile regression",
+      "high-dimensional statistics",
+      "variable selection",
+      "multiple testing"
+    ],
+    "bestFor": "Constructing randomized selection adjustments for estimated effects on conditional quantiles.",
+    "note": "The empirical section names the 2022 U.S. birth records. The CDC download returned a ZIP header. The link contains the upstream source before the authors' exclusions and sampling."
+  },
+  {
+    "id": "jrssb-jewell-fearnhead-witten-selective-mean-changepoints",
+    "title": "Testing for a Change in Mean after Changepoint Detection",
+    "authors": "Sean Jewell, Paul Fearnhead, Daniela Witten",
+    "year": 2022,
+    "citations": 46,
+    "dataset": "Ordered GC-content summaries from a human reference chromosome",
+    "datasetUrl": "https://github.com/cran/changepoint/blob/f9d423705b2d8510c419e6f6c92093adaf05b021/data/HC1.RData",
+    "paperUrl": "https://doi.org/10.1111/rssb.12501",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "existing-dataset",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "change point detection",
+      "multiple testing"
+    ],
+    "bestFor": "Comparing tests of local means that account for a previously detected boundary.",
+    "note": "Section 7 cites the changepoint package. The reproduction script reads HC1, takes the first 2,000 elements, and scales them. The package file contains the broader ordered summaries rather than raw sequence."
+  },
+  {
+    "id": "jasa-tansey-koyejo-poldrack-scott-fdr-smoothing",
+    "title": "False Discovery Rate Smoothing",
+    "authors": "Wesley Tansey, Oluwasanmi Koyejo, Russell A. Poldrack, James G. Scott",
+    "year": 2018,
+    "citations": 33,
+    "dataset": "Author's simulated 128-by-128 spatial test-statistic example with signal labels",
+    "datasetUrl": "https://github.com/tansey/smoothfdr/tree/c5b693d0a66e83c9387433b33c0eab481bd4a763/example",
+    "paperUrl": "https://doi.org/10.1080/01621459.2017.1319838",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "repository-data",
+      "example-data",
+      "code",
+      "simulation-data",
+      "spatial-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "multiple testing",
+      "spatial statistics",
+      "bayesian inference"
+    ],
+    "bestFor": "Comparing spatially smoothed empirical Bayes estimates and false-discovery control across a grid.",
+    "note": "The paper links the author repository, whose README documents a synthetic two-region grid and its true signal indicators. These files support the software example; they have not been matched to a published figure or to the fMRI analysis."
+  },
+  {
+    "id": "arxiv-zeevi-astashenko-mudrik-benjamini-replication-multiplicity",
+    "title": "Time to adjust: Improving replicability in experimental psychology by adjustment for evident selective inference",
+    "authors": "Yoav Zeevi, Sofi Astashenko, Liad Mudrik, Yoav Benjamini",
+    "year": 2020,
+    "citations": 5,
+    "dataset": "Study-level replication indicators and coded comparison inventory for the psychology reanalysis",
+    "datasetUrl": "https://osf.io/ze4hu/",
+    "paperUrl": "https://arxiv.org/abs/2006.11585v3",
+    "access": "open",
+    "formats": [
+      "XLSX"
+    ],
+    "properties": [
+      "repository-data",
+      "replication-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "multiple testing"
+    ],
+    "bestFor": "Applying hierarchical false-discovery control to groups of results reported in papers.",
+    "note": "The author OSF project supplies Evident Comparisons.xlsx and Papers Table.xlsx with study-level entries and replication status. These workbooks contain coded comparisons rather than the original participant data."
+  },
+  {
+    "id": "tsp-jian-golz-ji-tay-zoubir-network-fdr",
+    "title": "A Graph Signal Processing Perspective of Network Multiple Hypothesis Testing With False Discovery Rate Control",
+    "authors": "Xingchao Jian, Martin Gölz, Feng Ji, Wee Peng Tay, Abdelhak M. Zoubir",
+    "year": 2025,
+    "citations": 3,
+    "dataset": "Simulated sensor-network p-values, null labels, and graph adjacency",
+    "datasetUrl": "https://github.com/xcjian/GGSP-detection/tree/ef010cd2532dd14177e5a987b427318d51aeda1e/data/scC_TSPIN/communication_illus_data/data_for_R",
+    "paperUrl": "https://doi.org/10.1109/TSP.2025.3593659",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "repository-data",
+      "replication-data",
+      "code",
+      "simulation-data",
+      "spatial-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "multiple testing",
+      "spatio-temporal models",
+      "spatial statistics",
+      "time series analysis"
+    ],
+    "bestFor": "Studying false discoveries when sensor tests depend on the graph and on earlier observations.",
+    "note": "The author repository names the simulated communications example. The linked directory lists adjacency, hypothesis-state, p-value, and z-value tables. These files are simulated inputs, not a deployment log."
+  },
+  {
+    "id": "tas-zimmermann-brunner-brannath-happ-bathke-pseudoranks",
+    "title": "Pseudo-Ranks: The Better Way of Ranking?",
+    "authors": "Georg Zimmermann, Edgar Brunner, Werner Brannath, Martin Happ, Arne C. Bathke",
+    "year": 2022,
+    "citations": 4,
+    "dataset": "Group and comfort-score observations for the Section 4 pseudo-rank comparison",
+    "datasetUrl": "https://doi.org/10.6084/m9.figshare.16567327.v2",
+    "paperUrl": "https://doi.org/10.1080/00031305.2021.1972836",
+    "access": "open",
+    "formats": [
+      "TXT"
+    ],
+    "properties": [
+      "repository-data",
+      "replication-data",
+      "code",
+      "supplementary-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "robust statistics"
+    ],
+    "bestFor": "Comparing rank-based relative effects in unbalanced groups with skewed responses.",
+    "note": "The article names Data_psranks_new.txt as the Section 4 input. The Figshare supplement supplies that table and the separate analysis script."
+  },
+  {
+    "id": "jasa-liu-panigrahi-flow-selective-inference",
+    "title": "Flexible Selective Inference with Flow-based Transport Maps",
+    "authors": "Sifan Liu, Snigdha Panigrahi",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Annotated 10x human cell expression counts for the cross-validated principal component regression example",
+    "datasetUrl": "https://www.10xgenomics.com/datasets/5k_Human_Donor1_PBMC_3p_gem-x",
+    "paperUrl": "https://doi.org/10.1080/01621459.2026.2771550",
+    "access": "open",
+    "formats": [
+      "HDF5"
+    ],
+    "properties": [
+      "existing-dataset",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "dimension reduction",
+      "high-dimensional statistics",
+      "multiple testing"
+    ],
+    "bestFor": "Evaluating inference after choosing the number of principal components by cross-validation.",
+    "note": "The application links the 10x Donor 1 release and identifies the two annotated cell groups. The provider supplies count matrices and annotations; the journal supplement is documentation rather than the processed analysis matrix."
+  },
+  {
+    "id": "ejs-huang-pirenne-panigrahi-claeskens-randomized-group-lasso",
+    "title": "Selective inference using randomized group lasso estimators for general models",
+    "authors": "Yiling Huang, Sarah Pirenne, Snigdha Panigrahi, Gerda Claeskens",
+    "year": 2025,
+    "citations": 3,
+    "dataset": "Prepared NHANES data with group-encoded predictors for the randomized group lasso example",
+    "datasetUrl": "https://github.com/yiling-h/PoSI-GroupLASSO/blob/1ea28d360eaa50b1b21095a97140fda1b7f08511/selectinf/Data%20Example/data_groups_dummy_encoded.csv",
+    "paperUrl": "https://doi.org/10.1214/25-EJS2416",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "repository-data",
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "high-dimensional statistics",
+      "variable selection",
+      "multiple testing"
+    ],
+    "bestFor": "Comparing inference for coefficients selected together by a randomized group penalty.",
+    "note": "The author repository links the manuscript and supplies the dummy-encoded analysis input. The checked file has 5,985 rows and 50 columns, with the outcome and grouped demographic, diet, and activity predictors described in Section 7."
+  },
+  {
+    "id": "tech-lu-meeker-fatigue-crack-degradation",
+    "title": "Using Degradation Measures to Estimate a Time-to-Failure Distribution",
+    "authors": "C. Joseph Lu, William Q. Meeker",
+    "year": 1993,
+    "citations": 979,
+    "dataset": "Fatigue-crack growth measurements from 21 metal specimens, packaged as the MEMSS Fatigue object",
+    "datasetUrl": "https://github.com/cran/MEMSS/blob/master/data/Fatigue.rda",
+    "paperUrl": "https://doi.org/10.1080/00401706.1993.10485038",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "experimental-data",
+      "longitudinal-data",
+      "example-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "degradation modeling",
+      "longitudinal data analysis",
+      "multilevel modeling",
+      "survival analysis"
+    ],
+    "bestFor": "Fitting nonlinear mixed-effects models to repeated crack measurements and estimating the distribution of time to cross a failure threshold.",
+    "note": "CRAN documents Fatigue as the 262-row dataset from Table 1. The paper visually transcribed the observations from an earlier figure; the package stores relative crack length rather than absolute crack length in inches. The paper uses these paths in Section 5.1."
+  },
+  {
+    "id": "tech-weiss-testik-ordinal-pattern-control-charts",
+    "title": "Nonparametric Control Charts for Monitoring Serial Dependence based on Ordinal Patterns",
+    "authors": "Christian H. Weiß, Murat Caner Testik",
+    "year": 2023,
+    "citations": 19,
+    "dataset": "Box and Jenkins Series F: 70 consecutive batch yields from a chemical process",
+    "datasetUrl": "https://doi.org/10.6084/m9.figshare.21731216.v2",
+    "paperUrl": "https://doi.org/10.1080/00401706.2022.2157883",
+    "access": "open",
+    "formats": [
+      "R script"
+    ],
+    "properties": [
+      "supplementary-data",
+      "replication-data",
+      "figshare",
+      "code",
+      "time-series-data",
+      "needs-label-review",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "statistical process control",
+      "time series analysis"
+    ],
+    "bestFor": "Comparing self-starting ordinal-pattern EWMA charts for detecting serial dependence in a sequence of observed yields.",
+    "note": "The publisher supplement's individual file ChemProcess.r contains the 70 observations as a literal vector and uses them for Section 6, Figures 1 and 2. The separate simulation text file contains outputs rather than input observations."
+  },
+  {
+    "id": "jrssb-baranowski-chen-fryzlewicz-not-hpi",
+    "title": "Narrowest-Over-Threshold Detection of Multiple Change Points and Change-Point-Like Features",
+    "authors": "Rafal Baranowski, Yining Chen, Piotr Fryzlewicz",
+    "year": 2019,
+    "citations": 120,
+    "dataset": "January 2017 UK House Price Index release, including monthly percentage changes for Hackney, Newham and Tower Hamlets",
+    "datasetUrl": "https://publicdata.landregistry.gov.uk/market-trend-data/house-price-index-data/UK-HPI-full-file-2017-01.csv",
+    "paperUrl": "https://doi.org/10.1111/rssb.12322",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "existing-dataset",
+      "external-data",
+      "time-series-data",
+      "needs-label-review",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "change point detection",
+      "time series analysis"
+    ],
+    "bestFor": "Detecting changes in both the mean and variance of monthly house-price changes with narrowest-over-threshold segmentation.",
+    "note": "Section 6.2 and Figure 6 identify the three London boroughs and cite this January 2017 release. The full CSV contains the monthly percentage-change field and more regions and dates than Figure 6 uses. The authors' plot script requests the same boroughs and monthly-change measure via a separate Land Registry endpoint; byte-for-byte identity with its response was not checked."
   }
 ]
