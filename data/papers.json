@@ -98287,5 +98287,544 @@
     ],
     "bestFor": "Detecting changes in both the mean and variance of monthly house-price changes with narrowest-over-threshold segmentation.",
     "note": "Section 6.2 and Figure 6 identify the three London boroughs and cite this January 2017 release. The full CSV contains the monthly percentage-change field and more regions and dates than Figure 6 uses. The authors' plot script requests the same boroughs and monthly-change measure via a separate Land Registry endpoint; byte-for-byte identity with its response was not checked."
+  },
+  {
+    "id": "psrm-backstrom-cernat-siren-soderlund-issue-measurement-error",
+    "title": "Measurement error when surveying issue positions: a MultiTrait MultiError approach",
+    "authors": "Kim Backström, Alexandru Cernat, Rasmus Sirén, Peter Söderlund",
+    "year": 2026,
+    "citations": 3,
+    "dataset": "Two-wave Finnish issue-position survey responses and separate wave-nonresponse files",
+    "datasetUrl": "https://doi.org/10.7910/DVN/LFFOX1",
+    "paperUrl": "https://doi.org/10.1017/psrm.2025.31",
+    "access": "open",
+    "formats": [
+      "SPSS"
+    ],
+    "properties": [
+      "repository-data",
+      "replication-data",
+      "survey-data",
+      "longitudinal-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "measurement error models",
+      "survey methodology",
+      "latent variable models",
+      "longitudinal data analysis"
+    ],
+    "bestFor": "Distinguishing trait variance, acquiescence, method effects, and random error in repeated survey measures.",
+    "note": "The Harvard Dataverse README identifies the main SPSS analysis file and two nonresponse files. The unrestricted main download returned an SPSS file header. The article was published online in 2025 and assigned to the 2026 issue."
+  },
+  {
+    "id": "ffgc-stanke-finley-domke-rfia-small-area",
+    "title": "Simplifying Small Area Estimation With rFIA: A Demonstration of Tools and Techniques",
+    "authors": "Hunter Stanke, Andrew O. Finley, Grant M. Domke",
+    "year": 2022,
+    "citations": 17,
+    "dataset": "Direct estimates of forest carbon by US county and plot-year merchantable-volume summaries in Maine",
+    "datasetUrl": "https://github.com/hunter-stanke/FGC_rFIA_SAE/tree/29dd72e1394f132ef7d92a3b0fb7057ab6d15a9b",
+    "paperUrl": "https://doi.org/10.3389/ffgc.2022.745874",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "repository-data",
+      "replication-data",
+      "spatial-data",
+      "survey-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "small area estimation",
+      "survey methodology",
+      "complex survey design",
+      "spatial statistics",
+      "multilevel modeling"
+    ],
+    "bestFor": "Comparing poststratified forest inventory estimates with spatial Fay-Herriot and unit-level models.",
+    "note": "The author repository provides direct_estimates.csv and plt_summaries.csv. The county models read the first file and join external climate covariates. These are analysis inputs, not original raw field measurements."
+  },
+  {
+    "id": "epb-lin-synthetic-population-small-area",
+    "title": "Synthetic population data for small area estimation in the United States",
+    "authors": "Yue Lin",
+    "year": 2024,
+    "citations": 11,
+    "dataset": "Synthetic individual-level demographic data for US census block groups, split by state",
+    "datasetUrl": "https://doi.org/10.6084/m9.figshare.22056893.v13",
+    "paperUrl": "https://doi.org/10.1177/23998083231215825",
+    "access": "open",
+    "formats": [
+      "CSV",
+      "ZIP"
+    ],
+    "properties": [
+      "repository-data",
+      "figshare",
+      "simulation-data",
+      "spatial-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "small area estimation",
+      "survey methodology"
+    ],
+    "bestFor": "Testing small-area estimators against a known synthetic population before using real survey samples.",
+    "note": "The paper-linked author repository's usa directory identifies the Figshare deposit. Figshare lists state ZIP files, a national archive, and a codebook; the Alaska file returned a ZIP header. The records are synthetic, not observations of individuals."
+  },
+  {
+    "id": "jssam-parker-eideh-bart-fh-acs-income",
+    "title": "BART-FH: Flexible Nonlinear Modeling for Small Area Estimation",
+    "authors": "Paul A. Parker, Abdulhakeem Eideh",
+    "year": 2026,
+    "citations": 1,
+    "dataset": "2021 ACS five-year California tract-level median household income, margins of error, and socioeconomic covariates",
+    "datasetUrl": "https://www2.census.gov/programs-surveys/acs/summary_file/2021/table-based-SF/data/5YRData/",
+    "paperUrl": "https://doi.org/10.1093/jssam/smaf050",
+    "access": "open",
+    "formats": [
+      "TXT"
+    ],
+    "properties": [
+      "external-data",
+      "existing-dataset",
+      "survey-data",
+      "spatial-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "small area estimation",
+      "survey methodology",
+      "bayesian inference",
+      "spatial statistics"
+    ],
+    "bestFor": "Comparing nonlinear Bayesian regression-tree predictors with linear Fay-Herriot shrinkage for tract-level income.",
+    "note": "The paper-linked BART-FH script identifies the 2021 ACS five-year California tract query, outcome B19013_001, and covariate tables. The public pipe-delimited B19013 file provides estimates and margins of error without requiring an API key."
+  },
+  {
+    "id": "jrssa-kawano-parker-li-spatial-rent-burden",
+    "title": "Spatially selected and dependent random effects for small area estimation with application to rent burden",
+    "authors": "Sho Kawano, Paul A. Parker, Zehang Richard Li",
+    "year": 2026,
+    "citations": 3,
+    "dataset": "2019 ACS five-year county median gross rent as a share of household income, with covariate tables",
+    "datasetUrl": "https://www2.census.gov/programs-surveys/acs/summary_file/2019/prototype/5YRData/",
+    "paperUrl": "https://doi.org/10.1093/jrsssa/qnaf063",
+    "access": "open",
+    "formats": [
+      "TXT"
+    ],
+    "properties": [
+      "external-data",
+      "existing-dataset",
+      "survey-data",
+      "spatial-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "small area estimation",
+      "survey methodology",
+      "spatial statistics",
+      "bayesian inference",
+      "multilevel modeling"
+    ],
+    "bestFor": "Studying spatial borrowing when county-level random effects may be absent in some areas.",
+    "note": "The article links the data-extraction scripts. The county function uses the 2019 five-year ACS and outcome B25071_001; its public pipe-delimited table returned the estimate and margin-of-error fields. The repository also documents the covariate queries."
+  },
+  {
+    "id": "jssam-acero-molina-marin-unified-small-area",
+    "title": "Unifying Small Area Estimators Based on Area-Level and Unit-Level Models Through Calibration",
+    "authors": "William Acero, Isabel Molina, Juan Miguel Marín",
+    "year": 2026,
+    "citations": 1,
+    "dataset": "Colombian 2018 Calendar B Saber 11 mathematics scores and school covariates prepared for the calibration illustration",
+    "datasetUrl": "https://github.com/WaceroRuge/Illustration_Unified_Predictor/blob/7bad3a95a64b65f4baa20a6ce2450c509cd09260/input/SB11_20182.RData",
+    "paperUrl": "https://doi.org/10.1093/jssam/smaf005",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "repository-data",
+      "replication-data",
+      "survey-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "small area estimation",
+      "survey methodology",
+      "survey weighting",
+      "complex survey design"
+    ],
+    "bestFor": "Comparing calibrated area-level and unit-level predictors of departmental mean test scores.",
+    "note": "The paper's data statement links this repository. Its Section 8 script loads SB11_20182.RData before constructing survey designs and calculating direct mathematics estimates. The pinned 53 MB file returned a compressed R-data header."
+  },
+  {
+    "id": "jssam-mcgovern-wilson-wakefield-direct-assisted-sae",
+    "title": "Direct-assisted Bayesian Unit-Level Modeling for Small Area Estimation of Rare Event Prevalence",
+    "authors": "Alana McGovern, Katherine A. Wilson, Jon C. Wakefield",
+    "year": 2026,
+    "citations": 5,
+    "dataset": "Zambia 2013-14 Demographic and Health Survey birth histories used for subnational neonatal mortality estimation",
+    "datasetUrl": "https://dhsprogram.com/data/dataset/Zambia_Standard-DHS_2013.cfm?flag=0",
+    "paperUrl": "https://doi.org/10.1093/jssam/smaf037",
+    "access": "request",
+    "formats": [
+      "Stata data",
+      "SPSS",
+      "SAS"
+    ],
+    "properties": [
+      "external-data",
+      "existing-dataset",
+      "survey-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "small area estimation",
+      "survey methodology",
+      "bayesian hierarchical models",
+      "bayesian inference",
+      "multilevel modeling",
+      "complex survey design"
+    ],
+    "bestFor": "Combining weighted direct estimates and hierarchical unit-level estimates for a rare outcome.",
+    "note": "The paper identifies the Zambia 2014 DHS and selects births from 2009 to 2013. The DHS Program documents the 2013-14 release and lists the birth recode files. Download requires approved DHS access; the source does not supply the authors' prepared model input."
+  },
+  {
+    "id": "brm-schneider-strobl-zeileis-debelak-invariance",
+    "title": "An R toolbox for score-based measurement invariance tests in IRT models",
+    "authors": "Lennart Schneider, Carolin Strobl, Achim Zeileis, Rudolf Debelak",
+    "year": 2022,
+    "citations": 32,
+    "dataset": "Packaged VerbalAggression responses, trait anger scores, and respondent groups for the Rasch-model example",
+    "datasetUrl": "https://github.com/cran/psychotools/blob/aeb4f4045e13dfd28495e8c9684e276a27d6fecf/data/VerbalAggression.rda",
+    "paperUrl": "https://doi.org/10.3758/s13428-021-01689-0",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "existing-dataset",
+      "example-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "item response theory",
+      "latent variable models"
+    ],
+    "bestFor": "Testing item-parameter stability against both a continuous covariate and group membership.",
+    "note": "The first empirical example explicitly loads psychotools::VerbalAggression and uses the six items from its first scenario. The public package file contains the full response object."
+  },
+  {
+    "id": "brm-magis-beland-tuerlinckx-deboeck-difr",
+    "title": "A general framework and an R package for the detection of dichotomous differential item functioning",
+    "authors": "David Magis, Sébastien Béland, Francis Tuerlinckx, Paul De Boeck",
+    "year": 2010,
+    "citations": 401,
+    "dataset": "Dichotomized responses to 24 verbal-aggression items from 316 respondents, with grouping and anger variables",
+    "datasetUrl": "https://github.com/cran/difR/blob/871b05cdc64211e8c4a63b5bcffb4f178c4964dd/data/verbal.txt",
+    "paperUrl": "https://doi.org/10.3758/BRM.42.3.847",
+    "access": "open",
+    "formats": [
+      "TSV"
+    ],
+    "properties": [
+      "package-data",
+      "existing-dataset",
+      "example-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "item response theory"
+    ],
+    "bestFor": "Comparing several item-bias tests and evaluating the effect of iterative item purification on flagged items.",
+    "note": "The paper uses the difR verbal data in its applied comparison. The pinned CRAN package mirror returned a tab-separated header with scenario-specific response items. This is a distinct analysis of a source also used by other cataloged papers."
+  },
+  {
+    "id": "sem-belzak-regdif-ida",
+    "title": "The regDIF R Package: Evaluating Complex Sources of Measurement Bias Using Regularized Differential Item Functioning",
+    "authors": "William C. M. Belzak",
+    "year": 2023,
+    "citations": 21,
+    "dataset": "Bundled ida example with simulated item responses and covariates for pooled-study measurement models",
+    "datasetUrl": "https://github.com/cran/regDIF/blob/6b71e15d9ae1ab110231448393962d7083ba712b/data/ida.RData",
+    "paperUrl": "https://doi.org/10.1080/10705511.2023.2170235",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "simulation-data",
+      "example-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "item response theory",
+      "latent variable models"
+    ],
+    "bestFor": "Selecting which item response parameters vary with observed covariates.",
+    "note": "The paper illustrates the regularization path with ida. CRAN's documentation describes ida as simulated, and the package mirror provides the saved example."
+  },
+  {
+    "id": "jebs-sengewald-gnambs-henninger-neps-dif",
+    "title": "Exploring Differential Item Functioning through Machine Learning: A Review of Rasch Trees and Regularized Moderated Rasch Models",
+    "authors": "Marie-Ann Sengewald, Timo Gnambs, Mirka Henninger",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Grade 5 mathematics assessment responses in the NEPS SC3 scientific-use file, version 12.1.0",
+    "datasetUrl": "https://doi.org/10.5157/NEPS:SC3:12.1.0",
+    "paperUrl": "https://doi.org/10.3102/10769986261476077",
+    "access": "request",
+    "formats": [
+      "Stata data",
+      "SPSS"
+    ],
+    "properties": [
+      "external-data",
+      "existing-dataset",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "item response theory",
+      "latent variable models"
+    ],
+    "bestFor": "Comparing Rasch trees and regularized Rasch models for item difficulty across covariate-defined groups.",
+    "note": "The paper cites this release and analyzes the Grade 5 assessment. NEPS provides the file under an approved data-use agreement; the paper's OSF archive contains code rather than the restricted responses."
+  },
+  {
+    "id": "feduc-svetina-huang-botter-multilevel-dif",
+    "title": "Detecting differential item functioning in presence of multilevel data: do methods accounting for multilevel data structure make a DIFference?",
+    "authors": "Dubravka Svetina Valdivia, Sijia Huang, Preston Botter",
+    "year": 2024,
+    "citations": 9,
+    "dataset": "Saved item-parameter tables for clustered differential item functioning simulations",
+    "datasetUrl": "https://osf.io/96j3g/?view_only=49e6378ac0da4b4ba78b9f17949aa1c2",
+    "paperUrl": "https://doi.org/10.3389/feduc.2024.1389165",
+    "access": "open",
+    "formats": [
+      "TXT"
+    ],
+    "properties": [
+      "repository-data",
+      "simulation-data",
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "item response theory",
+      "multilevel modeling"
+    ],
+    "bestFor": "Comparing item-bias tests under clustered responses, varying intraclass correlation, and unequal sample sizes.",
+    "note": "The article supplies this OSF view-only link. Its parameter folder contains tab-delimited numeric inputs for several conditions; the first file returned model-parameter rows. These are inputs to the simulation, not saved participant responses."
+  },
+  {
+    "id": "jasa-ouyang-chen-li-xu-pisa-measurement-bias",
+    "title": "Accounting for Measurement Bias: A New Framework for Reliable Country Ranking in Large-Scale Educational Assessments",
+    "authors": "Jing Ouyang, Yunxiao Chen, Chengcheng Li, Gongjun Xu",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "OECD PISA 2022 cognitive item responses for mathematics, reading, and science",
+    "datasetUrl": "https://www.oecd.org/en/data/datasets/pisa-2022-database.html",
+    "paperUrl": "https://doi.org/10.1080/01621459.2026.2670732",
+    "access": "open",
+    "formats": [
+      "SPSS",
+      "SAS",
+      "ZIP"
+    ],
+    "properties": [
+      "external-data",
+      "existing-dataset",
+      "survey-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "item response theory",
+      "latent variable models"
+    ],
+    "bestFor": "Estimating country-level proficiency while allowing items to behave differently across countries.",
+    "note": "The analysis uses the PISA 2022 item-level data for 37 OECD countries and links author analysis code. The provider's SPSS cognitive file returned a ZIP header. The full release precedes country and item selection."
+  },
+  {
+    "id": "jrssa-cabello-et-al-dirichlet-sae-labour",
+    "title": "Small area estimation of proportions and rates under area-level Dirichlet mixed models",
+    "authors": "Esteban Cabello, María Dolores Esteban, Tomáš Hobza, Domingo Morales, Agustín Pérez",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Spanish Labour Force Survey Q4 2022 microdata for employment composition by province, sex, and age",
+    "datasetUrl": "https://www.ine.es/ftp/microdatos/epa/datos_4t22.zip",
+    "paperUrl": "https://doi.org/10.1093/jrsssa/qnag065",
+    "access": "open",
+    "formats": [
+      "TSV",
+      "ZIP"
+    ],
+    "properties": [
+      "external-data",
+      "existing-dataset",
+      "survey-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "small area estimation",
+      "survey methodology",
+      "compositional data analysis",
+      "multilevel modeling",
+      "complex survey design"
+    ],
+    "bestFor": "Fitting joint small-area models to employment shares constrained to sum to one.",
+    "note": "INE's archive contains EPA_2022T4.csv with tab-delimited province, age, sex, employment status, and survey weight fields. The paper models derived domain estimates rather than the raw rows."
+  },
+  {
+    "id": "josr-von-rosen-time-use-composition-nhanes",
+    "title": "Analysing time-use composition as dependent variables in physical activity and sedentary behaviour research: different compositional data analysis approaches",
+    "authors": "Philip von Rosen",
+    "year": 2023,
+    "citations": 30,
+    "dataset": "NHANES 2003-04 minute-level accelerometer counts and demographic variables for four-part activity time-use compositions",
+    "datasetUrl": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2003/DataFiles/PAXRAW_C.htm",
+    "paperUrl": "https://doi.org/10.1186/s44167-023-00033-5",
+    "access": "open",
+    "formats": [
+      "SAS XPT",
+      "ZIP"
+    ],
+    "properties": [
+      "external-data",
+      "existing-dataset",
+      "survey-data",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "compositional data analysis"
+    ],
+    "bestFor": "Comparing regression approaches when daily time spent at several activity intensities forms the response composition.",
+    "note": "CDC's PAXRAW_C ZIP contains the SAS transport measurement file; the matching DEMO_C demographics file supplies age and IDs. The files precede wear-time filtering and aggregation to the paper's analytic sample."
+  },
+  {
+    "id": "advdataskl-skhosana-nakhaei-rad-wind-mixture",
+    "title": "Model-based clustering using a new mixture of circular regressions",
+    "authors": "Sphiwe B. Skhosana, Najmeh Nakhaei Rad",
+    "year": 2026,
+    "citations": 2,
+    "dataset": "Ten-minute wind direction, speed, temperature, and humidity observations from an Eastern Cape wind farm",
+    "datasetUrl": "https://github.com/Sphiwe-Skhosana/MixCircReg/blob/2d2cfccf87a5ea38cf8307aa8eca0c64200b689b/wind_data.csv",
+    "paperUrl": "https://doi.org/10.1007/s11634-026-00673-w",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "repository-data",
+      "replication-data",
+      "time-series-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "directional statistics",
+      "circular regression",
+      "mixture models",
+      "clustering"
+    ],
+    "bestFor": "Clustering observations by relationships between circular wind direction and meteorological predictors.",
+    "note": "The paper links the repository. Its CSV contains 4,464 ten-minute rows, which the authors aggregate into 744 hourly observations before modeling wind direction in radians."
+  },
+  {
+    "id": "csda-agostinelli-robust-circular-wind",
+    "title": "Robust estimation for circular data",
+    "authors": "Claudio Agostinelli",
+    "year": 2007,
+    "citations": 48,
+    "dataset": "310 wind directions in radians collected at Col de la Roa in the Italian Alps",
+    "datasetUrl": "https://github.com/cran/circular/blob/252fe1d10684b092b6e0d2f5300756a1c88bd2c8/data/wind.rda",
+    "paperUrl": "https://doi.org/10.1016/j.csda.2006.11.002",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "existing-dataset",
+      "example-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "directional statistics",
+      "robust statistics"
+    ],
+    "bestFor": "Comparing robust and conventional estimators of circular location and concentration on measured wind directions.",
+    "note": "The circular package manual identifies the original Col de la Roa series and cites this article. Its pinned wind.rda file returned a compressed R-data header."
+  },
+  {
+    "id": "bjmsp-debelak-pawel-strobl-merkle-map-invariance",
+    "title": "Score-based measurement invariance checks for Bayesian maximum-a-posteriori estimates in item response theory",
+    "authors": "Rudolf Debelak, Samuel Pawel, Carolin Strobl, Edgar C. Merkle",
+    "year": 2022,
+    "citations": 4,
+    "dataset": "MathExam14W responses from 729 students to 13 exam items, with exam group and student covariates",
+    "datasetUrl": "https://github.com/cran/psychotools/blob/aeb4f4045e13dfd28495e8c9684e276a27d6fecf/data/MathExam14W.rda",
+    "paperUrl": "https://doi.org/10.1111/bmsp.12275",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "existing-dataset",
+      "example-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "item response theory",
+      "latent variable models",
+      "bayesian inference"
+    ],
+    "bestFor": "Comparing score-based invariance tests after marginal likelihood and Bayesian maximum-a-posteriori item calibration.",
+    "note": "Section 5 names the psychotools MathExam14W object and compares item parameters across different exam administrations. The provider's binary object returned a compressed R-data header."
   }
 ]

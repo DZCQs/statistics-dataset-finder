@@ -1357,6 +1357,30 @@ export const LABEL_CANDIDATES = [
       "Audit the existing multiple testing assignments and matching rule before promotion. Document examples unique to each topic and retain both labels where both methods are central.",
       "Confirm that the label remains useful across regression, clustering, and change-point examples without requiring a parent that covers only some of those applications."
     ]
+  },
+  {
+    name: "differential item functioning",
+    status: "candidate",
+    proposedLevel: "low",
+    proposedParents: ["item response theory"],
+    definition: "Datasets used to test or estimate differences in individual item response behavior across groups or covariates after conditioning on the measured trait or a score proxy.",
+    evidenceTerms: ["differential item functioning", "differential step functioning", "item-parameter invariance", "item parameter invariance", "regdif", "raschtree"],
+    currentEvidence: [
+      { paperId: "brm-schneider-strobl-zeileis-debelak-invariance" },
+      { paperId: "brm-magis-beland-tuerlinckx-deboeck-difr" },
+      { paperId: "sem-belzak-regdif-ida" },
+      { paperId: "jebs-sengewald-gnambs-henninger-neps-dif" },
+      { paperId: "feduc-svetina-huang-botter-multilevel-dif" },
+      { paperId: "jasa-ouyang-chen-li-xu-pisa-measurement-bias" },
+      { paperId: "bjmsp-debelak-pawel-strobl-merkle-map-invariance" },
+      { paperId: "jss-lordif-differential-item-functioning" },
+      { paperId: "psychometrika-strobl-rasch-trees" }
+    ],
+    admissionConditions: [
+      "Separate item-level group or covariate differences from overall ability differences, ordinary scale linking, and factor invariance without an item-level question.",
+      "Check whether non-IRT score-matching approaches, such as Mantel-Haenszel and Angoff delta plots, belong under the existing item response theory parent or require a broader placement.",
+      "Review existing item response theory records against that boundary before adding the public filter, so users can retrieve older eligible examples as well as new ones."
+    ]
   }
 ];
 
