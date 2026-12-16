@@ -98407,8 +98407,7 @@
     "topics": [
       "small area estimation",
       "survey methodology",
-      "bayesian inference",
-      "spatial statistics"
+      "bayesian inference"
     ],
     "bestFor": "Comparing nonlinear Bayesian regression-tree predictors with linear Fay-Herriot shrinkage for tract-level income.",
     "note": "The paper-linked BART-FH script identifies the 2021 ACS five-year California tract query, outcome B19013_001, and covariate tables. The public pipe-delimited B19013 file provides estimates and margins of error without requiring an API key."
@@ -98632,7 +98631,7 @@
     "paperUrl": "https://doi.org/10.3389/feduc.2024.1389165",
     "access": "open",
     "formats": [
-      "TXT"
+      "TSV"
     ],
     "properties": [
       "repository-data",
