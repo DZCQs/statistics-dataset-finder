@@ -1381,6 +1381,24 @@ export const LABEL_CANDIDATES = [
       "Check whether non-IRT score-matching approaches, such as Mantel-Haenszel and Angoff delta plots, belong under the existing item response theory parent or require a broader placement.",
       "Review existing item response theory records against that boundary before adding the public filter, so users can retrieve older eligible examples as well as new ones."
     ]
+  },
+  {
+    name: "simulation-based calibration",
+    status: "candidate",
+    proposedLevel: "low",
+    proposedParents: ["bayesian inference"],
+    definition: "Data and saved diagnostics for checking Bayesian posterior computation by comparing simulated parameter values with posterior draws or posterior rank distributions across repeated simulated observations.",
+    evidenceTerms: ["simulation-based calibration", "simulation based calibration", "posterior sbc", "prior sbc", "posterior rank diagnostic"],
+    currentEvidence: [
+      { paperId: "statcomp-sailynoja-schmitt-burkner-vehtari-posterior-sbc" },
+      { paperId: "arxiv-talts-betancourt-simpson-vehtari-gelman-sbc" },
+      { paperId: "bayesian-analysis-sbc-test-quantities" }
+    ],
+    admissionConditions: [
+      "Separate parameter-recovery calibration of posterior computation from posterior predictive checks for model fit and from forecast calibration on held-out observations.",
+      "Confirm standalone examples across approximate inference and MCMC, so the proposed child of bayesian inference is useful beyond existing mcmc diagnostics and is not confused with likelihood-free simulation-based inference.",
+      "Verify which existing records expose calibration inputs or saved ranks rather than only mentioning the diagnostic."
+    ]
   }
 ];
 

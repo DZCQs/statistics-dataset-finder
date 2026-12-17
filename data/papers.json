@@ -98825,5 +98825,620 @@
     ],
     "bestFor": "Comparing score-based invariance tests after marginal likelihood and Bayesian maximum-a-posteriori item calibration.",
     "note": "Section 5 names the psychotools MathExam14W object and compares item parameters across different exam administrations. The provider's binary object returned a compressed R-data header."
+  },
+  {
+    "id": "ijf-allen-burnello-ziegel-conditional-interval-calibration",
+    "title": "Assessing the conditional calibration of interval forecasts using decompositions of the interval score",
+    "authors": "Sam Allen, Julia Burnello, Johanna Ziegel",
+    "year": 2026,
+    "citations": 7,
+    "dataset": "Saved prediction interval bounds and observed outcomes for bicycle rentals, Facebook comments, and the STAR study",
+    "datasetUrl": "https://github.com/sallen12/CondIntCal_rep/tree/2ec8d2a7ad5ea87d090b4c11c490a7910e67f3ea/Case_Study/data",
+    "paperUrl": "https://doi.org/10.1016/j.ijforecast.2026.09.005",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "repository-data",
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "distributional regression"
+    ],
+    "bestFor": "Decomposing the interval score to compare calibration and discrimination across prediction methods.",
+    "note": "The paper links the repository. Its case-study script reads saved bounds and outcomes for three regression applications. The bicycle file returned Lower, Upper, and Obs columns. The files are not a chronological forecast archive."
+  },
+  {
+    "id": "ijf-amendola-candila-naimoli-storti-tail-combination",
+    "title": "Combining value-at-risk and expected-shortfall forecasts via the model confidence set",
+    "authors": "Alessandra Amendola, Vincenzo Candila, Antonio Naimoli, Giuseppe Storti",
+    "year": 2026,
+    "citations": 2,
+    "dataset": "Daily returns and realized volatility for nine stock indices, with a monthly policy uncertainty series",
+    "datasetUrl": "https://github.com/vincenzocandila/var_es_mcs_combinations/tree/f58c8b6f130cadcfe25bae089e9f06b5b61677f2/data",
+    "paperUrl": "https://doi.org/10.1016/j.ijforecast.2026.09.011",
+    "access": "open",
+    "formats": [
+      "RData",
+      "CSV"
+    ],
+    "properties": [
+      "repository-data",
+      "replication-data",
+      "code",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "forecast combination",
+      "time series forecasting",
+      "time series analysis"
+    ],
+    "bestFor": "Comparing joint tail-risk forecasts formed by pooling models retained by a model confidence set.",
+    "note": "The author README documents the daily return and volatility inputs and the separate uncertainty series. A byte-range request retrieved the actual compressed S&P 500 input through Git LFS, and the uncertainty CSV returned its column header."
+  },
+  {
+    "id": "ijf-carrara-azzimonti-corani-zambon-t-reconciliation",
+    "title": "Modeling uncertainty in the covariance matrix for probabilistic forecast reconciliation",
+    "authors": "Chiara Carrara, Dario Azzimonti, Giorgio Corani, Lorenzo Zambon",
+    "year": 2026,
+    "citations": 1,
+    "dataset": "Swiss and Australian tourism time series with aggregation matrices for forecast reconciliation",
+    "datasetUrl": "https://github.com/CarraraChiara/t-Rec/tree/275831d289ca1bc88a4df9cd2588754a60301d22/data",
+    "paperUrl": "https://doi.org/10.1016/j.ijforecast.2026.07.003",
+    "access": "open",
+    "formats": [
+      "RDS",
+      "CSV"
+    ],
+    "properties": [
+      "repository-data",
+      "replication-data",
+      "code",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "hierarchical forecasting",
+      "probabilistic time series forecasting",
+      "time series forecasting",
+      "time series analysis",
+      "bayesian inference"
+    ],
+    "bestFor": "Evaluating how covariance uncertainty affects coherent predictive distributions across tourism aggregates.",
+    "note": "The repository identifies three Section 5 datasets with their aggregation matrices. The prepared Swiss series returned a compressed R object. This is reconciliation across groups, not pooling alternative forecasts for one target."
+  },
+  {
+    "id": "ijf-artemova-blasques-koopman-zhang-flexible-window",
+    "title": "On the use of flexible rolling-window estimation for macroeconomic forecasting",
+    "authors": "Mariia Artemova, Francisco Blasques, Siem Jan Koopman, Zhaokun Zhang",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "FRED monthly U.S. payroll, unemployment, capacity utilization, production, recession-indicator, and Sahm Rule series",
+    "datasetUrl": "https://github.com/martemova/flexible-rolling-window/tree/01a6109e32c090a1d620daf0ac1ebb64798e3339/data",
+    "paperUrl": "https://doi.org/10.1016/j.ijforecast.2026.07.005",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "repository-data",
+      "replication-data",
+      "code",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "time series forecasting",
+      "time series analysis"
+    ],
+    "bestFor": "Comparing autoregressive forecasts that weight earlier observations differently across business-cycle conditions.",
+    "note": "The repository contains macro_data.csv and a separate USREC.csv recession indicator. The main CSV returned a date column and all five named series. The rolling window weights observations; the paper does not pool forecasts as its main method."
+  },
+  {
+    "id": "arxiv-zambon-azzimonti-corani-e2etd-m5",
+    "title": "End-to-end probabilistic hierarchical forecasting of large hierarchies via probabilistic top-down",
+    "authors": "Lorenzo Zambon, Dario Azzimonti, Giorgio Corani",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "M5 held-out store-item sales and evaluation weights used in the hierarchical forecasting comparison",
+    "datasetUrl": "https://github.com/anonymoussubmission593-hub/e2eTD/tree/9436969b90345ee3f6d1361eb7614cccad5a3e06/M5/raw_data",
+    "paperUrl": "https://arxiv.org/abs/2606.26774",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "repository-data",
+      "replication-data",
+      "code",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "hierarchical forecasting",
+      "probabilistic time series forecasting",
+      "forecasting competitions",
+      "time series forecasting",
+      "time series analysis"
+    ],
+    "bestFor": "Evaluating coherent prediction distributions at several levels of a large retail hierarchy.",
+    "note": "The paper links this repository. The included test file returned item, store, and held-out sales columns. Training sales and calendar files are separate competition downloads; the link provides the evaluation slice, not the complete experiment."
+  },
+  {
+    "id": "statcomp-sailynoja-schmitt-burkner-vehtari-posterior-sbc",
+    "title": "Posterior SBC: simulation-based calibration checking conditional on data",
+    "authors": "Teemu Säilynoja, Marvin Schmitt, Paul-Christian Bürkner, Aki Vehtari",
+    "year": 2026,
+    "citations": 22,
+    "dataset": "Hudson Bay annual pelt counts and saved posterior calibration results for the paper's case studies",
+    "datasetUrl": "https://github.com/TeemuSailynoja/posterior-sbc/tree/e19f2792eab5707f59fd969e2917ccf8f5369460",
+    "paperUrl": "https://doi.org/10.1007/s11222-026-10825-9",
+    "access": "open",
+    "formats": [
+      "CSV",
+      "RDS"
+    ],
+    "properties": [
+      "repository-data",
+      "replication-data",
+      "time-series-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "bayesian inference",
+      "mcmc diagnostics",
+      "probabilistic programming",
+      "bayesian hierarchical models",
+      "multilevel modeling"
+    ],
+    "bestFor": "Comparing prior and data-conditional simulation-based calibration for hierarchical and dynamic Bayesian models.",
+    "note": "The paper links the repository and uses the historical CSV in its Lotka-Volterra case study. The repository also provides saved ranks and fit results; the pelt CSV and a compressed hierarchical calibration object were checked."
+  },
+  {
+    "id": "icml-zaffran-feron-goude-josse-dieuleveut-adaptive-conformal",
+    "title": "Adaptive Conformal Predictions for Time Series",
+    "authors": "Margaux Zaffran, Olivier Féron, Yannig Goude, Julie Josse, Aymeric Dieuleveut",
+    "year": 2022,
+    "citations": 433,
+    "dataset": "Hourly French electricity spot prices and explanatory variables for the 2016-2019 forecasting example",
+    "datasetUrl": "https://github.com/mzaffran/AdaptiveConformalPredictionsTimeSeries/blob/131656fe4c25251bad745f52db3c2d7cb1c24bbb/data_prices/Prices_2016_2019_extract.csv",
+    "paperUrl": "https://proceedings.mlr.press/v162/zaffran22a.html",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "repository-data",
+      "replication-data",
+      "time-series-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "conformal prediction",
+      "time series forecasting",
+      "time series analysis",
+      "forecast combination"
+    ],
+    "bestFor": "Comparing adaptive conformal intervals and online aggregation of interval forecasts for day-ahead electricity prices.",
+    "note": "The article's repository supplies the prepared spot-price extract from the French power system. The CSV exposes the spot price, calendar indicators, and lagged covariates used in the application."
+  },
+  {
+    "id": "mlj-schlembach-smirnov-koprinska-winands-multistep-conformal",
+    "title": "Conformal multistep-ahead multivariate time-series forecasting",
+    "authors": "Filip Schlembach, Evgueni Smirnov, Irena Koprinska, Mark H. M. Winands",
+    "year": 2025,
+    "citations": 25,
+    "dataset": "Ten-minute electricity consumption for three distribution zones in Tetouan, with weather measurements",
+    "datasetUrl": "https://archive.ics.uci.edu/dataset/849/power+consumption+of+tetouan+city",
+    "paperUrl": "https://doi.org/10.1007/s10994-024-06722-9",
+    "access": "open",
+    "formats": [
+      "CSV",
+      "ZIP"
+    ],
+    "properties": [
+      "external-data",
+      "existing-dataset",
+      "time-series-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "conformal prediction",
+      "time series forecasting",
+      "time series analysis"
+    ],
+    "bestFor": "Assessing joint prediction-region coverage over several series and forecast horizons.",
+    "note": "The paper's data statement links the UCI Tetouan release. The provider's download returned a ZIP header. The distinct ELEC2 application is listed separately in the paper; this link is to the Tetouan input."
+  },
+  {
+    "id": "nber-childers-fernandez-villaverde-perla-rackauckas-wu-hmc",
+    "title": "Differentiable State-Space Models and Hamiltonian Monte Carlo Estimation",
+    "authors": "David Childers, Jesús Fernández-Villaverde, Jesse Perla, Christopher Rackauckas, Peifan Wu",
+    "year": 2022,
+    "citations": 13,
+    "dataset": "Saved simulated observations and shocks for real-business-cycle and small open-economy state-space models",
+    "datasetUrl": "https://github.com/HighDimensionalEconLab/HMCExamples.jl/tree/7d4bd8456d8a99903c58f6394e367a266c092e6c/data",
+    "paperUrl": "https://doi.org/10.3386/w30573",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "repository-data",
+      "replication-data",
+      "simulation-data",
+      "time-series-data",
+      "code",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "bayesian inference",
+      "mcmc diagnostics",
+      "time series analysis"
+    ],
+    "bestFor": "Comparing sampler efficiency and joint state-parameter inference for dynamic economic models.",
+    "note": "The NBER paper names the HMCExamples.jl repository. Its simulation data folder contains observations and shock fixtures. A read of rbc_1_200.csv returned numeric consumption and investment observations."
+  },
+  {
+    "id": "ee-altansukh-osborn-forecast-structural-break",
+    "title": "Using structural break inference for forecasting time series",
+    "authors": "Gantungalag Altansukh, Denise R. Osborn",
+    "year": 2022,
+    "citations": 11,
+    "dataset": "Quarterly U.S. labor productivity growth in nonfarm business, manufacturing, and durable-goods manufacturing",
+    "datasetUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PRS85006091,PRS30006092,PRS31006092",
+    "paperUrl": "https://doi.org/10.1007/s00181-021-02137-w",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "external-data",
+      "existing-dataset",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "forecast combination",
+      "change point detection",
+      "time series forecasting",
+      "time series analysis"
+    ],
+    "bestFor": "Averaging forecasts over estimation windows selected using confidence sets for structural-break dates.",
+    "note": "The article provides all three FRED series identifiers, and their joint CSV returned all three columns. FRED serves the current revised observations rather than an archived vintage of the authors' sample."
+  },
+  {
+    "id": "arxiv-talts-betancourt-simpson-vehtari-gelman-sbc",
+    "title": "Validating Bayesian Inference Algorithms with Simulation-Based Calibration",
+    "authors": "Sean Talts, Michael Betancourt, Daniel Simpson, Aki Vehtari, Andrew Gelman",
+    "year": 2018,
+    "citations": 678,
+    "dataset": "Saved simulation-based calibration outputs for the INLA approximation example",
+    "datasetUrl": "https://github.com/seantalts/simulation-based-calibration/blob/7ace506c903cd12fee36d7f59f76ee94ea9b4070/Rsbc/output_sbc_inla.RData",
+    "paperUrl": "https://arxiv.org/abs/1804.06788",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "repository-data",
+      "replication-data",
+      "simulation-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "bayesian inference"
+    ],
+    "bestFor": "Checking posterior approximation calibration and interpreting ranks from repeated simulations.",
+    "note": "The author plot script reads this compressed R workspace directly. It supplies calibration output for the INLA approximation rather than original survey microdata or saved Markov chains."
+  },
+  {
+    "id": "icml-robnik-cohngordon-seljak-hmc-metropolis",
+    "title": "Practical and Scalable Hamiltonian Monte Carlo Without the Metropolis Test",
+    "authors": "Jakob Robnik, Reuben Cohn-Gordon, Uroš Seljak",
+    "year": 2026,
+    "citations": 9,
+    "dataset": "Statlog German Credit numeric data used in the sparse logistic sampling benchmark",
+    "datasetUrl": "https://archive.ics.uci.edu/dataset/144/statlog+german+credit+data",
+    "paperUrl": "https://proceedings.mlr.press/v306/robnik26a.html",
+    "access": "open",
+    "formats": [
+      "TXT",
+      "ZIP"
+    ],
+    "properties": [
+      "external-data",
+      "existing-dataset",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "bayesian inference",
+      "mcmc diagnostics",
+      "bayesian hierarchical models",
+      "multilevel modeling",
+      "high-dimensional statistics"
+    ],
+    "bestFor": "Measuring finite-step bias and computational effort of unadjusted samplers on a hierarchical regression posterior.",
+    "note": "Appendix F.1 identifies the Inference Gym sparse model based on German Credit numeric data. The UCI archive returned a ZIP header; it supplies raw features and outcomes before the benchmark's transformations."
+  },
+  {
+    "id": "icml-kim-xu-gardner-campbell-greedy-smc",
+    "title": "Tuning Sequential Monte Carlo Samplers via Greedy Incremental Divergence Minimization",
+    "authors": "Kyurae Kim, Zuheng Xu, Jacob R. Gardner, Trevor Campbell",
+    "year": 2025,
+    "citations": 10,
+    "dataset": "Inference Gym's saved simulated Brownian-motion sequence with ten missing middle observations",
+    "datasetUrl": "https://github.com/tensorflow/probability/blob/df8c454f10495cc8584d0540e202911b61bce312/spinoffs/inference_gym/inference_gym/internal/datasets/brownian_motion_missing_middle_observations.py",
+    "paperUrl": "https://proceedings.mlr.press/v267/kim25ak.html",
+    "access": "open",
+    "formats": [
+      "python"
+    ],
+    "properties": [
+      "external-data",
+      "existing-dataset",
+      "simulation-data",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "bayesian inference",
+      "time series analysis",
+      "missing data"
+    ],
+    "bestFor": "Comparing sampler tuning for log-normalizing-constant estimation and computational cost on a model with missing observations.",
+    "note": "The benchmark appendix identifies the 32-dimensional Inference Gym Brownian example. The package ships the observed sequence as literal values with a missing middle segment. The link is to this input, not the full set of paper benchmarks."
+  },
+  {
+    "id": "jbes-capistran-timmermann-expert-entry-exit",
+    "title": "Forecast Combination With Entry and Exit of Experts",
+    "authors": "Carlos Capistrán, Allan Timmermann",
+    "year": 2009,
+    "citations": 130,
+    "dataset": "U.S. Survey of Professional Forecasters: quarterly individual forecasts and forecaster identifiers",
+    "datasetUrl": "https://www.philadelphiafed.org/surveys-and-data/real-time-data-research/individual-forecasts",
+    "paperUrl": "https://doi.org/10.1198/jbes.2009.07211",
+    "access": "open",
+    "formats": [
+      "XLSX"
+    ],
+    "properties": [
+      "external-data",
+      "existing-dataset",
+      "survey-data",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "forecast combination",
+      "time series forecasting",
+      "time series analysis",
+      "missing data",
+      "panel data methods",
+      "longitudinal data analysis"
+    ],
+    "bestFor": "Pooling forecasts when contributors enter, exit, or skip individual reporting periods.",
+    "note": "The paper identifies the Philadelphia Fed survey. The provider's SPFmicrodata.xlsx download returned the Excel archive header. The current release extends beyond the paper's historical evaluation sample."
+  },
+  {
+    "id": "jae-garratt-vahey-zhang-oil-combination",
+    "title": "Real-time forecast combinations for the oil price",
+    "authors": "Anthony Garratt, Shaun P. Vahey, Yunyi Zhang",
+    "year": 2019,
+    "citations": 40,
+    "dataset": "Replication archive for real-time crude oil price forecasts, including Brent and oil futures inputs",
+    "datasetUrl": "https://github.com/YunyiJake/Real-time-data-set-for-forecasting-crude-oil-prices/blob/d22c292bd05b26cd8852d7a3be6430d09b86b77a/GVZ_Oil_Price_Forecasting.zip",
+    "paperUrl": "https://doi.org/10.1002/jae.2673",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "MAT files"
+    ],
+    "properties": [
+      "repository-data",
+      "replication-data",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "forecast combination",
+      "time series forecasting",
+      "time series analysis"
+    ],
+    "bestFor": "Comparing combinations of real-time oil price models using data available at the forecast date.",
+    "note": "The author's repository names this paper and supplies a separate replication ZIP. The archive lists the 2018 vintage data and oil-futures forecasts as MATLAB files. The publisher also links a JAE data archive."
+  },
+  {
+    "id": "jds-hitz-davis-samorodnitsky-discrete-extremes",
+    "title": "Discrete Extremes",
+    "authors": "Adrien S. Hitz, Richard A. Davis, Gennady Samorodnitsky",
+    "year": 2024,
+    "citations": 30,
+    "dataset": "Counts of tornadoes per U.S. outbreak, grouped by year",
+    "datasetUrl": "https://github.com/adhi1000/discrete_extremes/blob/2b0fcc1d1f7346e5ee69ee6639b02cf532c5e3b2/outbreakdata1950_2015.txt",
+    "paperUrl": "https://doi.org/10.6339/24-JDS1120",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "repository-data",
+      "replication-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "extreme value analysis"
+    ],
+    "bestFor": "Comparing discrete generalized Pareto models for threshold exceedances in outbreak counts.",
+    "note": "The journal links the author file, which gives tornado counts for individual outbreaks grouped by year. Section 4 models 435 outbreaks with at least 12 intense tornadoes in 1965-2015; the file also includes earlier years and smaller outbreaks."
+  },
+  {
+    "id": "nhess-collings-et-al-tails-coastal-levels",
+    "title": "Automated tail-informed threshold selection for extreme coastal sea levels",
+    "authors": "Thomas P. Collings, Callum J. R. Murphy-Barltrop, Conor Murphy, Ivan D. Haigh, Paul D. Bates, Niall D. Quinn",
+    "year": 2025,
+    "citations": 8,
+    "dataset": "Detrended and declustered sea-level observations from the Dauphin Island tide gauge",
+    "datasetUrl": "https://github.com/callumbarltrop/TAILS/blob/8d124dd0bc3dac010b49884667f66e88875b8628/ExampleDataset/dauphin_island_detren_declust.csv",
+    "paperUrl": "https://doi.org/10.5194/nhess-25-4545-2025",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "repository-data",
+      "example-data",
+      "time-series-data",
+      "code",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "extreme value analysis"
+    ],
+    "bestFor": "Choosing a peaks-over-threshold cutoff and checking the sensitivity of coastal return levels.",
+    "note": "The paper links this author example. The CSV returned timestamps and sea levels. It is not the full set of gauges used for the paper; the article gives separate request instructions for that dataset."
+  },
+  {
+    "id": "tech-murphy-tawn-varty-automated-threshold-nidd",
+    "title": "Automated Threshold Selection and Associated Inference Uncertainty for Univariate Extremes",
+    "authors": "Conor Murphy, Jonathan A. Tawn, Zak Varty",
+    "year": 2025,
+    "citations": 65,
+    "dataset": "154 River Nidd storm-event peak flows above 65 cubic meters per second, 1934-1969",
+    "datasetUrl": "https://github.com/cran/evir/blob/74d68b6c8a53f1d9e35a08277a20d2beb781534b/data/nidd.thresh.rda",
+    "paperUrl": "https://doi.org/10.1080/00401706.2024.2421744",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "existing-dataset",
+      "example-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "extreme value analysis",
+      "resampling methods"
+    ],
+    "bestFor": "Comparing automated threshold choices and propagating threshold uncertainty into return-level intervals.",
+    "note": "Section 7 names this River Nidd series. The evir package documents the thresholded vector, and the pinned data object returned a compressed R header. This paper is distinct from the other River Nidd applications in the catalog."
+  },
+  {
+    "id": "spasta-xu-genton-tukey-max-stable-rainfall",
+    "title": "Tukey max-stable processes for spatial extremes",
+    "authors": "Ganggang Xu, Marc G. Genton",
+    "year": 2016,
+    "citations": 17,
+    "dataset": "Summer daily rainfall maxima at 79 Swiss stations from 1962 to 2008",
+    "datasetUrl": "https://github.com/cran/SpatialExtremes/blob/9df4b8e6d8eb7042621d46fba6125dbf4f35787b/data/rainfall.RData",
+    "paperUrl": "https://doi.org/10.1016/j.spasta.2016.09.002",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "existing-dataset",
+      "spatial-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "extreme value analysis",
+      "spatial statistics"
+    ],
+    "bestFor": "Fitting max-stable models to rainfall maxima and comparing spatial extremal dependence.",
+    "note": "The rainfall example uses the SpatialExtremes object documented by CRAN. The package file returned a compressed R header. The same observations support several distinct approaches in the catalog."
+  },
+  {
+    "id": "jhydrol-smith-rlargest-venice-sea-level",
+    "title": "Extreme value theory based on the r largest annual events",
+    "authors": "Richard L. Smith",
+    "year": 1986,
+    "citations": 238,
+    "dataset": "Largest measured Venice sea levels within each year from 1931 through 1981",
+    "datasetUrl": "https://github.com/cran/evd/blob/d42be7d4de5bc5e0a0ee126bf4d31fce3b30de2c/data/venice.rda",
+    "paperUrl": "https://doi.org/10.1016/0022-1694(86)90004-1",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "existing-dataset",
+      "example-data",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "extreme value analysis"
+    ],
+    "bestFor": "Comparing estimates based on annual maxima with estimates based on several upper order statistics per year.",
+    "note": "The evd manual cites this paper and describes the Venice series. A request to its pinned package file returned a compressed binary header. The data contain ranked annual extremes, not a continuous gauge signal."
+  },
+  {
+    "id": "os-taylor-uk-tidal-day-maxima",
+    "title": "Evaluation of Extreme Sea-Levels and Flood Return Period using Tidal Day Maxima at Coastal Locations in the United Kingdom",
+    "authors": "Stephen E. Taylor",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Quality-checked historical sea-level measurements from the UK National Tide Gauge Network",
+    "datasetUrl": "https://www.bodc.ac.uk/data/hosted_data_systems/sea_level/uk_tide_gauge_network/processed/",
+    "paperUrl": "https://doi.org/10.5194/os-22-749-2026",
+    "access": "credentialed",
+    "formats": [
+      "TXT",
+      "ZIP"
+    ],
+    "properties": [
+      "external-data",
+      "existing-dataset",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "extreme value analysis"
+    ],
+    "bestFor": "Comparing tidal-day maxima and independent surge-event approaches to estimating extreme coastal return levels.",
+    "note": "The paper identifies BODC archive rn-1404_1665015159451.zip, with files dated 11 October 2022. The application uses hourly or 15-minute records from 39 gauges. BODC lists historical files after free registration; the original ZIP was not downloaded."
   }
 ]
