@@ -99440,5 +99440,655 @@
     ],
     "bestFor": "Comparing tidal-day maxima and independent surge-event approaches to estimating extreme coastal return levels.",
     "note": "The paper identifies BODC archive rn-1404_1665015159451.zip, with files dated 11 October 2022. The application uses hourly or 15-minute records from 39 gauges. BODC lists historical files after free registration; the original ZIP was not downloaded."
+  },
+  {
+    "id": "sciadv-aklin-offgrid-solar-india",
+    "title": "Does basic energy access generate socioeconomic benefits? A field experiment with off-grid solar power in India",
+    "authors": "Michaël Aklin, Patrick Bayer, S. P. Harish, Johannes Urpelainen",
+    "year": 2017,
+    "citations": 140,
+    "dataset": "Household field experiment on off-grid solar access in rural India, with census extracts",
+    "datasetUrl": "https://doi.org/10.7910/DVN/QXKPHH",
+    "paperUrl": "https://doi.org/10.1126/sciadv.1602153",
+    "access": "open",
+    "formats": [
+      "TSV",
+      "Stata data"
+    ],
+    "properties": [
+      "experimental-data",
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "causal inference",
+      "randomized experiments",
+      "treatment effect estimation"
+    ],
+    "bestFor": "Estimating household outcomes after randomized provision of basic energy access.",
+    "note": "Harvard Dataverse supplies raw and final experimental tables plus separate census inputs. The final table and census files responded to anonymous range requests."
+  },
+  {
+    "id": "worlddev-scartascini-zamora-foi",
+    "title": "Increasing responsiveness of civil servants. A field experiment on freedom of information compliance",
+    "authors": "Carlos Scartascini, Paula Zamora",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Buenos Aires freedom-of-information field experiment with redesigned notices and civil-servant compliance outcomes",
+    "datasetUrl": "https://doi.org/10.7910/DVN/CTL5RP",
+    "paperUrl": "https://doi.org/10.1016/j.worlddev.2026.107403",
+    "access": "open",
+    "formats": [
+      "TSV"
+    ],
+    "properties": [
+      "experimental-data",
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "causal inference",
+      "randomized experiments",
+      "treatment effect estimation"
+    ],
+    "bestFor": "Estimating effects of randomized changes to public-sector request notices.",
+    "note": "Harvard Dataverse supplies original and final civil-servant tables and separate randomization-inference tables. The original and final tables returned data bytes."
+  },
+  {
+    "id": "jxb-dueri-wheat-sowing-density",
+    "title": "Simulation of winter wheat response to variable sowing dates and densities in a high-yielding environment",
+    "authors": "Sibylle Dueri, Hamish Brown, Senthold Asseng, Frank Ewert, Heidi Webber, Mike George, Rob Craigie, Jose Rafael Guarin, Diego N. L. Pequeno, Tommaso Stella, Mukhtar Ahmed, Phillip D. Alderman, Bruno Basso, Andres G. Berger, Gennady Bracho-Mujica, Davide Cammarano, Yi Chen, Benjamin Dumont, Ehsan Eyshi Rezaei, Elias Fereres, Roberto Ferrise, Thomas Gaiser, Yujing Gao, Margarita Garcia-Vila, Sebastian Gayler, Zvi Hochman, Gerrit Hoogenboom, Kurt C. Kersebaum, Claas Nendel, Jørgen E. Olesen, Gloria Padovan, Taru Palosuo, Eckart Priesack, Johannes W. M. Pullens, Alfredo Rodríguez, Reimund P. Rötter, Margarita Ruiz Ramos, Mikhail A. Semenov, Nimai Senapati, Stefan Siebert, Amit Kumar Srivastava, Claudio Stöckle, Iwan Supit, Fulu Tao, Peter Thorburn, Enli Wang, Tobias Karl David Weber, Liujun Xiao, Chuang Zhao, Jin Zhao, Zhigan Zhao, Yan Zhu, Pierre Martre",
+    "year": 2022,
+    "citations": 53,
+    "dataset": "AgMIP-Wheat field measurements for sowing-date and sowing-density combinations at two New Zealand farms over six seasons",
+    "datasetUrl": "https://doi.org/10.7910/DVN/XA4VA2",
+    "paperUrl": "https://doi.org/10.1093/jxb/erac221",
+    "access": "open",
+    "formats": [
+      "XLSX",
+      "TXT"
+    ],
+    "properties": [
+      "experimental-data",
+      "existing-dataset",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "factorial experimental design"
+    ],
+    "bestFor": "Studying how responses to combinations of sowing date and density vary across sites and seasons.",
+    "note": "The Dataverse workbook returned an XLSX header. Its documentation describes observed plot, weather, management, and crop variables used to evaluate 29 crop models. The link is for field inputs, not a complete archive of all model implementations."
+  },
+  {
+    "id": "pnas-braganca-brazil-pasture-extension",
+    "title": "Extension services can promote pasture restoration: Evidence from Brazil’s low carbon agriculture plan",
+    "authors": "Arthur Bragança, Peter Newton, Avery Cohn, Juliano Assunção, Cristiane Camboim, Diego de Faveri, Barbara Farinelli, Viviana M. E. Perego, Mateus Tavares, Janei Resende, Sidney de Medeiros, Timothy D. Searchinger",
+    "year": 2022,
+    "citations": 53,
+    "dataset": "Brazilian pasture restoration trial with producer data, treatment assignments, and program records",
+    "datasetUrl": "https://doi.org/10.7910/DVN/TVXT5Y",
+    "paperUrl": "https://doi.org/10.1073/pnas.2114913119",
+    "access": "open",
+    "formats": [
+      "TSV"
+    ],
+    "properties": [
+      "experimental-data",
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "causal inference",
+      "randomized experiments",
+      "treatment effect estimation"
+    ],
+    "bestFor": "Comparing effects of agricultural training and technical assistance on management practices and productivity.",
+    "note": "The public replication deposit includes research and administrative tables. The project base table and data.tab returned data bytes."
+  },
+  {
+    "id": "jeps-loewen-mackenzie-service-representation",
+    "title": "Service Representation in a Federal System: A Field Experiment",
+    "authors": "Peter John Loewen, Michael Kenneth MacKenzie",
+    "year": 2019,
+    "citations": 11,
+    "dataset": "Redacted response data from two constituent-assistance requests sent to each of 202 Canadian politicians",
+    "datasetUrl": "https://doi.org/10.7910/DVN/KROGFV",
+    "paperUrl": "https://doi.org/10.1017/xps.2018.21",
+    "access": "open",
+    "formats": [
+      "Stata data"
+    ],
+    "properties": [
+      "experimental-data",
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "causal inference",
+      "randomized experiments",
+      "treatment effect estimation"
+    ],
+    "bestFor": "Analyzing an audit experiment with multiple requests to the same recipient.",
+    "note": "The paper links this deposit. The public Stata file returned a binary header; the deposit notes that some material was redacted to protect subjects."
+  },
+  {
+    "id": "jeps-persson-deliberative-education",
+    "title": "Does Deliberative Education Increase Civic Competence? Results from a Field Experiment",
+    "authors": "Mikael Persson, Klas Andersson, Pär Zetterberg, Joakim Ekman, Simon Lundin",
+    "year": 2020,
+    "citations": 29,
+    "dataset": "Civic competence outcomes and grades for a Swedish classroom experiment comparing two teaching approaches",
+    "datasetUrl": "https://doi.org/10.7910/DVN/UMRAM7",
+    "paperUrl": "https://doi.org/10.1017/xps.2019.29",
+    "access": "open",
+    "formats": [
+      "TSV"
+    ],
+    "properties": [
+      "clustered-data",
+      "experimental-data",
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "causal inference",
+      "randomized experiments",
+      "treatment effect estimation"
+    ],
+    "bestFor": "Studying intervention effects with student outcomes grouped in 59 classrooms.",
+    "note": "The journal links the exact deposit. The main student table and classroom grades table both returned data bytes."
+  },
+  {
+    "id": "prq-ingham-levin-minipublic",
+    "title": "Can Deliberative Minipublics Influence Public Opinion? Theory and Experimental Evidence",
+    "authors": "Sean Ingham, Ines Levin",
+    "year": 2018,
+    "citations": 34,
+    "dataset": "Survey experiment on exposure to a deliberative group’s conclusions about a policy proposal",
+    "datasetUrl": "https://doi.org/10.7910/DVN/HL8HCA",
+    "paperUrl": "https://doi.org/10.1177/1065912918755508",
+    "access": "open",
+    "formats": [
+      "TSV"
+    ],
+    "properties": [
+      "survey-experiment-data",
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "causal inference",
+      "randomized experiments",
+      "treatment effect estimation",
+      "survey methodology",
+      "survey experiments"
+    ],
+    "bestFor": "Estimating responses to randomized information about a deliberative group’s policy recommendation.",
+    "note": "The linked replication deposit identifies the journal paper, and its dlexpdata.tab file returned data bytes."
+  },
+  {
+    "id": "srep-aguilar-forest-carbon-did",
+    "title": "Impacts of the US southeast wood pellet industry on local forest carbon stocks",
+    "authors": "Francisco X. Aguilar, Houston Sudekum, Ronald McGarvey, Benjamin Knapp, Grant Domke, Consuelo Brandeis",
+    "year": 2022,
+    "citations": 20,
+    "dataset": "US forest inventory carbon tables before and after propensity score matching at two wood procurement distances",
+    "datasetUrl": "https://doi.org/10.7910/DVN/IHTZYC",
+    "paperUrl": "https://doi.org/10.1038/s41598-022-23870-x",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "derived-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "causal inference",
+      "treatment effect estimation",
+      "quasi-experimental designs",
+      "difference-in-differences",
+      "propensity score methods"
+    ],
+    "bestFor": "Comparing post-matching difference-in-differences estimates under alternative definitions of exposure.",
+    "note": "The archive README identifies two pre-matching tables and two post-matching examples. Both matched CSVs returned data bytes. The post-matching files use one comparison observation per treated plot."
+  },
+  {
+    "id": "jar-krueger-mandatory-esg-disclosure",
+    "title": "The Effects of Mandatory ESG Disclosure Around the World",
+    "authors": "Philipp Krueger, Zacharias Sautner, Dragon Yongjun Tang, Rui Zhong",
+    "year": 2024,
+    "citations": 609,
+    "dataset": "Country-level spreadsheet of mandatory environmental, social, and governance disclosure policies and adoption timing",
+    "datasetUrl": "https://doi.org/10.7910/DVN/TKARK0",
+    "paperUrl": "https://doi.org/10.1111/1475-679X.12548",
+    "access": "open",
+    "formats": [
+      "XLSX"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "causal inference",
+      "treatment effect estimation",
+      "quasi-experimental designs",
+      "difference-in-differences"
+    ],
+    "bestFor": "Building treatment timing for a staggered difference-in-differences analysis of disclosure mandates.",
+    "note": "The Dataverse copy of the policy workbook returned an XLSX header. The paper also points to OSF project syn8t. The workbook supplies the treatment dates; re-estimating liquidity effects requires a separate firm-level panel."
+  },
+  {
+    "id": "pa-brugarolas-miller-poll-release-rd",
+    "title": "The Causal Effect of Polls on Turnout Intention: A Local Randomization Regression Discontinuity Approach",
+    "authors": "Pablo Brugarolas, Luis Miller",
+    "year": 2021,
+    "citations": 8,
+    "dataset": "Spanish pre-election interviews around the release of a national poll, with alternate analysis windows",
+    "datasetUrl": "https://doi.org/10.7910/DVN/LBEWBR",
+    "paperUrl": "https://doi.org/10.1017/pan.2020.50",
+    "access": "open",
+    "formats": [
+      "TSV"
+    ],
+    "properties": [
+      "survey-data",
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "causal inference",
+      "treatment effect estimation",
+      "quasi-experimental designs",
+      "regression discontinuity designs"
+    ],
+    "bestFor": "Comparing local-randomization regression discontinuity estimates and placebo checks across windows.",
+    "note": "The Dataverse deposit names the journal article and supplies separate samples for different windows. Two window-specific tables returned data bytes."
+  },
+  {
+    "id": "ejpe-leigh-gubernatorial-partisanship-rd",
+    "title": "Estimating the impact of gubernatorial partisanship on policy settings and economic outcomes: A regression discontinuity approach",
+    "authors": "Andrew Leigh",
+    "year": 2008,
+    "citations": 148,
+    "dataset": "US state panel from 1941–2002 with gubernatorial election results, policy settings, and economic outcomes",
+    "datasetUrl": "https://doi.org/10.7910/DVN/JPDQ5P",
+    "paperUrl": "https://doi.org/10.1016/j.ejpoleco.2007.06.003",
+    "access": "open",
+    "formats": [
+      "TSV"
+    ],
+    "properties": [
+      "panel-data",
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "causal inference",
+      "treatment effect estimation",
+      "quasi-experimental designs",
+      "regression discontinuity designs",
+      "panel data methods",
+      "longitudinal data analysis"
+    ],
+    "bestFor": "Estimating policy effects around close governor elections across multiple outcomes.",
+    "note": "The Dataverse deposit identifies the author’s article and its state panel. The partisanship_for_web.tab table returned data bytes."
+  },
+  {
+    "id": "jop-holbein-rangel-compulsory-voting-rd",
+    "title": "Does Voting Have Upstream and Downstream Consequences? Regression Discontinuity Tests of the Transformative Voting Hypothesis",
+    "authors": "John B. Holbein, Marcos A. Rangel",
+    "year": 2020,
+    "citations": 46,
+    "dataset": "Public Brazilian ENEM analysis data for regression discontinuity tests of compulsory voting",
+    "datasetUrl": "https://doi.org/10.7910/DVN/N4RK1D",
+    "paperUrl": "https://doi.org/10.1086/707859",
+    "access": "open",
+    "formats": [
+      "TSV"
+    ],
+    "properties": [
+      "replication-data",
+      "existing-dataset",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "causal inference",
+      "treatment effect estimation",
+      "quasi-experimental designs",
+      "regression discontinuity designs"
+    ],
+    "bestFor": "Studying age-based eligibility cutoffs with education and civic outcomes.",
+    "note": "The open Brazilian analysis table returned data bytes. The paper also analyzes proprietary US ACT records, which the deposit does not make available."
+  },
+  {
+    "id": "ajps-marshall-politician-characteristics-rd",
+    "title": "Can Close Election Regression Discontinuity Designs Identify Effects of Winning Politician Characteristics?",
+    "authors": "John Marshall",
+    "year": 2024,
+    "citations": 66,
+    "dataset": "Author-coded review of published close-election regression discontinuity studies targeting politician characteristics",
+    "datasetUrl": "https://doi.org/10.7910/DVN/4MZQYH",
+    "paperUrl": "https://doi.org/10.1111/ajps.12741",
+    "access": "open",
+    "formats": [
+      "TSV"
+    ],
+    "properties": [
+      "coded-literature-data",
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "causal inference",
+      "treatment effect estimation",
+      "quasi-experimental designs",
+      "regression discontinuity designs"
+    ],
+    "bestFor": "Inspecting how published close-election designs address potential bias when candidate traits affect vote margins.",
+    "note": "The public table supports the article’s literature summary in Table 1. It does not contain election returns or outcome data for re-estimating the studies it codes."
+  },
+  {
+    "id": "ssrn-mitts-jobs-act-community-banks-rd",
+    "title": "Did the JOBS Act Benefit Community Banks? A Regression Discontinuity Study",
+    "authors": "Joshua Mitts",
+    "year": 2013,
+    "citations": 3,
+    "dataset": "Records from 187 community banks for analysis of a shareholder threshold changed by the 2012 JOBS Act",
+    "datasetUrl": "https://doi.org/10.7910/DVN/Q2OHRH",
+    "paperUrl": "https://doi.org/10.2139/ssrn.2233502",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "preprint",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "causal inference",
+      "treatment effect estimation",
+      "quasi-experimental designs",
+      "regression discontinuity designs"
+    ],
+    "bestFor": "Studying effects of deregistration when eligibility changes at a shareholder-count cutoff.",
+    "note": "The Harvard Dataverse record matches the paper’s title and describes its threshold. The dsbanksfull.csv file returned data bytes."
+  },
+  {
+    "id": "ajps-glynn-kashin-frontdoor-did",
+    "title": "Front-Door Difference-in-Differences Estimators",
+    "authors": "Adam N. Glynn, Konstantin Kashin",
+    "year": 2017,
+    "citations": 21,
+    "dataset": "National Job Training Partnership Act study data and processed Florida early-voting transition counts",
+    "datasetUrl": "https://doi.org/10.7910/DVN/XZFHCP",
+    "paperUrl": "https://doi.org/10.1111/ajps.12311",
+    "access": "open",
+    "formats": [
+      "TSV",
+      "ZIP",
+      "RData"
+    ],
+    "properties": [
+      "replication-data",
+      "existing-dataset",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "causal inference",
+      "treatment effect estimation",
+      "quasi-experimental designs",
+      "difference-in-differences"
+    ],
+    "bestFor": "Comparing front-door difference-in-differences estimates with a randomized job-training benchmark.",
+    "note": "Dataverse returned bytes for jtpa.tab and a ZIP header for the replication archive. The README lists transition_array.RData for the Florida application and documents how to obtain raw voter records, which the archive does not include."
+  },
+  {
+    "id": "pa-li-strezhnev-imputation-did-pretrends",
+    "title": "Benchmarking Parallel Trends Violations in Regression Imputation Difference-in-Differences",
+    "authors": "Zikai Li, Anton Strezhnev",
+    "year": 2026,
+    "citations": 4,
+    "dataset": "County- and city-level analysis data and stored simulations for pre-trend diagnostics under staggered adoption",
+    "datasetUrl": "https://doi.org/10.7910/DVN/NSBY2L",
+    "paperUrl": "https://doi.org/10.1017/pan.2026.10074",
+    "access": "open",
+    "formats": [
+      "TSV",
+      "RDS"
+    ],
+    "properties": [
+      "replication-data",
+      "panel-data",
+      "simulation-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "causal inference",
+      "treatment effect estimation",
+      "quasi-experimental designs",
+      "difference-in-differences",
+      "panel data methods",
+      "longitudinal data analysis"
+    ],
+    "bestFor": "Comparing pre-trend estimates from in-sample and leave-out regression imputation.",
+    "note": "The Dataverse deposit covers the coal-county application and a city-level appendix application. Both the county analysis RDS and the city dta.tab returned data bytes; the archive also lists simulation results."
+  },
+  {
+    "id": "bmsp-jung-liu-aloe-cluster-smd",
+    "title": "Estimation of comparable standardized mean differences in cluster randomized trials with covariate adjustment",
+    "authors": "Juyoung Jung, Zhijiang Liu, Ariel M. Aloe",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Kenyan school tracking trial student test data for a clustered standardized-effect example",
+    "datasetUrl": "https://www.openicpsr.org/openicpsr/project/112446/version/V1/view?path=%2Fopenicpsr%2F112446%2Ffcr%3Aversions%2FV1%2Fdata%2Fstudent_test_data.dta&type=file",
+    "paperUrl": "https://doi.org/10.1111/bmsp.70062",
+    "access": "open-link",
+    "formats": [
+      "Stata data"
+    ],
+    "properties": [
+      "existing-dataset",
+      "cluster-randomized-trial",
+      "external-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "causal inference",
+      "randomized experiments",
+      "treatment effect estimation",
+      "multilevel modeling"
+    ],
+    "bestFor": "Estimating standardized mean differences after cluster- and student-level covariate adjustment.",
+    "note": "OpenICPSR lists student_test_data.dta, the file named in the journal’s data statement. The download goes through a repository terms page; file bytes were not downloaded."
+  },
+  {
+    "id": "aer-duflo-dupas-kremer-kenya-tracking",
+    "title": "Peer Effects, Teacher Incentives, and the Impact of Tracking: Evidence from a Randomized Evaluation in Kenya",
+    "authors": "Esther Duflo, Pascaline Dupas, Michael Kremer",
+    "year": 2011,
+    "citations": 1304,
+    "dataset": "Kenyan primary-school tracking trial files for student tests, student attendance, and teacher attendance",
+    "datasetUrl": "https://www.openicpsr.org/openicpsr/project/112446/version/V1/view?path=%2Fopenicpsr%2F112446%2Ffcr%3Aversions%2FV1%2Fdata&type=folder",
+    "paperUrl": "https://doi.org/10.1257/aer.101.5.1739",
+    "access": "open-link",
+    "formats": [
+      "Stata data"
+    ],
+    "properties": [
+      "replication-data",
+      "cluster-randomized-trial",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "causal inference",
+      "randomized experiments",
+      "treatment effect estimation",
+      "heterogeneous treatment effects"
+    ],
+    "bestFor": "Estimating how a randomized tracking policy affects students at different initial achievement levels.",
+    "note": "The journal links OpenICPSR project 112446. Its data folder lists student_test_data.dta, student_pres_data.dta, and teacher_pres_data.dta. The file listing was checked; download bytes were not verified."
+  },
+  {
+    "id": "emas-ecker-meier-tille-biodiversity-sampling",
+    "title": "Integrating spatial and ecological information into comprehensive biodiversity monitoring on agricultural land",
+    "authors": "Klaus Thomas Ecker, Eliane Seraina Meier, Yves Tillé",
+    "year": 2023,
+    "citations": 8,
+    "dataset": "First-stage sampling frame of 455 Swiss one-square-kilometer cells for biodiversity monitoring",
+    "datasetUrl": "https://www.envidat.ch/dataset/0b303fb7-17fc-4910-af8f-dbee54c0d093",
+    "paperUrl": "https://doi.org/10.1007/s10661-023-11618-7",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "existing-dataset",
+      "spatial-data",
+      "survey-design",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "spatial statistics",
+      "survey methodology",
+      "complex survey design"
+    ],
+    "bestFor": "Studying spatially balanced allocation across ecological strata in a multistage sample.",
+    "note": "The EnviDat s0.csv file includes grid-cell locations, stratum codes, and eligible plot counts. It is the sampling frame, not the plot-level ecological observations."
+  },
+  {
+    "id": "plos-van-wilgenburg-boreal-bird-survey",
+    "title": "A cost efficient spatially balanced hierarchical sampling design for monitoring boreal birds incorporating access costs and habitat stratification",
+    "authors": "Steven L. Van Wilgenburg, C. Lisa Mahon, Greg Campbell, Logan McLeod, Margaret Campbell, Dean Evans, Wendy Easton, Charles M. Francis, Samuel Haché, Craig S. Machtans, Caitlin Mader, Rhiannon F. Pankratz, Rich Russell, Adam C. Smith, Peter Thomas, Judith D. Toms, Junior A. Tremblay",
+    "year": 2020,
+    "citations": 31,
+    "dataset": "Ecodistrict habitat and environmental summaries used to allocate monitoring samples for boreal birds",
+    "datasetUrl": "https://journals.plos.org/plosone/article/file?id=10.1371%2Fjournal.pone.0234494.s001&type=supplementary",
+    "paperUrl": "https://doi.org/10.1371/journal.pone.0234494",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "supplementary-data",
+      "spatial-data",
+      "survey-design",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "spatial statistics",
+      "survey methodology",
+      "complex survey design"
+    ],
+    "bestFor": "Comparing spatially balanced allocation strategies with habitat strata and unequal travel costs.",
+    "note": "The journal’s S1 Data CSV contains land cover, climate, burn history, elevation, and open-water covariates used in allocation. It contains no bird encounter histories."
+  },
+  {
+    "id": "hess-hesse-mueller-attinger-variograms",
+    "title": "Data-driven estimates for the geostatistical characterization of subsurface hydraulic properties",
+    "authors": "Falk Heße, Sebastian Müller, Sabine Attinger",
+    "year": 2024,
+    "citations": 5,
+    "dataset": "Empirical aquifer and soil hydraulic-property variograms with sampling and measurement descriptors",
+    "datasetUrl": "https://github.com/GeoStat-Examples/GeoStat-DB/tree/master/data_proc",
+    "paperUrl": "https://doi.org/10.5194/hess-28-357-2024",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "existing-dataset",
+      "spatial-data",
+      "derived-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "spatial statistics"
+    ],
+    "bestFor": "Fitting spatial dependence models to empirical variograms from different sites and measurement methods.",
+    "note": "Both aquifer_variogram.csv and soil_variogram.csv were verified in the author-linked repository. They contain lags and semivariances, not full point measurements."
+  },
+  {
+    "id": "bimj-piepho-boer-williams-psplines",
+    "title": "Two-dimensional P-spline smoothing for spatial analysis of plant breeding trials",
+    "authors": "Hans-Peter Piepho, Martin P. Boer, Emlyn R. Williams",
+    "year": 2022,
+    "citations": 28,
+    "dataset": "Alliance wheat trial plot layout and yields from the agridat stroup.nin example",
+    "datasetUrl": "https://kwstat.github.io/agridat/reference/stroup.nin.html",
+    "paperUrl": "https://doi.org/10.1002/bimj.202100212",
+    "access": "open",
+    "formats": [
+      "TSV"
+    ],
+    "properties": [
+      "package-data",
+      "existing-dataset",
+      "spatial-data",
+      "experimental-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "spatial statistics",
+      "multilevel modeling"
+    ],
+    "bestFor": "Fitting two-dimensional P-splines to field-trial yields with gaps in the plot grid.",
+    "note": "The package documents the named wheat example. Its public source table contains 242 plot positions including missing plots. This link provides the wheat example only."
+  },
+  {
+    "id": "jbi-sollmann-camera-trap-survey-design",
+    "title": "Combining Disparate Camera-Trap Surveys: Impacts of Spatial Bias and Design Variation on Large-Scale Ecological Inference",
+    "authors": "Rahel Sollmann, Roland Kays, Michael V. Cove, Tim R. Hofmeester, William J. McShea, Brigit Rooney, Fabiola Iannarilli",
+    "year": 2026,
+    "citations": 2,
+    "dataset": "Selected European and US camera-trap survey designs, environmental covariates, detections, and reference sampling locations",
+    "datasetUrl": "https://zenodo.org/records/17939002",
+    "paperUrl": "https://doi.org/10.1111/jbi.70333",
+    "access": "open",
+    "formats": [
+      "RDS"
+    ],
+    "properties": [
+      "replication-data",
+      "spatial-data",
+      "survey-design",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "spatial statistics",
+      "survey methodology"
+    ],
+    "bestFor": "Evaluating how spatial sampling bias and survey design differences affect pooled ecological estimates.",
+    "note": "The author-linked Zenodo manifest lists design files and detections. UniqueArraysEU.rds returned a binary payload. The deposit covers the applications documented by the authors, not all camera-trap networks."
   }
 ]
