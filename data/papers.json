@@ -100090,5 +100090,647 @@
     ],
     "bestFor": "Evaluating how spatial sampling bias and survey design differences affect pooled ecological estimates.",
     "note": "The author-linked Zenodo manifest lists design files and detections. UniqueArraysEU.rds returned a binary payload. The deposit covers the applications documented by the authors, not all camera-trap networks."
+  },
+  {
+    "id": "jcgs-liang-li-zou-subbagging-pums",
+    "title": "Subbagging Variable Selection for Big Data",
+    "authors": "Xuan Liang, Xian Li, Tao Zou",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Author-prepared US census microdata matrix for the subbagging application",
+    "datasetUrl": "https://doi.org/10.6084/m9.figshare.35281027.v1",
+    "paperUrl": "https://doi.org/10.1080/10618600.2026.2776093",
+    "access": "open",
+    "formats": [
+      "CSV",
+      "ZIP"
+    ],
+    "properties": [
+      "replication-data",
+      "large-scale-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "high-dimensional statistics",
+      "variable selection"
+    ],
+    "bestFor": "Comparing adaptive LASSO selection from aggregated subsamples with a full-sample fit.",
+    "note": "The publisher supplement README identifies the analysis data. A range request to the ZIP returned a directory entry for Real Data/Cleaned data.csv, approximately 2 GB uncompressed. This link is to the authors’ matrix, not an inferred Census release."
+  },
+  {
+    "id": "jrssa-rueter-schienle-microfinance-mirl",
+    "title": "Model determination for high-dimensional longitudinal data with missing observations: an application to microfinance data",
+    "authors": "Lotta Rüter, Melanie Schienle",
+    "year": 2026,
+    "citations": 1,
+    "dataset": "Processed balanced and unbalanced MIX Market institution panels, with financial and social performance variables",
+    "datasetUrl": "https://github.com/lottarueter/aMIRL/tree/14bebb93f31da9d386556eca07a91c52f9986e00/data-files",
+    "paperUrl": "https://doi.org/10.1093/jrsssa/qnae144",
+    "access": "open",
+    "formats": [
+      "XLSX"
+    ],
+    "properties": [
+      "replication-data",
+      "panel-data",
+      "missing-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "high-dimensional statistics",
+      "variable selection",
+      "missing data",
+      "multiple imputation",
+      "longitudinal data analysis",
+      "panel data methods"
+    ],
+    "bestFor": "Selecting regressors with missing covariates and institution fixed effects.",
+    "note": "The paper names MIX Market. The author repository documents the processing stages and stores their spreadsheets; the plausibility-filtered balanced workbook returned an XLSX header. The analyzed balanced panel covers 213 institutions over six years."
+  },
+  {
+    "id": "compstat-iqbal-ogundimu-rubio-spike-slab",
+    "title": "Bayesian variable selection in sample selection models using spike-and-slab priors",
+    "authors": "Adam J. Iqbal, Emmanuel O. Ogundimu, F. Javier Rubio",
+    "year": 2026,
+    "citations": 5,
+    "dataset": "RAND Health Insurance Experiment sampleSelection::RandHIE object for the paper’s expenditure example",
+    "datasetUrl": "https://github.com/cran/sampleSelection/blob/5115e01a03d09a46ac1b92813c785c5799b4d654/data/RandHIE.rda",
+    "paperUrl": "https://doi.org/10.1007/s00180-026-01745-3",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "existing-dataset",
+      "package-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "bayesian inference",
+      "high-dimensional statistics",
+      "variable selection",
+      "missing data",
+      "nonignorable missing data"
+    ],
+    "bestFor": "Selecting covariates for both a sample-selection equation and an observed-outcome equation.",
+    "note": "The authors’ RAND script loads RandHIE, and the archived package object returned a compressed R-data file header. This link covers the RAND application, not the other empirical example."
+  },
+  {
+    "id": "stat-iparragirre-lumley-survey-lasso",
+    "title": "Variable selection with LASSO regression for complex survey data",
+    "authors": "Amaia Iparragirre, Thomas Lumley, Irantzu Barrio, Inmaculada Arostegui",
+    "year": 2023,
+    "citations": 39,
+    "dataset": "Packaged simulated complex-survey sample for weighted logistic LASSO",
+    "datasetUrl": "https://github.com/aiparragirre/wlasso/blob/2611854d57d801c6f1590ce5a7543f703f41abce/wlasso/data/simdata_lasso_binomial.rda",
+    "paperUrl": "https://doi.org/10.1002/sta4.578",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "simulation-data",
+      "package-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "high-dimensional statistics",
+      "variable selection",
+      "survey methodology",
+      "complex survey design",
+      "survey weighting"
+    ],
+    "bestFor": "Comparing design-based cross-validation and replicate weights for tuning penalized regression.",
+    "note": "The paper links the wlasso repository, where the serialized binomial teaching example returned a compressed header. The object was not verified as one of the simulation replicates used in the paper."
+  },
+  {
+    "id": "stpap-liu-fang-boston-spatial-selection",
+    "title": "Variable selection of the spatial autoregressive model with covariate data missing at random",
+    "authors": "Yu Liu, Yuexin Fang",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Corrected Boston housing tract observations and spatial companion objects from spData",
+    "datasetUrl": "https://github.com/cran/spData/blob/master/data/boston.rda",
+    "paperUrl": "https://doi.org/10.1007/s00362-026-01808-z",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "existing-dataset",
+      "package-data",
+      "spatial-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "high-dimensional statistics",
+      "variable selection",
+      "spatial statistics",
+      "missing data"
+    ],
+    "bestFor": "Studying inverse-probability weighted sparse regression with missing covariates and spatial dependence.",
+    "note": "The publisher’s supplementary archive contains application scripts that use spData::boston.c and derive spatial weights from spData::boston.soi. The package binary returned data. The link provides those upstream objects, not the derived analysis matrices."
+  },
+  {
+    "id": "smr-bollen-bayes-factor-approximation",
+    "title": "A Comparison of Bayes Factor Approximation Methods Including Two New Methods",
+    "authors": "Kenneth A. Bollen, Surajit Ray, Jane Zavisca, Jeffrey J. Harden",
+    "year": 2012,
+    "citations": 32,
+    "dataset": "Historical aggregate Ehrlich data and numerical comparison table for Bayes-factor approximations",
+    "datasetUrl": "https://doi.org/10.7910/DVN/WGBZKE",
+    "paperUrl": "https://doi.org/10.1177/0049124112452393",
+    "access": "open",
+    "formats": [
+      "CSV",
+      "ZIP"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "bayesian inference"
+    ],
+    "bestFor": "Comparing approximations to Bayes factors on the same regression data.",
+    "note": "The Dataverse ZIP was opened without executing code. Its README identifies uscrime.csv as the empirical input and table1_data.csv as numerical results."
+  },
+  {
+    "id": "psrm-lipps-schraff-eu-small-area",
+    "title": "Estimating subnational preferences across the European Union",
+    "authors": "Jana Lipps, Dominik Schraff",
+    "year": 2021,
+    "citations": 12,
+    "dataset": "Eurobarometer and regional validation survey extracts used to estimate subnational political preferences",
+    "datasetUrl": "https://doi.org/10.7910/DVN/RHAXDD",
+    "paperUrl": "https://doi.org/10.1017/psrm.2019.38",
+    "access": "open",
+    "formats": [
+      "TSV"
+    ],
+    "properties": [
+      "replication-data",
+      "survey-data",
+      "small-area-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "survey methodology",
+      "small area estimation",
+      "bayesian inference",
+      "multilevel modeling"
+    ],
+    "bestFor": "Estimating regional quantities from nationally representative surveys with synthetic poststratification.",
+    "note": "The publisher links the exact deposit. The regional survey table contmari.tab returned data, and the deposit lists additional Eurobarometer and validation extracts."
+  },
+  {
+    "id": "jca-koeser-leblanc-speculative-reading",
+    "title": "Missing Data, Speculative Reading",
+    "authors": "Rebecca Sutton Koeser, Zoe LeBlanc",
+    "year": 2024,
+    "citations": 13,
+    "dataset": "Shakespeare and Company lending-library extracts and model outputs for studying missing historical records",
+    "datasetUrl": "https://doi.org/10.7910/DVN/IFSAMY",
+    "paperUrl": "https://doi.org/10.22148/001c.116926",
+    "access": "open",
+    "formats": [
+      "TSV"
+    ],
+    "properties": [
+      "replication-data",
+      "derived-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "missing data",
+      "time series analysis",
+      "time series forecasting"
+    ],
+    "bestFor": "Studying gaps in a historical lending dataset alongside model-based reconstructions.",
+    "note": "The paper names this Dataverse archive. The catalog table returned data bytes. The archive lists model-generated predictions separately from the surviving historical records."
+  },
+  {
+    "id": "sje-portela-alessie-teulings-education-error",
+    "title": "Measurement Error in Education and Growth Regressions",
+    "authors": "Miguel Portela, Rob Alessie, Coen Teulings",
+    "year": 2010,
+    "citations": 31,
+    "dataset": "Country-level education and growth regression data with alternative schooling measures",
+    "datasetUrl": "https://doi.org/10.7910/DVN/ROTAY4",
+    "paperUrl": "https://doi.org/10.1111/j.1467-9442.2010.01613.x",
+    "access": "open",
+    "formats": [
+      "TSV"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "measurement error models",
+      "longitudinal data analysis",
+      "panel data methods"
+    ],
+    "bestFor": "Comparing growth regressions using observed and reconstructed education measures.",
+    "note": "Dataverse identifies the journal paper and serves pat2004_data-1.tab, which returned a country-indexed table header."
+  },
+  {
+    "id": "pa-atsusaka-kim-ranking-error",
+    "title": "Addressing Measurement Errors in Ranking Questions for the Social Sciences",
+    "authors": "Yuki Atsusaka, Seo-young Silvia Kim",
+    "year": 2025,
+    "citations": 7,
+    "dataset": "YouGov identity-ranking survey, anchor responses, and prepared data for ranking-error analyses",
+    "datasetUrl": "https://doi.org/10.7910/DVN/UCTXEF",
+    "paperUrl": "https://doi.org/10.1017/pan.2024.33",
+    "access": "open",
+    "formats": [
+      "SPSS",
+      "RData",
+      "ZIP"
+    ],
+    "properties": [
+      "replication-data",
+      "survey-experiment-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "measurement error models",
+      "causal inference",
+      "randomized experiments",
+      "survey methodology",
+      "survey experiments"
+    ],
+    "bestFor": "Measuring and correcting response error in ranking questions using randomized order and a known-answer anchor.",
+    "note": "The paper links the Dataverse archive. Its nested ZIP lists the raw survey SAV and prepared rank-analysis R objects. The package rankingQ also documents the identity-ranking example."
+  },
+  {
+    "id": "ajps-clayton-conjoint-error",
+    "title": "Correcting measurement error bias in conjoint survey experiments",
+    "authors": "Katherine Clayton, Yusaku Horiuchi, Aaron R. Kaufman, Gary King, Mayya Komisarchik",
+    "year": 2026,
+    "citations": 38,
+    "dataset": "Repeated-choice and replication surveys for eight conjoint experiments, with codebooks",
+    "datasetUrl": "https://doi.org/10.7910/DVN/NJ0XCI",
+    "paperUrl": "https://doi.org/10.1111/ajps.70076",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "survey-experiment-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "measurement error models",
+      "causal inference",
+      "randomized experiments",
+      "survey methodology",
+      "survey experiments",
+      "treatment effect estimation"
+    ],
+    "bestFor": "Estimating measurement-error effects and comparing corrected and uncorrected conjoint treatment contrasts.",
+    "note": "The publisher links the exact archive and reports independent reproducibility verification. A consistency-study survey CSV returned data bytes."
+  },
+  {
+    "id": "arxiv-perry-score-thinning-glasgow",
+    "title": "Post-selection inference for penalized M-estimators via score thinning",
+    "authors": "Ronan Perry, Snigdha Panigrahi, Daniela Witten",
+    "year": 2026,
+    "citations": 4,
+    "dataset": "Glasgow school social-network node and friendship-edge tables used in the score-thinning example",
+    "datasetUrl": "https://github.com/rflperry/m_estimation_SI/tree/eddd5e32cf98acbde2c2b1711e144a7ca8b9a16c/data",
+    "paperUrl": "https://arxiv.org/abs/2601.13514",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "network-data",
+      "preprint",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "high-dimensional statistics",
+      "variable selection"
+    ],
+    "bestFor": "Constructing uncertainty intervals for associations selected by penalized estimation on the same data.",
+    "note": "The linked repository identifies the Glasgow application. Both the edge and node CSVs returned data. The data support conditional inference after selection, not assessment of a prespecified family of tests."
+  },
+  {
+    "id": "jmlr-duy-takeuchi-generalized-lasso",
+    "title": "More Powerful Conditional Selective Inference for Generalized Lasso by Parametric Programming",
+    "authors": "Vo Nguyen Le Duy, Ichiro Takeuchi",
+    "year": 2022,
+    "citations": 0,
+    "dataset": "Stamey prostate-specific antigen regression example from the Elements of Statistical Learning datasets",
+    "datasetUrl": "https://hastie.su.domains/ElemStatLearn/datasets/prostate.data",
+    "paperUrl": "https://www.jmlr.org/papers/v23/21-0494.html",
+    "access": "open",
+    "formats": [
+      "TSV"
+    ],
+    "properties": [
+      "existing-dataset",
+      "example-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "high-dimensional statistics",
+      "variable selection"
+    ],
+    "bestFor": "Comparing post-selection confidence intervals for selected regression coefficients under different conditioning schemes.",
+    "note": "Section 6.3 compares confidence intervals with this 97-observation prostate example. The Stanford-hosted dataset returned the named columns. The link does not cover the paper’s high-dimensional experiments."
+  },
+  {
+    "id": "jmlr-liu-panigrahi-distributed-selective",
+    "title": "Selective Inference with Distributed Data",
+    "authors": "Sifan Liu, Snigdha Panigrahi",
+    "year": 2025,
+    "citations": 0,
+    "dataset": "WiDS Datathon 2021 GOSSIS intensive care data, the source of the hospital subsamples",
+    "datasetUrl": "https://www.kaggle.com/competitions/widsdatathon2021/data",
+    "paperUrl": "https://www.jmlr.org/papers/v26/23-0309.html",
+    "access": "credentialed",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "existing-dataset",
+      "external-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "high-dimensional statistics",
+      "variable selection"
+    ],
+    "bestFor": "Comparing confidence intervals after distributed variable selection with intervals from a held-out inference sample.",
+    "note": "Section 6.3 links this specific GOSSIS competition release on Kaggle. Download requires a Kaggle account and acceptance of competition rules. The authors’ exact hospital extracts were not verified."
+  },
+  {
+    "id": "statcomp-torrecilla-ramos-suarez-rmh",
+    "title": "Recursive maxima hunting: variable selection in functional data classification",
+    "authors": "José L. Torrecilla, Carlos Ramos-Carreño, Alberto Suárez",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Wheat spectral curves and other functional-classification inputs from the authors’ experiment repository",
+    "datasetUrl": "https://github.com/GAA-UAM/RMH_experiments/tree/e362b07db410ce5f2b08cf81ac6e295d96b8ab1a/src/datasets/data",
+    "paperUrl": "https://doi.org/10.1007/s11222-026-11037-x",
+    "access": "open",
+    "formats": [
+      "MATLAB",
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "functional-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "high-dimensional statistics",
+      "functional data analysis",
+      "variable selection",
+      "dimension reduction"
+    ],
+    "bestFor": "Selecting informative locations on functional predictors for classification.",
+    "note": "The repository names this paper and includes its real-data inputs. Wheat_diff.mat returned a MATLAB v5 header. The stored files are inputs, not a claim that each upstream dataset has an independent archive in this repository."
+  },
+  {
+    "id": "psychometrika-bacci-knockoffs-invalsi",
+    "title": "Variable Selection via Knockoffs in Missing Data Settings with Categorical Predictors",
+    "authors": "Silvia Bacci, Emanuela Dreassi, Leonardo Grilli, Carla Rampichini",
+    "year": 2026,
+    "citations": 3,
+    "dataset": "2022–23 INVALSI grade-five mathematics and background-questionnaire sample microdata",
+    "datasetUrl": "https://serviziostatistico.invalsi.it/en/invalsi_ss_data/microdati-campione-g05-2022-23/",
+    "paperUrl": "https://doi.org/10.1017/psy.2026.10109",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "existing-dataset",
+      "external-data",
+      "survey-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "high-dimensional statistics",
+      "variable selection",
+      "missing data",
+      "multiple imputation",
+      "multilevel modeling",
+      "multiple testing"
+    ],
+    "bestFor": "Combining multiple imputation and knockoffs for categorical predictors when students are nested within schools.",
+    "note": "The paper specifies the study year, grade, and sample survey. INVALSI lists the matching mathematics and questionnaire downloads; the open questionnaire CSV returned data. The link provides source tables, not the model-ready file assembled by the authors."
+  },
+  {
+    "id": "epm-bollmann-berger-tutz-diftree-pcm",
+    "title": "Item-Focused Trees for the Detection of Differential Item Functioning in Partial Credit Models",
+    "authors": "Stella Bollmann, Moritz Berger, Gerhard Tutz",
+    "year": 2018,
+    "citations": 29,
+    "dataset": "DIFtree::data_sim_PCM partial-credit item responses with simulated covariate-dependent item difficulties",
+    "datasetUrl": "https://github.com/cran/DIFtree/blob/a1dfeb6c9e89a078c543da504698939992578700/data/data_sim_PCM.rda",
+    "paperUrl": "https://doi.org/10.1177/0013164417722179",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "simulation-data",
+      "package-data",
+      "item-response-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "item response theory"
+    ],
+    "bestFor": "Detecting changes in individual item difficulty with item-focused trees.",
+    "note": "The package manual ties the 500-observation example to the paper’s simulation. The serialized object returned a compressed header. This file is a single simulation example, not the empirical response data."
+  },
+  {
+    "id": "jss-hohensinn-pcirt-reason",
+    "title": "pcIRT: An R Package for Polytomous and Continuous Rasch Models",
+    "authors": "Christine Hohensinn",
+    "year": 2018,
+    "citations": 15,
+    "dataset": "META reasoning-task responses and response times stored in pcIRT as reason.test",
+    "datasetUrl": "https://github.com/cran/pcIRT/blob/0286043f7f87c84c7645e7eaf8be9198af5e2797/data/reason.rda",
+    "paperUrl": "https://doi.org/10.18637/jss.v084.c02",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "item-response-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "item response theory"
+    ],
+    "bestFor": "Fitting a multidimensional polytomous Rasch model to categories defined by accuracy and response speed.",
+    "note": "The paper’s real-data section and package manual describe 380 retained students and 11 tasks. The package’s reason.rda object returned binary data."
+  },
+  {
+    "id": "sam-zheng-mak-xie-erpca-steel",
+    "title": "eRPCA: Robust Principal Component Analysis for Exponential Family Distributions",
+    "authors": "Xiaojun Zheng, Simon Mak, Liyan Xie, Yao Xie",
+    "year": 2024,
+    "citations": 2,
+    "dataset": "Steel-sheet defect image used as input to the robust principal component analysis example",
+    "datasetUrl": "https://github.com/Xiaojzheng/ERPCA/blob/main/reduced_defect2.jpg",
+    "paperUrl": "https://doi.org/10.1002/sam.11670",
+    "access": "open",
+    "formats": [
+      "JPEG"
+    ],
+    "properties": [
+      "replication-data",
+      "example-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "robust statistics",
+      "high-dimensional statistics",
+      "dimension reduction"
+    ],
+    "bestFor": "Separating sparse surface defects from low-rank image structure under a non-Gaussian data model.",
+    "note": "The paper links ERPCA. Its README names the image and documents the transformation used for one example. The image returned a JPEG header; it is not the full steel image corpus."
+  },
+  {
+    "id": "jchemom-serneels-robust-twoblock-turbine",
+    "title": "Robust Twoblock Simultaneous Dimension Reduction and Multivariate Regression",
+    "authors": "Sven Serneels",
+    "year": 2026,
+    "citations": 2,
+    "dataset": "Gas-turbine operating measurements and emissions from the UCI dataset as packaged for the twoblock example",
+    "datasetUrl": "https://github.com/SvenSerneels/twoblock/blob/b3d71e49b84b2ff1178ab985f8cf30ec3bedb1ff/data/gas_turbine.csv",
+    "paperUrl": "https://doi.org/10.1002/cem.70195",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "example-data",
+      "existing-dataset",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "robust statistics",
+      "high-dimensional statistics",
+      "dimension reduction"
+    ],
+    "bestFor": "Reducing predictor and response blocks jointly when observations may be outlying.",
+    "note": "The publisher data statement names UCI accession 551 and the package copy. The pinned package CSV returned a turbine-measurement header."
+  },
+  {
+    "id": "jclass-ma-robcpca-japanese-vowels",
+    "title": "ROBCPCA: A Robust Multivariate Time Series Clustering Method Based on Common Principal Component Analysis",
+    "authors": "Ziling Ma, Ángel López-Oriona, Hernando Ombao, Ying Sun",
+    "year": 2026,
+    "citations": 8,
+    "dataset": "Japanese Vowels test recordings for multivariate time series clustering, original UCI release",
+    "datasetUrl": "https://archive.ics.uci.edu/ml/machine-learning-databases/JapaneseVowels-mld/JapaneseVowels.html",
+    "paperUrl": "https://doi.org/10.1007/s00357-026-09536-7",
+    "access": "open",
+    "formats": [
+      "TXT"
+    ],
+    "properties": [
+      "existing-dataset",
+      "time-series-data",
+      "benchmark-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "robust statistics",
+      "high-dimensional statistics",
+      "dimension reduction",
+      "time series analysis",
+      "clustering"
+    ],
+    "bestFor": "Clustering multivariate sequences using shared principal components while accounting for outliers.",
+    "note": "Section 3.4 uses the 370 test series. UCI returned the original ae.test data. The paper uses a packaged length-29 representation; the original recordings have variable lengths."
+  },
+  {
+    "id": "jss-vanderloo-dejonge-validate-retailers",
+    "title": "Data Validation Infrastructure for R",
+    "authors": "Mark P. J. van der Loo, Edwin de Jonge",
+    "year": 2021,
+    "citations": 46,
+    "dataset": "Anonymized and distorted revenue and cost records for 60 Dutch supermarkets in validate::retailers",
+    "datasetUrl": "https://github.com/cran/validate/blob/a1b9fdc25f59ec742995708bc2618d807dea147a/data/retailers.csv.gz",
+    "paperUrl": "https://doi.org/10.18637/jss.v097.i10",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "package-data",
+      "example-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [],
+    "bestFor": "Checking and repairing unit-reporting inconsistencies using deterministic rules.",
+    "note": "The worked example uses this separately documented retailers object. The package’s compressed CSV returned a gzip header."
+  },
+  {
+    "id": "jss-wickham-tidy-billboard",
+    "title": "Tidy Data",
+    "authors": "Hadley Wickham",
+    "year": 2014,
+    "citations": 1496,
+    "dataset": "Billboard 2000 weekly song rankings in the wide input layout used in the paper",
+    "datasetUrl": "https://github.com/hadley/tidy-data/blob/master/data/billboard.csv",
+    "paperUrl": "https://doi.org/10.18637/jss.v059.i10",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "example-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [],
+    "bestFor": "Reshaping weekly ranking columns to song-week observations and recovering the observation date.",
+    "note": "The paper shows the source and reshaped layouts. The author’s table-generation script reads this exact CSV, which returned data. Structural blanks in the wide layout are not an imputation example."
   }
 ]

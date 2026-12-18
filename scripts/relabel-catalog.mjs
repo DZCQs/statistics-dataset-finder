@@ -38,7 +38,10 @@ const topicExclusions = new Map([
   ["rjournal-jmcmprsk-joint-competing-risks", new Set(["multilevel modeling"])],
   ["jss-bbl-boltzmann-bayes", new Set(["multilevel modeling"])],
   ["rj-survivalsl-super-learner", new Set(["longitudinal data analysis"])],
-  ["rj-npcure-mixture-cure", new Set(["longitudinal data analysis"])]
+  ["rj-npcure-mixture-cure", new Set(["longitudinal data analysis"])],
+  ["arxiv-perry-score-thinning-glasgow", new Set(["robust statistics"])],
+  ["jmlr-duy-takeuchi-generalized-lasso", new Set(["multiple testing"])],
+  ["jmlr-liu-panigrahi-distributed-selective", new Set(["multiple testing"])]
 ]);
 
 const parentRules = [

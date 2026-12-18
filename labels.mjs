@@ -1350,7 +1350,10 @@ export const LABEL_CANDIDATES = [
       { paperId: "ejs-huang-pirenne-panigrahi-claeskens-randomized-group-lasso" },
       { paperId: "jcgs-chen-graph-fused-lasso-state-rates" },
       { paperId: "jscs-pirenne-adaptive-lasso-selective-inference" },
-      { paperId: "jmlr-kmeans-selective-inference-mnist" }
+      { paperId: "jmlr-kmeans-selective-inference-mnist" },
+      { paperId: "arxiv-perry-score-thinning-glasgow" },
+      { paperId: "jmlr-duy-takeuchi-generalized-lasso" },
+      { paperId: "jmlr-liu-panigrahi-distributed-selective" }
     ],
     admissionConditions: [
       "Distinguish inference for data-selected targets from multiplicity adjustment for a fixed family. A single data-selected contrast need not be a multiple-testing problem; false discovery control alone is not evidence for this label.",
@@ -1374,7 +1377,8 @@ export const LABEL_CANDIDATES = [
       { paperId: "jasa-ouyang-chen-li-xu-pisa-measurement-bias" },
       { paperId: "bjmsp-debelak-pawel-strobl-merkle-map-invariance" },
       { paperId: "jss-lordif-differential-item-functioning" },
-      { paperId: "psychometrika-strobl-rasch-trees" }
+      { paperId: "psychometrika-strobl-rasch-trees" },
+      { paperId: "epm-bollmann-berger-tutz-diftree-pcm" }
     ],
     admissionConditions: [
       "Separate item-level group or covariate differences from overall ability differences, ordinary scale linking, and factor invariance without an item-level question.",
@@ -1392,7 +1396,8 @@ export const LABEL_CANDIDATES = [
     currentEvidence: [
       { paperId: "statcomp-sailynoja-schmitt-burkner-vehtari-posterior-sbc" },
       { paperId: "arxiv-talts-betancourt-simpson-vehtari-gelman-sbc" },
-      { paperId: "bayesian-analysis-sbc-test-quantities" }
+      { paperId: "bayesian-analysis-sbc-test-quantities" },
+      { paperId: "neurips-yao-domke-discriminative-calibration" }
     ],
     admissionConditions: [
       "Separate parameter-recovery calibration of posterior computation from posterior predictive checks for model fit and from forecast calibration on held-out observations.",
