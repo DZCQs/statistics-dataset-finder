@@ -100732,5 +100732,506 @@
     "topics": [],
     "bestFor": "Reshaping weekly ranking columns to song-week observations and recovering the observation date.",
     "note": "The paper shows the source and reshaped layouts. The author’s table-generation script reads this exact CSV, which returned data. Structural blanks in the wide layout are not an imputation example."
+  },
+  {
+    "id": "harden-diffusion-network-event-history",
+    "title": "A Diffusion Network Event History Estimator",
+    "authors": "Jeffrey J. Harden, Bruce A. Desmarais, Mark Brockway, Frederick J. Boehmke, Scott J. LaCombe, Fridolin Linder, Hanna Wallach",
+    "year": 2023,
+    "citations": 10,
+    "dataset": "Policy-adoption event histories for US states, with multiple published replication datasets",
+    "datasetUrl": "https://doi.org/10.7910/DVN/MH1VLZ",
+    "paperUrl": "https://doi.org/10.1086/723804",
+    "access": "open",
+    "formats": [
+      "Stata",
+      "ZIP"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "survival analysis",
+      "survival models",
+      "statistical network models"
+    ],
+    "bestFor": "Inferring latent ties between states while modeling when each state adopts a policy.",
+    "note": "The public ZIP directory lists Stata replication inputs for the empirical analyses, separate from tables and simulations."
+  },
+  {
+    "id": "berry-state-lottery-adoptions",
+    "title": "State Lottery Adoptions as Policy Innovations: An Event History Analysis",
+    "authors": "Frances Stokes Berry, William D. Berry",
+    "year": 1990,
+    "citations": 1995,
+    "dataset": "US state lottery adoptions and state-year predictors",
+    "datasetUrl": "https://doi.org/10.7910/DVN/AICW6R",
+    "paperUrl": "https://doi.org/10.2307/1963526",
+    "access": "open",
+    "formats": [
+      "TAB",
+      "DAT"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "survival analysis",
+      "survival models",
+      "panel data methods",
+      "longitudinal data analysis"
+    ],
+    "bestFor": "Comparing internal state predictors with neighboring-state adoptions in a discrete-time event history.",
+    "note": "The Dataverse archive serves APSRLOTT.DAT and an ingest-generated tabular copy."
+  },
+  {
+    "id": "doyle-merit-grant-adoption",
+    "title": "Adoption of Merit-Based Student Grant Programs: An Event History Analysis",
+    "authors": "William R. Doyle",
+    "year": 2006,
+    "citations": 226,
+    "dataset": "US state adoption histories for merit-based student grants",
+    "datasetUrl": "https://doi.org/10.7910/DVN/SJD5T9",
+    "paperUrl": "https://doi.org/10.3102/01623737028003259",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "survival analysis",
+      "survival models"
+    ],
+    "bestFor": "Fitting Cox models for the timing of state grant-program adoption.",
+    "note": "Dataverse serves the analysis table and a separate descriptive CSV. The deposit title differs slightly from the article title."
+  },
+  {
+    "id": "brenner-fazekas-legislative-drift",
+    "title": "Can impact assessments tame legislative drift? Event history analysis of modifications of laws across Europe",
+    "authors": "Dominik Brenner, Mihály Fazekas",
+    "year": 2023,
+    "citations": 5,
+    "dataset": "Monthly event histories of modifications to national laws in four European countries",
+    "datasetUrl": "https://doi.org/10.7910/DVN/JNLZUK",
+    "paperUrl": "https://doi.org/10.1111/gove.12649",
+    "access": "open",
+    "formats": [
+      "TAB"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "survival analysis",
+      "survival models",
+      "recurrent event analysis"
+    ],
+    "bestFor": "Comparing hazards for the first modification with hazards for repeated modifications.",
+    "note": "The publisher links the Dataverse deposit; its monthly legal-history table returned data. The article appeared online in 2021 and in a 2023 issue."
+  },
+  {
+    "id": "ecker-ehrhardt-organization-communication-reforms",
+    "title": "International Organizations “Going Public”? An Event History Analysis of Public Communication Reforms 1950–2015",
+    "authors": "Matthias Ecker-Ehrhardt",
+    "year": 2018,
+    "citations": 100,
+    "dataset": "International-organization public communication reform histories, 1950-2015",
+    "datasetUrl": "https://doi.org/10.7910/DVN/QF0HVV",
+    "paperUrl": "https://doi.org/10.1093/isq/sqy025",
+    "access": "open",
+    "formats": [
+      "TAB"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "survival analysis",
+      "survival models"
+    ],
+    "bestFor": "Studying the timing of public communication reforms across organizations.",
+    "note": "The author deposit supplies a tabular analysis dataset; the public data endpoint returned bytes."
+  },
+  {
+    "id": "fukumoto-dependent-competing-risks-retirement",
+    "title": "Systematically Dependent Competing Risks and Strategic Retirement",
+    "authors": "Kentaro Fukumoto",
+    "year": 2009,
+    "citations": 18,
+    "dataset": "US House members' career histories with alternative modes of leaving office",
+    "datasetUrl": "https://doi.org/10.7910/DVN/QUKXI8",
+    "paperUrl": "https://doi.org/10.1111/j.1540-5907.2009.00398.x",
+    "access": "open",
+    "formats": [
+      "TAB",
+      "RData"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "survival analysis",
+      "survival models",
+      "multi-state models",
+      "competing risks"
+    ],
+    "bestFor": "Studying dependent exit types, including voluntary retirement and electoral defeat.",
+    "note": "The public career table is an empirical input. The separate RData file contains simulation output."
+  },
+  {
+    "id": "han-hausman-duration-competing-risk",
+    "title": "Flexible parametric estimation of duration and competing risk models",
+    "authors": "Aaron Han, Jerry A. Hausman",
+    "year": 1990,
+    "citations": 690,
+    "dataset": "ICPSR replication deposit for the PSID unemployment-spell analysis",
+    "datasetUrl": "https://doi.org/10.3886/ICPSR01024.v1",
+    "paperUrl": "https://doi.org/10.1002/jae.3950050102",
+    "access": "open-link",
+    "formats": [
+      "Archive"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "survival analysis",
+      "survival models",
+      "multi-state models",
+      "competing risks"
+    ],
+    "bestFor": "Studying grouped spell durations with alternative exits and flexible hazards.",
+    "note": "ICPSR lists the paper's public-use replication deposit. While individual archive contents were not verified, Tables II and III document the sample and provide weekly counts for each outcome."
+  },
+  {
+    "id": "hong-meeker-field-failure-predictions",
+    "title": "Field-Failure Predictions Based on Failure-Time Data With Dynamic Covariate Information",
+    "authors": "Yili Hong, William Q. Meeker",
+    "year": 2013,
+    "citations": 83,
+    "dataset": "Simulated Product D2 failure times and usage histories from SPREDA",
+    "datasetUrl": "https://github.com/cran/SPREDA/tree/ac0af27e65cd6d477f6f0c18fdd978388dbc0e56/data",
+    "paperUrl": "https://doi.org/10.1080/00401706.2013.765324",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "example-data",
+      "simulation-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "survival analysis",
+      "survival models",
+      "risk prediction"
+    ],
+    "bestFor": "Predicting field failures with time-dependent operating conditions.",
+    "note": "The package serves Prod2.fai.dat and Prod2.xt.dat. The authors simulated the example from a model fitted to proprietary field data."
+  },
+  {
+    "id": "nascimento-npspc-mining-monitoring",
+    "title": "Nonparametric SPC: Solving complex industrial monitoring tasks with low computational cost",
+    "authors": "Diego C. Nascimento, Anderson O. Fonsêca, Marcelo B. Fonsêca, Moisés A.F. Silva, Paulo H. Ferreira",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Two nonparametric control-chart examples distributed with npSPC",
+    "datasetUrl": "https://github.com/CER-UFBA/npSPC/tree/fd811d572200770de4af41a3925df81a8eb80cb8/data",
+    "paperUrl": "https://doi.org/10.1016/j.array.2026.100828",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "example-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "statistical process control"
+    ],
+    "bestFor": "Trying sign and signed-rank charts for changes in process location or spread.",
+    "note": "The journal links the package. Its documentation identifies the two verified R objects as textbook examples, not the mining measurements."
+  },
+  {
+    "id": "perry-joint-location-scale-monitoring",
+    "title": "Joint monitoring of location and scale for modern univariate processes",
+    "authors": "Marcus B. Perry",
+    "year": 2024,
+    "citations": 9,
+    "dataset": "Additive-manufacturing process measurements from the article's worked example",
+    "datasetUrl": "https://www.tandfonline.com/doi/abs/10.1080/00224065.2024.2369078",
+    "paperUrl": "https://doi.org/10.1080/00224065.2024.2369078",
+    "access": "request",
+    "formats": [
+      "Supplement"
+    ],
+    "properties": [
+      "example-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "statistical process control",
+      "time series analysis",
+      "change point detection"
+    ],
+    "bestFor": "Evaluating joint location and scale monitoring with serial dependence.",
+    "note": "The publisher identifies the Section 4 data in the supplement and documents a corresponding-author request route. Anonymous file access was not established."
+  },
+  {
+    "id": "merlo-multivariate-monitoring-white-wine",
+    "title": "Nonparametric multivariate processes monitoring with guaranteed in-control performance for changes in location",
+    "authors": "Jorge Merlo, Alvaro E. Cordero-Franco, Víctor G. Tercero-Gómez",
+    "year": 2022,
+    "citations": 17,
+    "dataset": "UCI Wine Quality white Vinho Verde subset with 4,898 observations",
+    "datasetUrl": "https://archive.ics.uci.edu/dataset/186/wine+quality",
+    "paperUrl": "https://doi.org/10.1016/j.cie.2022.107940",
+    "access": "open",
+    "formats": [
+      "CSV",
+      "ZIP"
+    ],
+    "properties": [
+      "example-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "statistical process control"
+    ],
+    "bestFor": "Building a multivariate rank chart with limits that account for the Phase I reference sample.",
+    "note": "The article links the white-wine CSV by name. The current UCI download returned a ZIP header."
+  },
+  {
+    "id": "naylor-marlow-thermal-gradient-degradation",
+    "title": "Degradation in parallel-connected lithium-ion battery packs under thermal gradients",
+    "authors": "Max Naylor Marlow, Jingyi Chen, Billy Wu",
+    "year": 2024,
+    "citations": 108,
+    "dataset": "Cell and pack cycling, performance, and impedance measurements under thermal gradients",
+    "datasetUrl": "https://doi.org/10.5281/zenodo.10207731",
+    "paperUrl": "https://doi.org/10.1038/s44172-023-00153-5",
+    "access": "open-link",
+    "formats": [
+      "TXT",
+      "MAT",
+      "ZIP"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "time series analysis"
+    ],
+    "bestFor": "Comparing performance trajectories and cell-to-cell divergence under controlled temperature conditions.",
+    "note": "The paper identifies raw TXT and processed MATLAB data. The public Zenodo record lists the cycling, impedance, and raw archives; ZIP contents were not fetched."
+  },
+  {
+    "id": "li-degradation-mode-lifetime-prediction",
+    "title": "The importance of degradation mode analysis in parameterising lifetime prediction models of lithium-ion battery degradation",
+    "authors": "Ruihe Li, Niall D. Kirkaldy, Fabian F. Oehler, Monica Marinescu, Gregory J. Offer, Simon E. J. O’Kane",
+    "year": 2025,
+    "citations": 190,
+    "dataset": "Cell degradation experiments and long-run lifetime model simulations",
+    "datasetUrl": "https://doi.org/10.5281/zenodo.14995785",
+    "paperUrl": "https://doi.org/10.1038/s41467-025-57968-3",
+    "access": "open-link",
+    "formats": [
+      "ZIP"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "degradation modeling"
+    ],
+    "bestFor": "Comparing models fitted to overall capacity loss with models fitted to distinct degradation modes.",
+    "note": "The paper links this Zenodo archive. It lists a distinct experiment-and-simulation ZIP and a source-data ZIP; ZIP contents were not fetched."
+  },
+  {
+    "id": "jung-ball-bearing-run-to-failure",
+    "title": "Vibration, and temperature run-to-failure dataset of ball bearing for prognostics",
+    "authors": "Wonho Jung, Sung-Hyun Yun, Yong-Hwa Park",
+    "year": 2024,
+    "citations": 20,
+    "dataset": "Hourly vibration and temperature records from one accelerated ball-bearing run",
+    "datasetUrl": "https://data.mendeley.com/datasets/5hcdd3tdvb/6",
+    "paperUrl": "https://doi.org/10.1016/j.dib.2024.110403",
+    "access": "open-link",
+    "formats": [
+      "CSV",
+      "ZIP"
+    ],
+    "properties": [
+      "example-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "time series analysis"
+    ],
+    "bestFor": "Exploring how vibration signals evolve through one observed bearing failure.",
+    "note": "The article identifies the public archive and documents 129 hourly CSV files. A single failure does not establish a population lifetime distribution."
+  },
+  {
+    "id": "arpa-ferrara-bearing-run-to-failure",
+    "title": "University of Ferrara run-to-failure vibration dataset of self-aligning double-row ball bearings",
+    "authors": "Luca Arpa, Alberto Gabrielli, Mattia Battarra, Emiliano Mucchi",
+    "year": 2024,
+    "citations": 15,
+    "dataset": "Six accelerated bearing vibration runs at different loads",
+    "datasetUrl": "https://data.mendeley.com/datasets/htk59pp5wx/1",
+    "paperUrl": "https://doi.org/10.1016/j.dib.2024.110620",
+    "access": "open-link",
+    "formats": [
+      "MAT",
+      "7Z"
+    ],
+    "properties": [
+      "example-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "time series analysis"
+    ],
+    "bestFor": "Comparing vibration trajectories as bearings approach failure under different loads.",
+    "note": "Both archive parts are required for all six runs; part 2 is at https://data.mendeley.com/datasets/zz8hpyx939/1. The sampling interval changes during test E4."
+  },
+  {
+    "id": "wheeler-first-second-life-cell-ageing",
+    "title": "An ageing study of twenty 18650 lithium-ion Graphite/LFP cells in first and second life use",
+    "authors": "William Wheeler, Yann Bultel, Pascal Venet, Ali Sari",
+    "year": 2025,
+    "citations": 24,
+    "dataset": "Repeated characterization of 20 graphite/LFP cells in first and second life",
+    "datasetUrl": "https://doi.org/10.57745/OLBXKT",
+    "paperUrl": "https://doi.org/10.1038/s41597-025-04712-7",
+    "access": "open-link",
+    "formats": [
+      "Archive"
+    ],
+    "properties": [
+      "example-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "longitudinal data analysis"
+    ],
+    "bestFor": "Comparing capacity and voltage trajectories under different aging conditions.",
+    "note": "The article and repository metadata identify the exact deposit and describe per-cell data folders. The archive contents were not fetched."
+  },
+  {
+    "id": "de-la-vega-battery-pack-cycling",
+    "title": "Lithium-Ion Battery Pack Cycling Dataset with CC-CV Charging and WLTP/Constant Discharge Profiles",
+    "authors": "Joaquín de la Vega Hernández, Juan A. Ortega-Redondo, Jordi-Roger Riba",
+    "year": 2025,
+    "citations": 16,
+    "dataset": "Battery pack and cell time series from dynamic and constant-discharge cycling",
+    "datasetUrl": "https://doi.org/10.34810/data2395",
+    "paperUrl": "https://doi.org/10.1038/s41597-025-06229-5",
+    "access": "open-link",
+    "formats": [
+      "Parquet"
+    ],
+    "properties": [
+      "example-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "time series analysis"
+    ],
+    "bestFor": "Comparing cycle traces and capacity checks under two discharge protocols.",
+    "note": "The repository lists unrestricted Parquet files by cycle. Cycles 1-124 have documented recording gaps; the dataset does not establish a terminal failure outcome."
+  },
+  {
+    "id": "bel-intermunicipal-cooperation-time",
+    "title": "Joining forces or going solo? The political and economic dynamics of intermunicipal cooperation",
+    "authors": "Germà Bel, Esther Pano, Marianna Sebő",
+    "year": 2025,
+    "citations": 4,
+    "dataset": "Catalan municipality and service adoption histories with municipal covariates",
+    "datasetUrl": "https://doi.org/10.7910/DVN/2BFDUR",
+    "paperUrl": "https://doi.org/10.1017/s0143814x25100718",
+    "access": "open",
+    "formats": [
+      "RDS"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "survival analysis",
+      "survival models",
+      "multilevel modeling"
+    ],
+    "bestFor": "Fitting service-specific Cox models and comparing results with static mixed models.",
+    "note": "The publisher links the deposit, which lists a codebook and model input R objects."
+  },
+  {
+    "id": "kropko-harden-expected-durations",
+    "title": "Beyond the Hazard Ratio: Generating Expected Durations from the Cox Proportional Hazards Model",
+    "authors": "Jonathan Kropko, Jeffrey J. Harden",
+    "year": 2020,
+    "citations": 53,
+    "dataset": "Cabinet-formation durations from Martin and Vanberg in coxed::martinvanberg",
+    "datasetUrl": "https://github.com/cran/coxed/blob/master/data/martinvanberg.rda",
+    "paperUrl": "https://doi.org/10.1017/s000712341700045x",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "example-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "survival analysis",
+      "survival models"
+    ],
+    "bestFor": "Estimating expected durations from a Cox model and comparing them across covariate profiles.",
+    "note": "The package documentation names this government formation example and its duration variable formdur. The package object returned data bytes."
   }
 ]
