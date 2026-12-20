@@ -1353,7 +1353,9 @@ export const LABEL_CANDIDATES = [
       { paperId: "jmlr-kmeans-selective-inference-mnist" },
       { paperId: "arxiv-perry-score-thinning-glasgow" },
       { paperId: "jmlr-duy-takeuchi-generalized-lasso" },
-      { paperId: "jmlr-liu-panigrahi-distributed-selective" }
+      { paperId: "jmlr-liu-panigrahi-distributed-selective" },
+      { paperId: "wan-sun-xu-selective-panel-groups" },
+      { paperId: "mizui-latent-cluster-selective-inference" }
     ],
     admissionConditions: [
       "Distinguish inference for data-selected targets from multiplicity adjustment for a fixed family. A single data-selected contrast need not be a multiple-testing problem; false discovery control alone is not evidence for this label.",
@@ -1378,7 +1380,8 @@ export const LABEL_CANDIDATES = [
       { paperId: "bjmsp-debelak-pawel-strobl-merkle-map-invariance" },
       { paperId: "jss-lordif-differential-item-functioning" },
       { paperId: "psychometrika-strobl-rasch-trees" },
-      { paperId: "epm-bollmann-berger-tutz-diftree-pcm" }
+      { paperId: "epm-bollmann-berger-tutz-diftree-pcm" },
+      { paperId: "hladka-martinkova-difnlr" }
     ],
     admissionConditions: [
       "Separate item-level group or covariate differences from overall ability differences, ordinary scale linking, and factor invariance without an item-level question.",
@@ -1397,7 +1400,8 @@ export const LABEL_CANDIDATES = [
       { paperId: "statcomp-sailynoja-schmitt-burkner-vehtari-posterior-sbc" },
       { paperId: "arxiv-talts-betancourt-simpson-vehtari-gelman-sbc" },
       { paperId: "bayesian-analysis-sbc-test-quantities" },
-      { paperId: "neurips-yao-domke-discriminative-calibration" }
+      { paperId: "neurips-yao-domke-discriminative-calibration" },
+      { paperId: "yao-etal-variational-diagnostics-eight-schools" }
     ],
     admissionConditions: [
       "Separate parameter-recovery calibration of posterior computation from posterior predictive checks for model fit and from forecast calibration on held-out observations.",

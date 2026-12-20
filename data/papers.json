@@ -101233,5 +101233,683 @@
     ],
     "bestFor": "Estimating expected durations from a Cox model and comparing them across covariate profiles.",
     "note": "The package documentation names this government formation example and its duration variable formdur. The package object returned data bytes."
+  },
+  {
+    "id": "lago-epf-open-market-benchmark",
+    "title": "Forecasting day-ahead electricity prices: A review of state-of-the-art algorithms, best practices and an open-access benchmark",
+    "authors": "Jesus Lago, Grzegorz Marcjasz, Bart De Schutter, Rafał Weron",
+    "year": 2021,
+    "citations": 902,
+    "dataset": "Day-ahead power prices and forecasts for EPEX Belgium, France, Germany, Nord Pool, and PJM",
+    "datasetUrl": "https://github.com/jeslago/epftoolbox/tree/47d6e0629f65ebd19d3c12cb5689dbad0c2ea078/forecasts",
+    "paperUrl": "https://doi.org/10.1016/j.apenergy.2021.116983",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "time series forecasting",
+      "forecasting competitions",
+      "forecast combination",
+      "time series analysis"
+    ],
+    "bestFor": "Comparing hourly day-ahead price forecasts across markets with a shared out-of-sample protocol.",
+    "note": "The linked CSVs include observed prices and component and ensemble forecasts. The separate benchmark input series are documented at https://doi.org/10.5281/zenodo.4624805."
+  },
+  {
+    "id": "marcjasz-distributional-electricity-price",
+    "title": "Distributional neural networks for electricity price forecasting",
+    "authors": "Grzegorz Marcjasz, Michał Narajewski, Rafał Weron, Florian Ziel",
+    "year": 2023,
+    "citations": 168,
+    "dataset": "German hourly day-ahead electricity prices, load and renewable forecasts, and fuel prices",
+    "datasetUrl": "https://github.com/gmarcjasz/distributionalnn/blob/0630b3ff16acc5883e5e2ef816882d3c5b49870f/Datasets/DE.csv",
+    "paperUrl": "https://doi.org/10.1016/j.eneco.2023.106843",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "probabilistic time series forecasting",
+      "time series forecasting",
+      "time series analysis",
+      "distributional regression"
+    ],
+    "bestFor": "Evaluating rolling predictive distributions for day-ahead prices against quantile-based alternatives.",
+    "note": "The paper's author repository serves the German analysis CSV. The retrieved header includes price, load and renewables forecasts, and fuel prices."
+  },
+  {
+    "id": "seo-text-enhanced-nowcasting",
+    "title": "Econometric forecasting using ubiquitous news text: Text-enhanced factor model",
+    "authors": "Beomseok Seo",
+    "year": 2025,
+    "citations": 11,
+    "dataset": "Korean macroeconomic series and indicators derived from news text",
+    "datasetUrl": "https://github.com/seo-beomseok/econometric_forecasting_via_news/tree/b060c52b0bbc30320c5f88192bcb931b16f90152/data",
+    "paperUrl": "https://doi.org/10.1016/j.ijforecast.2024.11.001",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "time series forecasting",
+      "dimension reduction",
+      "time series analysis",
+      "high-dimensional statistics"
+    ],
+    "bestFor": "Testing whether factors built from economic news improve forecasts of Korean macroeconomic indicators.",
+    "note": "The prepared month-over-month macroeconomic input CSV returned data. The repository also lists the text-factor and year-over-year inputs."
+  },
+  {
+    "id": "kim-ray-reich-ensemble-contributions",
+    "title": "Beyond forecast leaderboards: Measuring individual model importance based on contribution to ensemble accuracy",
+    "authors": "Minsu Kim, Evan L. Ray, Nicholas G. Reich",
+    "year": 2026,
+    "citations": 8,
+    "dataset": "Aligned mortality forecasts and observations, including a Massachusetts 2021 application",
+    "datasetUrl": "https://github.com/mkim425/replication_model-importance/tree/2d88c2e412d1b2fb1f50c7d6b31ed4c37d0cd1d6/data-raw",
+    "paperUrl": "https://doi.org/10.1016/j.ijforecast.2025.12.006",
+    "access": "open",
+    "formats": [
+      "CSV",
+      "RDS"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "forecast combination",
+      "probabilistic time series forecasting",
+      "time series forecasting",
+      "time series analysis"
+    ],
+    "bestFor": "Measuring a component forecaster's contribution to ensemble accuracy using methods that account for other forecasts.",
+    "note": "Both the Massachusetts forecast R object and the matching observation CSV returned bytes. The directory also lists broader analysis and simulated inputs."
+  },
+  {
+    "id": "corani-azzimonti-rubattu-count-reconciliation",
+    "title": "Probabilistic reconciliation of count time series",
+    "authors": "Giorgio Corani, Dario Azzimonti, Nicolò Rubattu",
+    "year": 2024,
+    "citations": 13,
+    "dataset": "Monthly automotive spare-parts demand series from expsmooth::carparts",
+    "datasetUrl": "https://github.com/cran/expsmooth/blob/master/data/carparts.rda",
+    "paperUrl": "https://doi.org/10.1016/j.ijforecast.2023.04.003",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "example-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "probabilistic time series forecasting",
+      "hierarchical forecasting",
+      "time series forecasting",
+      "time series analysis"
+    ],
+    "bestFor": "Reconciling integer-valued monthly demand forecasts across temporal aggregation levels.",
+    "note": "The paper selects 219 series from the larger package object based on demand frequency. The public link serves that upstream object, not the final subset."
+  },
+  {
+    "id": "wegmueller-glocker-weekly-economic-index",
+    "title": "US weekly economic index: Replication and extension",
+    "authors": "Philipp Wegmüller, Christian Glocker",
+    "year": 2023,
+    "citations": 6,
+    "dataset": "Public input series and saved weekly US economic indices and forecast benchmarks",
+    "datasetUrl": "https://doi.org/10.15456/jae.2023075.0909504723",
+    "paperUrl": "https://doi.org/10.1002/jae.2979",
+    "access": "open",
+    "formats": [
+      "RData",
+      "ZIP"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "time series forecasting",
+      "dimension reduction",
+      "time series analysis",
+      "high-dimensional statistics"
+    ],
+    "bestFor": "Comparing time-series adjustments and dynamic-factor nowcasts in the US weekly economic index.",
+    "note": "The archive lists data.Rdata and us_wei.Rdata. The README distinguishes public inputs from five proprietary source series that are not supplied."
+  },
+  {
+    "id": "fitzgerald-sice-double-lasso-replication",
+    "title": "Double LASSO: Replication and Practical Insights",
+    "authors": "Jack Fitzgerald Sice, Finn Lattimore, Tim Robinson, Anna Zhu",
+    "year": 2026,
+    "citations": 2,
+    "dataset": "Transformed state-level crime study inputs for comparing double LASSO and related estimators",
+    "datasetUrl": "https://doi.org/10.15456/jae.2025335.0258270663",
+    "paperUrl": "https://doi.org/10.1002/jae.70041",
+    "access": "open",
+    "formats": [
+      "MAT",
+      "ZIP"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "variable selection",
+      "high-dimensional statistics",
+      "treatment effect estimation",
+      "causal inference"
+    ],
+    "bestFor": "Assessing how covariate selection and tuning affect treatment-effect estimates.",
+    "note": "The journal archive's empirical-example ZIP returned a header. Its README identifies the MATLAB inputs and distinguishes data from separate simulation outputs."
+  },
+  {
+    "id": "baltagi-ghosh-quantile-regression-replication",
+    "title": "Replication of Unconditional Quantile Regressions by Firpo, Fortin and Lemieux (2009)",
+    "authors": "Badi H. Baltagi, Pallab Kumar Ghosh",
+    "year": 2017,
+    "citations": 22,
+    "dataset": "CPS wage microdata extracts for the original male-wage example and additional year-by-sex analyses",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/replication-of-unconditional-quantile-regressions-by-firpo-fortin-and-lemieux-2009",
+    "paperUrl": "https://doi.org/10.1002/jae.2477",
+    "access": "open",
+    "formats": [
+      "Stata",
+      "TXT"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "quantile regression"
+    ],
+    "bestFor": "Replicating recentered-influence-function wage regressions and comparing distributional estimates across samples.",
+    "note": "The journal archive serves men8385.dta and lists additional male and female samples for 1973, 1989, and 2005."
+  },
+  {
+    "id": "firpo-fortin-lemieux-unconditional-quantile",
+    "title": "Unconditional Quantile Regressions",
+    "authors": "Sergio Firpo, Nicole M. Fortin, Thomas Lemieux",
+    "year": 2009,
+    "citations": 3112,
+    "dataset": "Male wage extract with 26,695 observations and 10 variables from the 1983-1985 US Current Population Survey",
+    "datasetUrl": "https://github.com/cran/rifreg/blob/master/data/men8385.rda",
+    "paperUrl": "https://doi.org/10.3982/ecta6822",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "example-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "quantile regression"
+    ],
+    "bestFor": "Estimating how covariates shift quantiles of a marginal wage distribution.",
+    "note": "The rifreg::men8385 example contains 26,695 of the original 266,956 observations and a subset of variables for the paper's wage application."
+  },
+  {
+    "id": "pang-liu-xu-bayesian-synthetic-control",
+    "title": "A Bayesian Alternative to Synthetic Control for Comparative Case Studies",
+    "authors": "Xun Pang, Licheng Liu, Yiqing Xu",
+    "year": 2022,
+    "citations": 84,
+    "dataset": "German reunification economic panel for Bayesian counterfactual estimation",
+    "datasetUrl": "https://doi.org/10.7910/DVN/B6SWA1",
+    "paperUrl": "https://doi.org/10.1017/pan.2021.22",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "Stata"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "synthetic control methods",
+      "bayesian inference",
+      "multilevel modeling",
+      "quasi-experimental designs",
+      "treatment effect estimation",
+      "causal inference"
+    ],
+    "bestFor": "Estimating a single treated unit's counterfactual trajectory using a dynamic latent-factor model.",
+    "note": "The publisher links the replication archive. Its ZIP directory confirms repgermany.dta. The second case has a separate analysis script; this record does not claim that its input file is bundled."
+  },
+  {
+    "id": "parker-synthetic-controls-death-penalty",
+    "title": "Death Penalty Statutes and Murder Rates: Evidence From Synthetic Controls",
+    "authors": "Brett Parker",
+    "year": 2021,
+    "citations": 12,
+    "dataset": "US state homicide rates, death-penalty policy dates, and state-level predictors",
+    "datasetUrl": "https://doi.org/10.7910/DVN/YIA4MA",
+    "paperUrl": "https://doi.org/10.1111/jels.12291",
+    "access": "open",
+    "formats": [
+      "CSV",
+      "ZIP"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "synthetic control methods",
+      "panel data methods",
+      "quasi-experimental designs",
+      "treatment effect estimation",
+      "longitudinal data analysis",
+      "causal inference"
+    ],
+    "bestFor": "Applying and stress-testing synthetic controls in state-level policy evaluation.",
+    "note": "The public ZIP directory lists Murder.Death.Penalty.csv, several homicide measures, and separate state covariate files."
+  },
+  {
+    "id": "angrist-imbens-krueger-jackknife-iv",
+    "title": "Jackknife instrumental variables estimation",
+    "authors": "Joshua D. Angrist, Guido W. Imbens, Alan B. Krueger",
+    "year": 1999,
+    "citations": 455,
+    "dataset": "1980 US Census earnings and schooling extract for quarter-of-birth instruments",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/jackknife-instrumental-variables-estimation",
+    "paperUrl": "https://onlinelibrary.wiley.com/doi/10.1002/%28SICI%291099-1255%28199901/02%2914%3A1%3C57%3A%3AAID-JAE501%3E3.0.CO%3B2-G",
+    "access": "open",
+    "formats": [
+      "DAT"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "instrumental variables",
+      "quasi-experimental designs",
+      "treatment effect estimation",
+      "causal inference",
+      "resampling methods"
+    ],
+    "bestFor": "Comparing jackknife instrumental variables with other estimators when there are many instruments.",
+    "note": "The journal archive serves jive.dat. The author archive identifies it as the covariate-free extract for the 30-instrument example in Table II."
+  },
+  {
+    "id": "merlo-multivariate-unconditional-quantiles",
+    "title": "Unified Unconditional Regression for Multivariate Quantiles, M-Quantiles, and Expectiles",
+    "authors": "Luca Merlo, Lea Petrella, Nicola Salvati, Nikos Tzavidis",
+    "year": 2024,
+    "citations": 8,
+    "dataset": "Bank of Italy Survey on Household Income and Wealth, 2016 annual microdata",
+    "datasetUrl": "https://statistiche.bancaditalia.it/accedi-ai-dati/granular-data-research-data-center/shiw-survey-on-household-income-and-wealth",
+    "paperUrl": "https://doi.org/10.1080/01621459.2023.2250512",
+    "access": "open-link",
+    "formats": [
+      "CSV",
+      "Stata",
+      "SAS",
+      "ZIP"
+    ],
+    "properties": [
+      "existing-dataset",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "quantile regression"
+    ],
+    "bestFor": "Estimating changes in joint unconditional consumption and net-wealth distributions as predictors such as income vary.",
+    "note": "The Bank of Italy lists research-use 2016 microdata and documentation. The download and the paper's derived analysis matrix were not verified."
+  },
+  {
+    "id": "yao-etal-variational-diagnostics-eight-schools",
+    "title": "Yes, but Did It Work?: Evaluating Variational Inference",
+    "authors": "Yuling Yao, Aki Vehtari, Daniel Simpson, Andrew Gelman",
+    "year": 2018,
+    "citations": 205,
+    "dataset": "Eight Schools aggregate coaching-effect estimates and standard errors as embedded in the authors' worked example",
+    "datasetUrl": "https://github.com/yao-yl/Evaluating-Variational-Inference/blob/74d4b074992d3b9f4f619eca648429348d31b4c8/R_code/Figure_6_eight_school_cgr.R",
+    "paperUrl": "https://proceedings.mlr.press/v80/yao18a.html",
+    "access": "open",
+    "formats": [
+      "R"
+    ],
+    "properties": [
+      "example-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "variational inference",
+      "bayesian hierarchical models",
+      "bayesian inference",
+      "multilevel modeling"
+    ],
+    "bestFor": "Checking variational posterior accuracy and simulation-based calibration under different hierarchical parametrizations.",
+    "note": "The public example contains the eight observed effect estimates and standard errors as literal input vectors. Its calibration draws are generated rather than distributed as saved results."
+  },
+  {
+    "id": "wan-sun-xu-selective-panel-groups",
+    "title": "Conditional Selective Inference for the Selected Groups in Panel Data",
+    "authors": "Chuang Wan, Jiajun Sun, Xingbai Xu",
+    "year": 2025,
+    "citations": 0,
+    "dataset": "World Development Indicators for country-level emissions, income, and imports, 1995-2010",
+    "datasetUrl": "https://databank.worldbank.org/source/world-development-indicators",
+    "paperUrl": "https://arxiv.org/abs/2511.04466",
+    "access": "open",
+    "formats": [
+      "CSV",
+      "JSON"
+    ],
+    "properties": [
+      "existing-dataset",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "panel data methods",
+      "clustering",
+      "longitudinal data analysis"
+    ],
+    "bestFor": "Testing differences in slopes after estimating groups of countries from the same panel.",
+    "note": "The paper identifies WDI and lists the 70 countries. A WDI imports-series API call succeeded; the link is to the upstream data rather than the authors' assembled panel."
+  },
+  {
+    "id": "mizui-latent-cluster-selective-inference",
+    "title": "Selective Inference for Deep Clustering in Latent Spaces",
+    "authors": "Eina Mizui, Tomohiro Shiraishi, Shunichi Nishino, Ichiro Takeuchi",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Public processed SEQC neuroblastoma expression matrices, GEO GSE49711",
+    "datasetUrl": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE49711",
+    "paperUrl": "https://arxiv.org/abs/2609.28756",
+    "access": "open",
+    "formats": [
+      "TXT",
+      "GZIP"
+    ],
+    "properties": [
+      "existing-dataset",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "clustering",
+      "dimension reduction",
+      "high-dimensional statistics"
+    ],
+    "bestFor": "Testing feature differences between groups defined by clustering in a fitted representation.",
+    "note": "The paper names the accession for its neuroblastoma application. A processed matrix returned a gzip header; the link does not supply the authors' train-test split."
+  },
+  {
+    "id": "hladka-martinkova-difnlr",
+    "title": "difNLR: Generalized Logistic Regression Models for DIF and DDF Detection",
+    "authors": "Adéla Hladká, Patrícia Martinková",
+    "year": 2020,
+    "citations": 44,
+    "dataset": "Simulated test scores and multiple-choice responses from the documented difNLR package examples",
+    "datasetUrl": "https://github.com/cran/difNLR/tree/f915ac87ddbc5c2fc486f9fe2b62a3802af07b61/data",
+    "paperUrl": "https://doi.org/10.32614/rj-2020-014",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "simulation-data",
+      "example-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "item response theory"
+    ],
+    "bestFor": "Comparing item- and distractor-level differences across groups when matching on a total score.",
+    "note": "The public package supplies GMAT, GMATtest, and GMATkey, generated from published item parameters. These worked package examples are distinct from the simulations generated in the article."
+  },
+  {
+    "id": "tanaka-amaliah-doe-package-landscape",
+    "title": "Current State and Prospects of R-Packages for the Design of Experiments",
+    "authors": "Emi Tanaka, Dewi Amaliah",
+    "year": 2024,
+    "citations": 2,
+    "dataset": "Processed CRAN package and download metadata used to compare design-of-experiments packages with other task views",
+    "datasetUrl": "https://github.com/emitanaka/paper-DoE-review/tree/8ce8a6e6451fe44af59547be830dc5da86849e89/output",
+    "paperUrl": "https://doi.org/10.32614/rj-2024-013",
+    "access": "open",
+    "formats": [
+      "RDS"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [],
+    "bestFor": "Exploring concentration and trends in R package downloads and metadata across task views.",
+    "note": "The article links the author repository. The prepared package data and summary table returned R-object headers. These are usage data, not experimental responses."
+  },
+  {
+    "id": "dumelle-higham-verhoef-spmodel",
+    "title": "spmodel: Spatial statistical modeling and prediction in R",
+    "authors": "Michael Dumelle, Matt Higham, Jay M. Ver Hoef",
+    "year": 2023,
+    "citations": 48,
+    "dataset": "Zinc and other metal concentrations at 365 georeferenced Alaska moss sampling sites",
+    "datasetUrl": "https://github.com/USEPA/spmodel/blob/1e1300cc475cf0c008d830dcbd41afbfbb1d87e9/data/moss.rda",
+    "paperUrl": "https://doi.org/10.1371/journal.pone.0282524",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "example-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "spatial statistics"
+    ],
+    "bestFor": "Estimating the spatial relationship between moss zinc levels and distance to a mining road.",
+    "note": "The paper uses the moss object in its point-referenced example. The EPA package object returned bytes."
+  },
+  {
+    "id": "dumelle-ssn2-stream-temperatures",
+    "title": "SSN2: The next generation of spatial stream network modeling in R",
+    "authors": "Michael Dumelle, Erin E. Peterson, Jay M. Ver Hoef, Alan Pearse, Daniel J. Isaak",
+    "year": 2024,
+    "citations": 31,
+    "dataset": "Idaho Middle Fork Salmon River stream-network geometry, monitoring stations, and prediction locations",
+    "datasetUrl": "https://github.com/USEPA/SSN2/tree/a3d43ecd8c7d6110394361d16555ac8f54c98880/inst/lsndata/MiddleFork04.ssn",
+    "paperUrl": "https://doi.org/10.21105/joss.06389",
+    "access": "open",
+    "formats": [
+      "GeoPackage",
+      "RData",
+      "TXT"
+    ],
+    "properties": [
+      "package-data",
+      "example-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "spatial statistics"
+    ],
+    "bestFor": "Estimating stream temperature with covariance that follows the stream network.",
+    "note": "The worked example names MiddleFork04.ssn. The site GeoPackage and prediction-distance R objects returned bytes."
+  },
+  {
+    "id": "ropkins-carslaw-openair",
+    "title": "openair: Data Analysis Tools for the Air Quality Community",
+    "authors": "Karl Ropkins, David C. Carslaw",
+    "year": 2012,
+    "citations": 44,
+    "dataset": "Hourly London Marylebone Road air-pollution and weather measurements, 1998 to June 2005",
+    "datasetUrl": "https://github.com/openair-project/openair/blob/3d19b730e062d04c7234499f4c819a8e7ddcf4df/data/mydata.rda",
+    "paperUrl": "https://doi.org/10.32614/rj-2012-003",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "example-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "time series analysis"
+    ],
+    "bestFor": "Exploring air-pollution patterns by wind direction and time of day using the package's demonstrations.",
+    "note": "The paper names mydata. The package object returned bytes and the documentation identifies the monitoring station and date range."
+  },
+  {
+    "id": "hirsch-moyer-archfield-wrtds",
+    "title": "Weighted Regressions on Time, Discharge, and Season (WRTDS), with an Application to Chesapeake Bay River Inputs",
+    "authors": "Robert M. Hirsch, Douglas L. Moyer, Stacey A. Archfield",
+    "year": 2010,
+    "citations": 685,
+    "dataset": "Choptank River discharge and nitrate measurements in the EGRET package example",
+    "datasetUrl": "https://github.com/cran/EGRET/blob/b2dc1a1907bba862c24a1cc4e69c5a0acc3163d7/data/Choptank_eList.RData",
+    "paperUrl": "https://doi.org/10.1111/j.1752-1688.2010.00482.x",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "example-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "time series analysis"
+    ],
+    "bestFor": "Estimating flow-normalized nutrient trends after accounting for discharge and season.",
+    "note": "USGS documents the package example from the same station used in the paper. The R object returned bytes; coverage may differ from the original analysis extract."
+  },
+  {
+    "id": "ahijevych-spatial-precipitation-verification",
+    "title": "Application of Spatial Verification Methods to Idealized and NWP-Gridded Precipitation Forecasts",
+    "authors": "David Ahijevych, Eric Gilleland, Barbara G. Brown, Elizabeth E. Ebert",
+    "year": 2009,
+    "citations": 137,
+    "dataset": "Idealized and observed gridded precipitation examples from the Spatial Forecast Verification Intercomparison Project",
+    "datasetUrl": "https://github.com/cran/SpatialVx/tree/629e39f1437cda7c9587d0aae371b96026ead583/data",
+    "paperUrl": "https://doi.org/10.1175/2009waf2222298.1",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "example-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "spatial statistics"
+    ],
+    "bestFor": "Comparing diagnostics for displacement and structure in gridded precipitation verification.",
+    "note": "The package files for the idealized fields and a real forecast-observation pair returned bytes. These are examples from the intercomparison, not the entire original collection."
+  },
+  {
+    "id": "valavi-blockcv-spatial-holdout",
+    "title": "blockCV: An R package for generating spatially or environmentally separated folds for k-fold cross-validation of species distribution models",
+    "authors": "Roozbeh Valavi, Jane Elith, José J. Lahoz‐Monfort, Gurutzeta Guillera‐Arroita",
+    "year": 2019,
+    "citations": 1663,
+    "dataset": "Simulated georeferenced species presence and absence data in the public blockCV example",
+    "datasetUrl": "https://github.com/rvalavi/blockCV/blob/51e6903fe652411248aa20937c80b122e5e12e09/inst/extdata/species.csv",
+    "paperUrl": "https://doi.org/10.1111/2041-210x.13107",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "package-data",
+      "example-data",
+      "simulation-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "spatial statistics"
+    ],
+    "bestFor": "Constructing spatially separated training and test folds and comparing them with random folds.",
+    "note": "The authors' current package vignette identifies these coordinate and occurrence columns as simulated. This is a current package example, not a verified copy of the historical analysis inputs."
+  },
+  {
+    "id": "piepho-edmondson-factorial-crops",
+    "title": "A tutorial on the statistical analysis of factorial experiments with qualitative and quantitative treatment factor levels",
+    "authors": "H. P. Piepho, R. N. Edmondson",
+    "year": 2018,
+    "citations": 131,
+    "dataset": "Crop trials with factorial and split-plot designs in agriTutorial, including rice yield",
+    "datasetUrl": "https://github.com/cran/agriTutorial/tree/b4735329a030f9f78a71ac0554ac1f9d38a46805/data",
+    "paperUrl": "https://doi.org/10.1111/jac.12267",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "experimental-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "factorial experimental design",
+      "multilevel modeling"
+    ],
+    "bestFor": "Modeling crop responses to qualitative and quantitative treatment levels under split-plot restrictions.",
+    "note": "The package documentation matches five crop datasets to the five paper examples. The rice example returned a compressed R header."
   }
 ]

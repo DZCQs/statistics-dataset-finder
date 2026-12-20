@@ -41,7 +41,9 @@ const topicExclusions = new Map([
   ["rj-npcure-mixture-cure", new Set(["longitudinal data analysis"])],
   ["arxiv-perry-score-thinning-glasgow", new Set(["robust statistics"])],
   ["jmlr-duy-takeuchi-generalized-lasso", new Set(["multiple testing"])],
-  ["jmlr-liu-panigrahi-distributed-selective", new Set(["multiple testing"])]
+  ["jmlr-liu-panigrahi-distributed-selective", new Set(["multiple testing"])],
+  ["wan-sun-xu-selective-panel-groups", new Set(["multiple testing"])],
+  ["mizui-latent-cluster-selective-inference", new Set(["multiple testing"])]
 ]);
 
 const parentRules = [
