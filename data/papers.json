@@ -101911,5 +101911,777 @@
     ],
     "bestFor": "Modeling crop responses to qualitative and quantitative treatment levels under split-plot restrictions.",
     "note": "The package documentation matches five crop datasets to the five paper examples. The rice example returned a compressed R header."
+  },
+  {
+    "id": "fontaine-naivi-cora",
+    "title": "Missing Value Imputation in Relational Data Using Variational Inference",
+    "authors": "Simon Fontaine, Jian Kang, Ji Zhu",
+    "year": 2026,
+    "citations": 4,
+    "dataset": "Cora citation network and document word indicators in the NAIVI replication repository",
+    "datasetUrl": "https://github.com/fontaine618/NAIVI/tree/8e992953bab80321f1cbc164b06cff13c5617bfe/datasets/cora",
+    "paperUrl": "https://doi.org/10.1080/10618600.2025.2510494",
+    "access": "open",
+    "formats": [
+      "TXT"
+    ],
+    "properties": [
+      "replication-data",
+      "network-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "missing data",
+      "statistical network models",
+      "variational inference",
+      "latent variable models",
+      "bayesian inference"
+    ],
+    "bestFor": "Imputing node attributes by jointly modeling a citation network and its attributes.",
+    "note": "The linked folder contains the Cora content and citation files; both returned bytes. The study introduces missingness for evaluation."
+  },
+  {
+    "id": "husson-multilevel-svd-ozone",
+    "title": "Imputation of Mixed Data With Multilevel Singular Value Decomposition",
+    "authors": "François Husson, Julie Josse, Balasubramanian Narasimhan, Geneviève Robin",
+    "year": 2019,
+    "citations": 44,
+    "dataset": "Bundled ozone example for multilevel SVD imputation in missMDA",
+    "datasetUrl": "https://github.com/cran/missMDA/blob/ee665b1d5867576567beaf3c35c2cbd9a6ec7abb/data/ozone.rda",
+    "paperUrl": "https://doi.org/10.1080/10618600.2019.1585261",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "example-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "missing data",
+      "dimension reduction",
+      "multilevel modeling",
+      "high-dimensional statistics"
+    ],
+    "bestFor": "Imputing mixed variables in multilevel data using within- and between-group structure.",
+    "note": "The missMDA manual cites this paper for the method and uses its ozone dataset to illustrate the workflow. The package data returned a compressed R header; these are not the paper's hospital data."
+  },
+  {
+    "id": "hoff-flim-panss",
+    "title": "Farewell's Linear Increments Model for Missing Data: The FLIM package",
+    "authors": "Rune Hoff, Jon Michael Gran, Daniel Farewell",
+    "year": 2014,
+    "citations": 8,
+    "dataset": "PANSS longitudinal scores from the schizophrenia trial example bundled with FLIM",
+    "datasetUrl": "https://github.com/cran/FLIM/blob/f931c1823cc1128d795ffd3f6c2b3dbeb8e8d5c6/data/panss.rda",
+    "paperUrl": "https://doi.org/10.32614/rj-2014-030",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "longitudinal",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "missing data",
+      "longitudinal data analysis",
+      "resampling methods"
+    ],
+    "bestFor": "Fitting linear increments models to incomplete follow-up and obtaining bootstrap intervals.",
+    "note": "The article analyzes this packaged subset of 685 observations from 150 participants. The R data file returned bytes; the full trial is not included."
+  },
+  {
+    "id": "beck-imputetestbench-nottem",
+    "title": "R Package imputeTestbench to Compare Imputation Methods for Univariate Time Series",
+    "authors": "Marcus W. Beck, Neeraj Bokde, Gualberto Asencio-Cortés, Kishore Kulat",
+    "year": 2018,
+    "citations": 28,
+    "dataset": "Monthly Nottingham Castle temperatures (nottem) in the R datasets package",
+    "datasetUrl": "https://github.com/vincentarelbundock/Rdatasets/blob/1dcc2bf5f955cc1224a3e1307256e1fe86b68dae/csv/datasets/nottem.csv",
+    "paperUrl": "https://doi.org/10.32614/rj-2018-024",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "package-data",
+      "time-series",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "missing data",
+      "time series analysis"
+    ],
+    "bestFor": "Comparing imputation methods when points or stretches of a univariate time series are masked.",
+    "note": "The article uses nottem as an example. The public CSV returned data; missing values are introduced during the evaluation."
+  },
+  {
+    "id": "guernec-otrecod-school-api",
+    "title": "OTrecod: An R Package for Data Fusion using Optimal Transportation Theory",
+    "authors": "Gregory Guernec, Valerie Gares, Jeremy Omer, Philippe Saint-Pierre, Nicolas Savy",
+    "year": 2023,
+    "citations": 2,
+    "dataset": "California school Academic Performance Index files for two counties, bundled with OTrecod",
+    "datasetUrl": "https://github.com/cran/OTrecod/tree/81f1653d795e2b6b994f828cf48dcdec829e5ef5/data",
+    "paperUrl": "https://doi.org/10.32614/rj-2023-006",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "example-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "missing data"
+    ],
+    "bestFor": "Combining samples with shared covariates and variables observed in only one source.",
+    "note": "The article documents the school example. Both api29.rda and api35.rda returned bytes; the method fuses separate samples rather than identifying duplicate schools."
+  },
+  {
+    "id": "pennoni-lmest-school-assessments",
+    "title": "LMest: An R Package for Estimating Generalized Latent Markov Models",
+    "authors": "Fulvia Pennoni, Silvia Pandolfi, Francesco Bartolucci",
+    "year": 2024,
+    "citations": 7,
+    "dataset": "Minnesota school assessment data from the Beyond Multiple Linear Regression companion repository",
+    "datasetUrl": "https://github.com/proback/BeyondMLR/blob/master/data/chart_wide_condense.csv",
+    "paperUrl": "https://doi.org/10.32614/rj-2024-036",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "public-data",
+      "longitudinal",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "latent variable models",
+      "longitudinal data analysis",
+      "missing data"
+    ],
+    "bestFor": "Fitting generalized latent Markov models to repeated assessments with incomplete observations.",
+    "note": "The article uses assessments from 2008 to 2010. The companion CSV returned headers and rows for the documented application."
+  },
+  {
+    "id": "urlacher-gender-survey-weighting",
+    "title": "Gender Identification and Survey Weighting: A Shifting Landscape",
+    "authors": "Brian R. Urlacher",
+    "year": 2023,
+    "citations": 8,
+    "dataset": "Unweighted survey demographic data in the Harvard Dataverse replication deposit",
+    "datasetUrl": "https://doi.org/10.7910/DVN/P6IHTM",
+    "paperUrl": "https://doi.org/10.1017/s1049096522001081",
+    "access": "open",
+    "formats": [
+      "XLSX"
+    ],
+    "properties": [
+      "replication-data",
+      "survey-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "survey weighting",
+      "complex survey design",
+      "survey methodology"
+    ],
+    "bestFor": "Studying how gender categories and population margins affect survey weights.",
+    "note": "The deposit's Unweighted Demographics.xlsx returned an XLSX header. Four text logs document raking to census totals under different category definitions; the deposit does not supply the full outcome dataset."
+  },
+  {
+    "id": "ghitza-gelman-deep-mrp-vote",
+    "title": "Deep Interactions with MRP: Election Turnout and Voting Patterns Among Small Electoral Subgroups",
+    "authors": "Yair Ghitza, Andrew Gelman",
+    "year": 2013,
+    "citations": 216,
+    "dataset": "Vote-choice survey, CPS, and Census PUMS inputs for 2000, 2004, and 2008",
+    "datasetUrl": "https://doi.org/10.7910/DVN/PZAOO6",
+    "paperUrl": "https://doi.org/10.1111/ajps.12004",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "DAT"
+    ],
+    "properties": [
+      "replication-data",
+      "survey-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "small area estimation",
+      "bayesian hierarchical models",
+      "survey methodology",
+      "bayesian inference",
+      "multilevel modeling"
+    ],
+    "bestFor": "Estimating turnout and vote choice for small electoral subgroups with multilevel regression and poststratification.",
+    "note": "The replication archive lists separate vote-choice survey, CPS, and Census inputs. The ZIP directory was checked without executing any files."
+  },
+  {
+    "id": "leemann-wasserfallen-synthetic-poststratification",
+    "title": "Extending the Use and Prediction Precision of Subnational Public Opinion Estimation",
+    "authors": "Lucas Leemann, Fabio Wasserfallen",
+    "year": 2017,
+    "citations": 89,
+    "dataset": "Swiss public-opinion, census, and regional inputs for synthetic poststratification",
+    "datasetUrl": "https://doi.org/10.7910/DVN/I0VEMG",
+    "paperUrl": "https://doi.org/10.1111/ajps.12319",
+    "access": "open",
+    "formats": [
+      "TAB",
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "survey-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "small area estimation",
+      "multilevel modeling",
+      "survey methodology"
+    ],
+    "bestFor": "Estimating subnational opinion when only marginal population counts are available.",
+    "note": "The authors' replication deposit serves the BfS table, census CSV, and state example table."
+  },
+  {
+    "id": "hanretty-lauderdale-vivyan-constituencies",
+    "title": "Comparing Strategies for Estimating Constituency Opinion from National Survey Samples",
+    "authors": "Chris Hanretty, Benjamin E. Lauderdale, Nick Vivyan",
+    "year": 2018,
+    "citations": 56,
+    "dataset": "British constituency opinion survey, local covariates, and boundary shapes",
+    "datasetUrl": "https://doi.org/10.7910/DVN/IVNNBK",
+    "paperUrl": "https://doi.org/10.1017/psrm.2015.79",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "Stata",
+      "SHP"
+    ],
+    "properties": [
+      "replication-data",
+      "survey-data",
+      "spatial-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "small area estimation",
+      "multilevel modeling",
+      "spatial statistics",
+      "survey methodology"
+    ],
+    "bestFor": "Comparing multilevel poststratification models that use local covariates or smooth constituency estimates across space.",
+    "note": "The Dataverse ZIP directory lists the cumulative British survey file, constituency covariates, and geographic shapes."
+  },
+  {
+    "id": "corneli-ordinal-co-clustering",
+    "title": "Co-Clustering of Ordinal Data via Latent Continuous Random Variables and Not Missing at Random Entries",
+    "authors": "Marco Corneli, Charles Bouveyron, Pierre Latouche",
+    "year": 2020,
+    "citations": 33,
+    "dataset": "Simulated ordinal matrix and cluster assignments bundled with ordinalLBM",
+    "datasetUrl": "https://github.com/cran/ordinalLBM/blob/master/data/olbm_dat.RData",
+    "paperUrl": "https://doi.org/10.1080/10618600.2020.1739533",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "example-data",
+      "simulation-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "clustering",
+      "missing data",
+      "nonignorable missing data"
+    ],
+    "bestFor": "Trying an ordinal latent block model and examining sensitivity to nonignorable missing entries.",
+    "note": "The companion package provides a simulation with known group assignments. The R file returned bytes; the paper's Amazon analysis subset was not verified."
+  },
+  {
+    "id": "zhu-wang-samworth-primepca",
+    "title": "High-Dimensional Principal Component Analysis with Heterogeneous Missingness",
+    "authors": "Ziwei Zhu, Tengyao Wang, Richard J. Samworth",
+    "year": 2022,
+    "citations": 89,
+    "dataset": "Million Song Dataset Challenge sparse user-song listening counts",
+    "datasetUrl": "https://www.kaggle.com/competitions/msdchallenge/data",
+    "paperUrl": "https://doi.org/10.1111/rssb.12550",
+    "access": "credentialed",
+    "formats": [
+      "TXT"
+    ],
+    "properties": [
+      "benchmark-data",
+      "upstream-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "dimension reduction",
+      "missing data",
+      "high-dimensional statistics"
+    ],
+    "bestFor": "Estimating principal components with heterogeneous observation rates in a sparse listening matrix.",
+    "note": "The article links this competition as its upstream source. The public page is reachable, but Kaggle's list and download endpoints returned 401 without an account. The authors' filtering is not included."
+  },
+  {
+    "id": "zhao-ghosh-rao-wu-bayesian-empirical-likelihood",
+    "title": "Bayesian Empirical Likelihood Inference with Complex Survey Data",
+    "authors": "Puying Zhao, Malay Ghosh, J. N. K. Rao, Changbao Wu",
+    "year": 2020,
+    "citations": 42,
+    "dataset": "International Tobacco Control Canada Wave 8 survey data",
+    "datasetUrl": "https://itcproject.org/countries/canada/",
+    "paperUrl": "https://doi.org/10.1111/rssb.12342",
+    "access": "request",
+    "formats": [],
+    "properties": [
+      "survey-data",
+      "upstream-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "survey weighting",
+      "bayesian inference",
+      "complex survey design",
+      "survey methodology"
+    ],
+    "bestFor": "Combining Bayesian empirical likelihood with survey weighting and design information.",
+    "note": "The official Canada page lists Wave 8 and links to the project's data request process. The paper analyzes a subset of 901 respondents; that extract is not linked."
+  },
+  {
+    "id": "svahn-sysoev-selective-imputation",
+    "title": "Selective Imputation of Covariates in High Dimensional Censored Data",
+    "authors": "Caroline Svahn, Oleg Sysoev",
+    "year": 2022,
+    "citations": 7,
+    "dataset": "Artificial censored-covariate dataset in the journal's supplementary archive",
+    "datasetUrl": "https://www.tandfonline.com/doi/abs/10.1080/10618600.2022.2035233#supplemental-material",
+    "paperUrl": "https://doi.org/10.1080/10618600.2022.2035233",
+    "access": "open-link",
+    "formats": [
+      "ZIP"
+    ],
+    "properties": [
+      "supplementary-data",
+      "simulation-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "missing data",
+      "multiple imputation",
+      "high-dimensional statistics"
+    ],
+    "bestFor": "Comparing selective and full covariate imputation for high-dimensional censored data.",
+    "note": "The publisher lists the supplementary archive, and the article identifies the artificial data inside it. The archive download could not be independently inspected."
+  },
+  {
+    "id": "bian-yi-he-boosting-mnar",
+    "title": "Boosting Prediction with Data Missing Not at Random",
+    "authors": "Yuan Bian, Grace Y. Yi, Wenqing He",
+    "year": 2026,
+    "citations": 1,
+    "dataset": "Korean Labor and Income Panel Study waves 10 and 11",
+    "datasetUrl": "https://www.kli.re.kr/klips_eng",
+    "paperUrl": "https://doi.org/10.1080/10618600.2025.2541012",
+    "access": "credentialed",
+    "formats": [
+      "Stata",
+      "SPSS",
+      "SAS",
+      "Excel"
+    ],
+    "properties": [
+      "panel-data",
+      "upstream-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "nonignorable missing data",
+      "missing data"
+    ],
+    "bestFor": "Predicting income when the outcome is missing not at random, using previous-year income and demographics as predictors.",
+    "note": "The paper identifies the 2007 and 2008 waves. The official KLIPS portal lists downloads after registration; the authors' 2,501-worker subset was not verified."
+  },
+  {
+    "id": "ranalli-martella-ordinal-urv",
+    "title": "A novel model-based biclustering for ordinal data via a URV approach",
+    "authors": "Monia Ranalli, Francesca Martella",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Music and Mental Health Survey Results ordinal questionnaire dataset",
+    "datasetUrl": "https://www.kaggle.com/datasets/catherinerasgaitis/mxmh-survey-results",
+    "paperUrl": "https://doi.org/10.1007/s00180-026-01793-9",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "public-data",
+      "survey-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "clustering",
+      "mixture models"
+    ],
+    "bestFor": "Simultaneously clustering people and items from ordinal survey responses.",
+    "note": "The article identifies this survey. The linked public download yielded the ZIP header and the mxmh_survey_results.csv member name."
+  },
+  {
+    "id": "huang-hartman-nonignorable-response",
+    "title": "Assessing Nonignorable Response: Sensitivity Analysis for Survey Weighting, with Applications to Survey Estimates of COVID-19 Vaccination Uptake",
+    "authors": "Melody Huang, Erin Hartman",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Cleaned COVID-19 survey and ACS reference data for nonresponse sensitivity analysis",
+    "datasetUrl": "https://doi.org/10.7910/DVN/UMHAYS",
+    "paperUrl": "https://doi.org/10.1093/poq/nfag061",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "RData"
+    ],
+    "properties": [
+      "replication-data",
+      "survey-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "nonresponse adjustment",
+      "nonignorable missing data",
+      "survey weighting",
+      "survey methodology",
+      "missing data",
+      "complex survey design"
+    ],
+    "bestFor": "Assessing how survey estimates change under assumptions about nonignorable survey response.",
+    "note": "The replication ZIP directory lists cleaned COVID-19 Health and Politics, Axios, and American Community Survey inputs."
+  },
+  {
+    "id": "gupta-vats-multiple-chains-penguins",
+    "title": "Estimating Monte Carlo variance from multiple Markov chains",
+    "authors": "Kushagra Gupta, Dootika Vats",
+    "year": 2026,
+    "citations": 12,
+    "dataset": "Palmer Penguins predictor and class files in the authors' multiple-chain example",
+    "datasetUrl": "https://github.com/dvats/RBMPaperCode/tree/2efa08b685f94a42ab9d3542bf520386fc861800/examples/penguins/bnn_mcmc_examples/data/penguins",
+    "paperUrl": "https://doi.org/10.1111/sjos.70036",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "example-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "mcmc diagnostics",
+      "bayesian inference"
+    ],
+    "bestFor": "Estimating Monte Carlo variance from multiple chains in a Bayesian neural network example.",
+    "note": "The authors' Penguins input directory serves the separate predictor and label files. The linked folder does not contain the saved posterior chains."
+  },
+  {
+    "id": "vanderwerken-schmidler-mcmc-convergence",
+    "title": "Monitoring Joint Convergence of MCMC Samplers",
+    "authors": "Douglas VanDerwerken, Scott C. Schmidler",
+    "year": 2017,
+    "citations": 13,
+    "dataset": "Prostate measurements and saved sequential Monte Carlo example objects listed by the journal",
+    "datasetUrl": "https://www.tandfonline.com/doi/abs/10.1080/10618600.2017.1297240#supplemental-material",
+    "paperUrl": "https://doi.org/10.1080/10618600.2017.1297240",
+    "access": "open-link",
+    "formats": [
+      "CSV",
+      "RData"
+    ],
+    "properties": [
+      "supplementary-data",
+      "example-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "mcmc diagnostics",
+      "bayesian inference"
+    ],
+    "bestFor": "Monitoring joint convergence by treating the sampled parameter vector jointly.",
+    "note": "The publisher lists prostate.csv and SMC-example-saved-objects.RData as separate supplements. The publisher downloads were not independently inspected."
+  },
+  {
+    "id": "pickard-softimpute-infarction-complications",
+    "title": "A Hands-On Introduction to Data Analytics for Biomedical Research",
+    "authors": "Joshua Pickard, Victoria E Sturgess, Katherine O McDonald, Nicholas Rossiter, Kelly B Arnold, Yatrik M Shah, Indika Rajapakse, Daniel A Beard",
+    "year": 2025,
+    "citations": 3,
+    "dataset": "UCI Myocardial Infarction Complications dataset in the SoftImpute tutorial",
+    "datasetUrl": "https://archive.ics.uci.edu/static/public/579/data.csv",
+    "paperUrl": "https://doi.org/10.1093/function/zqaf015",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "public-data",
+      "example-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "missing data"
+    ],
+    "bestFor": "Applying low-rank matrix completion and inspecting the sensitivity of an analysis to imputed features.",
+    "note": "The tutorial identifies this UCI dataset in its missing-data example. The official CSV endpoint returned data."
+  },
+  {
+    "id": "wolniewicz-neural-surrogate-hmc",
+    "title": "Neural Surrogate HMC: On Using Neural Likelihoods for Hamiltonian Monte Carlo in Simulation‐Based Inference",
+    "authors": "L. M. Wolniewicz, P. Sadowski, C. Corti",
+    "year": 2026,
+    "citations": 2,
+    "dataset": "Cosmic-ray flux observations, simulations, and posterior draws for Neural Surrogate HMC",
+    "datasetUrl": "https://zenodo.org/records/17729139",
+    "paperUrl": "https://doi.org/10.1029/2025jh001164",
+    "access": "open-link",
+    "formats": [
+      "ZIP",
+      "DAT",
+      "HDF5"
+    ],
+    "properties": [
+      "replication-data",
+      "simulation-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "simulation-based inference",
+      "mcmc diagnostics",
+      "bayesian inference"
+    ],
+    "bestFor": "Fitting a simulator-based Bayesian model with a learned likelihood and comparing posterior output.",
+    "note": "Part 1 of the authors' Zenodo deposit publicly lists archives for AMS and PAMELA observations, simulated inputs, and posterior draws. File contents were not independently downloaded."
+  },
+  {
+    "id": "jacob-evoimp-multilabel",
+    "title": "EvoImp: Multiple Imputation of Multi-label Classification data with a genetic algorithm",
+    "authors": "Antonio Fernando Lavareda Jacob Junior, Fabricio Almeida do Carmo, Adamo Lima de Santana, Ewaldo Eder Carvalho Santana, Fabio Manoel Franca Lobato",
+    "year": 2024,
+    "citations": 5,
+    "dataset": "Six UCI multilabel datasets masked at several rates in the EvoImp evaluation",
+    "datasetUrl": "https://zenodo.org/records/7748933",
+    "paperUrl": "https://doi.org/10.1371/journal.pone.0297147",
+    "access": "open-link",
+    "formats": [
+      "ARFF"
+    ],
+    "properties": [
+      "replication-data",
+      "benchmark-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "missing data"
+    ],
+    "bestFor": "Evaluating imputation procedures across artificial missing-completely-at-random rates.",
+    "note": "The paper links this public Zenodo record. The file listing includes evaluation inputs with artificially missing entries; these files are not completed imputations."
+  },
+  {
+    "id": "breidenbach-heteroscedastic-forest-sae",
+    "title": "Unit-level and area-level small area estimation under heteroscedasticity using digital aerial photogrammetry data",
+    "authors": "Johannes Breidenbach, Steen Magnussen, Johannes Rahlf, Rasmus Astrup",
+    "year": 2018,
+    "citations": 57,
+    "dataset": "Stokke forest plot and stand files, packaged JoSAE subset",
+    "datasetUrl": "https://github.com/cran/JoSAE/blob/45317838fa2cd9dc563389b25530545f5b929e60/data/ulal.sub.samp.dat.rda",
+    "paperUrl": "https://doi.org/10.1016/j.rse.2018.04.028",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "sample-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "small area estimation",
+      "multilevel modeling",
+      "survey methodology"
+    ],
+    "bestFor": "Comparing unit- and area-level estimates of forest attributes under unequal error variance.",
+    "note": "JoSAE attributes the linked ulal.sub.samp.dat.rda and its companion ulal.sub.dom.dat.rda in the same directory to the paper. Both returned compressed R headers. The subset covers 73 plots and 15 stands."
+  },
+  {
+    "id": "breidenbach-astrup-forest-inventory-sae",
+    "title": "Small area estimation of forest attributes in the Norwegian National Forest Inventory",
+    "authors": "Johannes Breidenbach, Rasmus Astrup",
+    "year": 2012,
+    "citations": 166,
+    "dataset": "Norwegian forest biomass and canopy height plot and municipality tables in JoSAE",
+    "datasetUrl": "https://github.com/cran/JoSAE/blob/45317838fa2cd9dc563389b25530545f5b929e60/data/JoSAE.sample.data.rda",
+    "paperUrl": "https://doi.org/10.1007/s10342-012-0596-7",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "sample-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "small area estimation",
+      "multilevel modeling",
+      "survey methodology"
+    ],
+    "bestFor": "Estimating forest attributes for municipalities using plot measurements and area-level auxiliary data.",
+    "note": "The JoSAE manual attributes the linked JoSAE.sample.data.rda and its companion JoSAE.domain.data.rda in the same directory to the article. Both returned compressed R headers. The tables cover 145 plots and 14 municipalities."
+  },
+  {
+    "id": "breidenbach-mcroberts-forest-coverage",
+    "title": "Empirical coverage of model-based variance estimators for remote sensing assisted estimation of stand-level timber volume",
+    "authors": "Johannes Breidenbach, Ronald E. McRoberts, Rasmus Astrup",
+    "year": 2015,
+    "citations": 79,
+    "dataset": "Norwegian National Forest Inventory calibration plots packaged as JoSAE nfi",
+    "datasetUrl": "https://github.com/cran/JoSAE/blob/45317838fa2cd9dc563389b25530545f5b929e60/data/nfi.rdata",
+    "paperUrl": "https://doi.org/10.1016/j.rse.2015.07.026",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "sample-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "small area estimation",
+      "survey methodology"
+    ],
+    "bestFor": "Estimating stand-level timber volume and studying model-based uncertainty.",
+    "note": "The manual identifies this 131-plot calibration sample, and the R file returned bytes. The independent stand-level validation data were not verified."
+  },
+  {
+    "id": "west-mccabe-nesarc-attrition",
+    "title": "Alternative Approaches to Assessing Nonresponse Bias in Longitudinal Survey Estimates: An Application to Substance-Use Outcomes Among Young Adults in the United States",
+    "authors": "Brady Thomas West, Sean Esteban McCabe",
+    "year": 2017,
+    "citations": 21,
+    "dataset": "National Epidemiologic Survey on Alcohol and Related Conditions waves 1 and 2",
+    "datasetUrl": "https://www.niaaa.nih.gov/sites/default/files/2022DataDirectory.pdf#page=36",
+    "paperUrl": "https://doi.org/10.1093/aje/kww115",
+    "access": "request",
+    "formats": [],
+    "properties": [
+      "survey-data",
+      "upstream-data",
+      "longitudinal",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "nonresponse adjustment",
+      "multiple imputation",
+      "longitudinal data analysis",
+      "survey methodology",
+      "missing data"
+    ],
+    "bestFor": "Comparing follow-up nonresponse corrections in a longitudinal probability survey.",
+    "note": "The official data directory identifies the two legacy waves and directs researchers to request access. The prepared young-adult analysis subset was not verified."
+  },
+  {
+    "id": "wang-graubard-katki-li-kernel-cohort-weights",
+    "title": "Improving External Validity of Epidemiologic Cohort Analyses: a Kernel Weighting Approach",
+    "authors": "Lingxiao Wang, Barry I. Graubard, Hormuzd A. Katki, Yan Li",
+    "year": 2020,
+    "citations": 53,
+    "dataset": "NIH–AARP Diet and Health Study cohort used with a 1997 NHIS probability reference",
+    "datasetUrl": "https://dceg.cancer.gov/research/who-we-study/nih-aarp-diet-health-study#data-sharing",
+    "paperUrl": "https://doi.org/10.1111/rssa.12564",
+    "access": "request",
+    "formats": [],
+    "properties": [
+      "survey-data",
+      "upstream-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "survey weighting",
+      "complex survey design",
+      "survey methodology"
+    ],
+    "bestFor": "Estimating weights that align a volunteer cohort with a probability survey reference.",
+    "note": "NCI documents cohort access through a STaRS proposal, and CDC lists the 1997 NHIS reference files publicly. The authors' combined analysis extract is not linked."
+  },
+  {
+    "id": "auslen-cluster-polls-mrp",
+    "title": "Improving Subnational Opinion Estimation from Cluster-Sampled Polls",
+    "authors": "Michael Auslen",
+    "year": 2024,
+    "citations": 1,
+    "dataset": "Poststratification data for the analysis of cluster-sampled polls",
+    "datasetUrl": "https://doi.org/10.15139/S3/VD6BGL",
+    "paperUrl": "https://doi.org/10.1017/spq.2024.16",
+    "access": "open-link",
+    "formats": [],
+    "properties": [
+      "replication-data",
+      "survey-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "small area estimation",
+      "complex survey design",
+      "multilevel modeling",
+      "survey methodology"
+    ],
+    "bestFor": "Estimating subnational opinion from polls sampled in geographic clusters.",
+    "note": "The article directs readers to this DOI for poststratification data. The DOI resolves to UNC Dataverse, but an automated-access challenge prevented file inspection. Gallup Poll 1162G is a separate input."
   }
 ]
