@@ -1355,7 +1355,9 @@ export const LABEL_CANDIDATES = [
       { paperId: "jmlr-duy-takeuchi-generalized-lasso" },
       { paperId: "jmlr-liu-panigrahi-distributed-selective" },
       { paperId: "wan-sun-xu-selective-panel-groups" },
-      { paperId: "mizui-latent-cluster-selective-inference" }
+      { paperId: "mizui-latent-cluster-selective-inference" },
+      { paperId: "freidling-hsic-lasso-student-evaluations" },
+      { paperId: "zhao-small-ertefaie-effect-modification" }
     ],
     admissionConditions: [
       "Distinguish inference for data-selected targets from multiplicity adjustment for a fixed family. A single data-selected contrast need not be a multiple-testing problem; false discovery control alone is not evidence for this label.",
@@ -1381,7 +1383,8 @@ export const LABEL_CANDIDATES = [
       { paperId: "jss-lordif-differential-item-functioning" },
       { paperId: "psychometrika-strobl-rasch-trees" },
       { paperId: "epm-bollmann-berger-tutz-diftree-pcm" },
-      { paperId: "hladka-martinkova-difnlr" }
+      { paperId: "hladka-martinkova-difnlr" },
+      { paperId: "draxler-kurz-item-invariance" }
     ],
     admissionConditions: [
       "Separate item-level group or covariate differences from overall ability differences, ordinary scale linking, and factor invariance without an item-level question.",
