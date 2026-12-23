@@ -103494,5 +103494,847 @@
     ],
     "bestFor": "Comparing stratified spatially balanced cluster designs with systematic sampling under a common population frame.",
     "note": "The article identifies Data S1 as its data and R code archive. Automated download returned 403; raw forest inventory field records were not verified."
+  },
+  {
+    "id": "wang-patilea-adaptive-fpca-voltage",
+    "title": "Adaptive functional principal components analysis",
+    "authors": "Sunny G. W. Wang, Valentin Patilea, Nicolas Klutchnikoff",
+    "year": 2025,
+    "citations": 15,
+    "dataset": "UCI household electricity daily voltage curves",
+    "datasetUrl": "https://github.com/sunnywang93/FDAdapt/blob/5168a635e630692e30a26bf9a7a31d3dd9716b74/data/powerconsumption.rda",
+    "paperUrl": "https://doi.org/10.1093/jrsssb/qkae106",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "functional data analysis",
+      "dimension reduction",
+      "high-dimensional statistics"
+    ],
+    "bestFor": "Estimating principal components when observation density and curve smoothness vary.",
+    "note": "The author package exposes powerconsumption.rda. The paper uses 1,351 complete daily curves to inform its simulations and analyzes 109 June curves in its main empirical example. The file contents were not checked against either sample."
+  },
+  {
+    "id": "mori-anderlucci-projection-clustering",
+    "title": "Model-based clustering of functional data via random projection ensembles",
+    "authors": "Matteo Mori, Laura Anderlucci",
+    "year": 2026,
+    "citations": 3,
+    "dataset": "Canadian weather station temperature curves from the fda package",
+    "datasetUrl": "https://github.com/cran/fda/blob/b21dd5c1e007887bfe15b1bc4f21ee8f6b7040a7/data/CanadianWeather.rda",
+    "paperUrl": "https://doi.org/10.1007/s11634-026-00684-7",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "functional data analysis",
+      "clustering",
+      "mixture models",
+      "dimension reduction",
+      "high-dimensional statistics"
+    ],
+    "bestFor": "Clustering daily temperature profiles with ensembles of projected mixture models.",
+    "note": "The paper identifies the fda CanadianWeather data; the package object is public. The separate oil-production example is not covered by this link."
+  },
+  {
+    "id": "yarger-stoev-hsing-argo-profiles",
+    "title": "A functional-data approach to the Argo data",
+    "authors": "Drew Yarger, Stilian Stoev, Tailen Hsing",
+    "year": 2022,
+    "citations": 35,
+    "dataset": "Argo ocean temperature and salinity profiles",
+    "datasetUrl": "https://doi.org/10.17882/42182",
+    "paperUrl": "https://doi.org/10.1214/21-AOAS1477",
+    "access": "open",
+    "formats": [
+      "NetCDF"
+    ],
+    "properties": [
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "functional data analysis",
+      "spatio-temporal models",
+      "high-dimensional statistics",
+      "spatial statistics",
+      "time series analysis"
+    ],
+    "bestFor": "Estimating means and covariances for depth profiles sampled irregularly in space and time.",
+    "note": "The Argo global archive is the upstream source; a public profile index and a NetCDF profile were retrieved. This link does not reproduce the authors' spatial and temporal filters."
+  },
+  {
+    "id": "acal-statfda-running-kinematics",
+    "title": "Statfda: A User-Friendly Web Application to Analyse Curves Data from a Functional Perspective",
+    "authors": "Christian Acal, Manuel Escabias, Mariano José Valderrama, Ana M. Aguilera",
+    "year": 2026,
+    "citations": 2,
+    "dataset": "Running biomechanics at multiple treadmill speeds",
+    "datasetUrl": "https://doi.org/10.6084/m9.figshare.4543435",
+    "paperUrl": "https://doi.org/10.1080/10586458.2024.2423866",
+    "access": "open-link",
+    "formats": [
+      "TXT"
+    ],
+    "properties": [
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "functional data analysis",
+      "dimension reduction",
+      "high-dimensional statistics"
+    ],
+    "bestFor": "Exploring and reducing lower-limb motion curves under different running speeds.",
+    "note": "The paper's data statement points to this Figshare deposit. The text marker files were listed, but the automated download returned a browser challenge."
+  },
+  {
+    "id": "zhou-muller-distribution-valued-mortality",
+    "title": "Functional principal component analysis for distribution-valued processes",
+    "authors": "Hang Zhou, Hans‐Georg Müller",
+    "year": 2026,
+    "citations": 5,
+    "dataset": "Human Mortality Database age-at-death distributions",
+    "datasetUrl": "https://www.mortality.org/Data/DataAvailability",
+    "paperUrl": "https://doi.org/10.1093/jrsssb/qkag144",
+    "access": "credentialed",
+    "formats": [
+      "TXT",
+      "ZIP"
+    ],
+    "properties": [
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "functional data analysis",
+      "dimension reduction",
+      "high-dimensional statistics"
+    ],
+    "bestFor": "Estimating principal components of distribution-valued trajectories over years.",
+    "note": "The study uses age-at-death distributions for 33 countries from 1983 to 2018. Full Human Mortality Database downloads require free registration and a user agreement. The authors do not distribute the prepared extract."
+  },
+  {
+    "id": "alcacer-epifanio-functional-plane-outliers",
+    "title": "Outlier detection of clustered functional data with image and signal processing applications by archetype analysis",
+    "authors": "Aleix Alcacer, Irene Epifanio",
+    "year": 2024,
+    "citations": 8,
+    "dataset": "Plane signal trajectories in separate training and test tables",
+    "datasetUrl": "https://github.com/aleixalcacer/JA-ODCFDAA/tree/90d5d82e077ba310c434a668ec95d25528a7b0da/planes/data",
+    "paperUrl": "https://doi.org/10.1371/journal.pone.0311418",
+    "access": "open",
+    "formats": [
+      "TXT"
+    ],
+    "properties": [
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "functional data analysis",
+      "clustering",
+      "high-dimensional statistics"
+    ],
+    "bestFor": "Detecting atypical curves in clustered signal data through archetype analysis.",
+    "note": "The linked author repository contains the Plane training and test tables. The training file returned numeric rows."
+  },
+  {
+    "id": "zhang-li-contrastive-functional-gait",
+    "title": "Contrastive Functional Principal Component Analysis",
+    "authors": "Eric Zhang, Didong Li",
+    "year": 2025,
+    "citations": 10,
+    "dataset": "Braced and unbraced gait joint-angle curves",
+    "datasetUrl": "https://github.com/ezhang1218/CFPCA/blob/473db861b23ac4fa32af4b45824ff3c9b9886332/data/gait.csv",
+    "paperUrl": "https://doi.org/10.1609/aaai.v39i21.34394",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "functional data analysis",
+      "dimension reduction",
+      "high-dimensional statistics"
+    ],
+    "bestFor": "Finding modes of gait variation that distinguish groups of repeated curves.",
+    "note": "The author's CSV exposes subject, condition, replication, limb, joint, time and angle fields; the paper contrasts knee-angle trajectories."
+  },
+  {
+    "id": "wang-sparse-functional-auction-inference",
+    "title": "Two-sample inference for sparse functional data",
+    "authors": "Qiyao Wang",
+    "year": 2021,
+    "citations": 18,
+    "dataset": "eBay Palm M515 online auction bidding trajectories",
+    "datasetUrl": "https://www.kaggle.com/datasets/onlineauctions/online-auctions-dataset",
+    "paperUrl": "https://doi.org/10.1214/21-ejs1802",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "functional data analysis",
+      "dimension reduction",
+      "high-dimensional statistics"
+    ],
+    "bestFor": "Comparing mean curves from sparse and irregularly timed bid histories.",
+    "note": "A logged-out file response contained bid, elapsed-time and auction-type fields. The source includes multiple items; select Palm M515 auctions and the durations specified in the paper."
+  },
+  {
+    "id": "li-wang-maity-staicu-functional-bike-quantiles",
+    "title": "Inference in functional linear quantile regression",
+    "authors": "Meng Li, Kehui Wang, Arnab Maity, Ana‐Maria Staicu",
+    "year": 2022,
+    "citations": 34,
+    "dataset": "Capital Bikeshare daily rental totals and hourly rental profiles",
+    "datasetUrl": "https://github.com/xyLimeng/fQR-testing/blob/8af44ca79ded814c52db5e3b646463dfb90dd131/bike_data.RData",
+    "paperUrl": "https://doi.org/10.1016/j.jmva.2022.104985",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "functional data analysis",
+      "quantile regression",
+      "high-dimensional statistics"
+    ],
+    "bestFor": "Testing how the previous day's rental curve relates to quantiles of the next day's total.",
+    "note": "The author repository documents the bike example and publishes bike_data.RData. The serialized file header was verified."
+  },
+  {
+    "id": "mbaka-carey-sparse-multivariate-fpca",
+    "title": "Estimation of Multivariate Functional Principal Components from Sparse Functional Data",
+    "authors": "Uche Mbaka, Michelle Carey",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Packaged sparse multivariate functional simulation with ground truth",
+    "datasetUrl": "https://github.com/cran/mGSFPCA/blob/b0f47c5c46647074f2c61fc11ef4a419d780c030/data/sp_mult_sim.rda",
+    "paperUrl": "https://arxiv.org/abs/2603.19799",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "simulation-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "functional data analysis",
+      "dimension reduction",
+      "high-dimensional statistics"
+    ],
+    "bestFor": "Checking component recovery when several curves per subject are sparsely observed.",
+    "note": "The mGSFPCA package references the paper and includes a simulation object with known components. The linked object is a companion example, not a claim that every paper simulation is saved."
+  },
+  {
+    "id": "zhu-gai-zhang-functional-selective-clustering",
+    "title": "Functional post-clustering selective inference with applications to EHR data analysis",
+    "authors": "Zihan Zhu, Xin Gai, Anru R. Zhang",
+    "year": 2026,
+    "citations": 5,
+    "dataset": "MIMIC-IV 1.0 ICU creatinine trajectories",
+    "datasetUrl": "https://physionet.org/content/mimiciv/1.0/",
+    "paperUrl": "https://doi.org/10.1214/26-ejs2580",
+    "access": "credentialed",
+    "formats": [
+      "CSV",
+      "GZIP"
+    ],
+    "properties": [
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "functional data analysis",
+      "clustering",
+      "longitudinal data analysis",
+      "high-dimensional statistics"
+    ],
+    "bestFor": "Testing differences between groups of ICU trajectories after clustering those same trajectories.",
+    "note": "The paper names MIMIC-IV 1.0 as the upstream data. PhysioNet requires credentialing, training, and a data use agreement. The study cohort extract was not verified."
+  },
+  {
+    "id": "failenschmid-gp-state-space-sbc",
+    "title": "Learning Nonlinear Dynamics: Improving the Estimation Efficiency and Reliability of Gaussian Process State-Space Models",
+    "authors": "Jan Ian Failenschmid, Leonie V. D. E. Vogelsmeier, Joris Mulder, Joran Jongerling",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Annual snowshoe hare and Canadian lynx pelt purchases from astsa",
+    "datasetUrl": "https://github.com/cran/astsa/tree/403cf3625969b84393368bc1629567b26f0dcc2e/data",
+    "paperUrl": "https://arxiv.org/abs/2606.24691",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "bayesian inference",
+      "mcmc diagnostics",
+      "time series analysis",
+      "latent variable models"
+    ],
+    "bestFor": "Fitting a Bayesian nonlinear state space model to paired population proxies.",
+    "note": "The empirical case uses Hare.rda and Lynx.rda; both were reachable. The paper runs a separate calibration simulation and points to supplementary reproduction code. Neither that supplement nor saved ranks were verified."
+  },
+  {
+    "id": "shukla-hong-hyndman-functional-peak-demand",
+    "title": "Functional Data Analysis for Peak Shape Forecasting",
+    "authors": "Shreyashi Shukla, Tao Hong, Rob J. Hyndman",
+    "year": 2024,
+    "citations": 0,
+    "dataset": "ISO New England zonal hourly electrical load",
+    "datasetUrl": "https://www.iso-ne.com/isoexpress/web/reports/load-and-demand/-/tree/zone-info",
+    "paperUrl": "https://robjhyndman.com/papers/fdashape.pdf",
+    "access": "open-link",
+    "formats": [
+      "XLSX"
+    ],
+    "properties": [
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "functional data analysis",
+      "dimension reduction",
+      "time series forecasting",
+      "high-dimensional statistics",
+      "time series analysis"
+    ],
+    "bestFor": "Forecasting the timing and shape of daily electricity-demand peaks.",
+    "note": "The ISO archive documents hourly zonal spreadsheets for the paper's period. The analysis table and separate weather forecast inputs were not verified."
+  },
+  {
+    "id": "wang-oka-zhu-distributional-var",
+    "title": "Distributional Vector Autoregression: Eliciting Macro and Financial Dependence",
+    "authors": "Yunyun Wang, Tatsushi Oka, Dan Zhu",
+    "year": 2026,
+    "citations": 1,
+    "dataset": "U.S. GDP and financial conditions replication spreadsheet",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/distributional-vector-autoregression-eliciting-macro-and-financial-dependence-replication-data",
+    "paperUrl": "https://doi.org/10.1002/jae.70049",
+    "access": "open",
+    "formats": [
+      "XLSX",
+      "ZIP"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "distributional regression",
+      "probabilistic time series forecasting",
+      "time series forecasting",
+      "time series analysis"
+    ],
+    "bestFor": "Estimating macro-financial dependence and forecasting the joint distribution of quarterly U.S. macro-financial variables.",
+    "note": "Data.xlsx contains quarterly real GDP growth, financial conditions and interest rates. Spreadsheet bytes were retrieved. The archive readme identifies a separate out-of-sample forecasting script."
+  },
+  {
+    "id": "hautsch-herrera-intensity-thresholds",
+    "title": "Multivariate dynamic intensity peaks‐over‐threshold models",
+    "authors": "Nikolaus Hautsch, Rodrigo Herrera",
+    "year": 2020,
+    "citations": 21,
+    "dataset": "EUR/USD, GBP/USD, FTSE 100, DAX, and S&P 500 series",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/multivariate-dynamic-intensity-peaksoverthreshold-models",
+    "paperUrl": "https://doi.org/10.1002/jae.2741",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "extreme value analysis",
+      "time series analysis"
+    ],
+    "bestFor": "Modeling joint timing and severity of threshold exceedances.",
+    "note": "The journal archive documents five series. The EUR/USD and FTSE CSVs returned data rows and start before the documented analysis window."
+  },
+  {
+    "id": "bernardi-catania-score-copulas",
+    "title": "Switching generalized autoregressive score copula models with application to systemic risk",
+    "authors": "Mauro Bernardi, Leopoldo Catania",
+    "year": 2019,
+    "citations": 87,
+    "dataset": "Daily return series for 11 national equity indexes and a market series",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/switching-generalized-autoregressive-score-copula-models-with-application-to-systemic-risk",
+    "paperUrl": "https://doi.org/10.1002/jae.2650",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "copula models",
+      "time series analysis"
+    ],
+    "bestFor": "Estimating dependence and systemic tail risk under regime-switching copulas.",
+    "note": "The journal archive exposes the return table; the public file response included its data header."
+  },
+  {
+    "id": "bee-dupuis-trapin-realized-extreme-quantile",
+    "title": "Realized extreme quantile: A joint model for conditional quantiles and measures of volatility with EVT refinements",
+    "authors": "Marco Bee, Debbie J. Dupuis, Luca Trapin",
+    "year": 2018,
+    "citations": 16,
+    "dataset": "Daily financial returns and realized volatility inputs",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/realized-extreme-quantile-a-joint-model-for-conditional-quantiles-and-measures-of-volatility-with-e",
+    "paperUrl": "https://doi.org/10.1002/jae.2615",
+    "access": "open",
+    "formats": [
+      "TXT",
+      "ZIP"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "extreme value analysis",
+      "quantile regression",
+      "probabilistic time series forecasting",
+      "time series forecasting",
+      "time series analysis"
+    ],
+    "bestFor": "Forecasting conditional extreme quantiles with realized volatility.",
+    "note": "The journal replication ZIP lists 17 return and realized-volatility tables. It contains NA.txt where the readme lists IPC.txt; the identity of that table was not verified."
+  },
+  {
+    "id": "smith-gan-kohn-skew-t-copulas",
+    "title": "Modelling dependence using skew t copulas: Bayesian inference and applications",
+    "authors": "Michael S. Smith, Quan Gan, Robert Kohn",
+    "year": 2012,
+    "citations": 122,
+    "dataset": "Daily electricity prices for five Australian states",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/modelling-dependence-using-skew-t-copulas-bayesian-inference-and-applications",
+    "paperUrl": "https://doi.org/10.1002/jae.1215",
+    "access": "open",
+    "formats": [
+      "CSV",
+      "TXT",
+      "ZIP"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "copula models",
+      "bayesian inference",
+      "time series analysis"
+    ],
+    "bestFor": "Estimating asymmetric dependence across electricity price series.",
+    "note": "The journal archive includes 2007–2010 electricity prices and calendar covariates. The separate proprietary exposure data are not distributed."
+  },
+  {
+    "id": "angelini-cavaliere-fanelli-bootstrap-state-space",
+    "title": "Bootstrap inference and diagnostics in state space models: With applications to dynamic macro models",
+    "authors": "Giovanni Angelini, Giuseppe Cavaliere, Luca Fanelli",
+    "year": 2022,
+    "citations": 17,
+    "dataset": "Macroeconomic series for the paper's dynamic stochastic general equilibrium examples",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/bootstrap-inference-and-diagnostics-in-state-space-models-with-applications-to-dynamic-macro-models",
+    "paperUrl": "https://doi.org/10.1002/jae.2843",
+    "access": "open",
+    "formats": [
+      "XLS",
+      "TXT",
+      "ZIP"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "resampling methods",
+      "time series analysis"
+    ],
+    "bestFor": "Applying bootstrap inference to fitted macroeconomic state space models.",
+    "note": "The journal archive identifies Dataset.xls and Dataset.txt inside acf-files.zip; the archive and its member names were verified."
+  },
+  {
+    "id": "chan-eisenstat-time-varying-var",
+    "title": "Bayesian model comparison for time‐varying parameter VARs with stochastic volatility",
+    "authors": "Joshua C. C. Chan, Eric Eisenstat",
+    "year": 2018,
+    "citations": 250,
+    "dataset": "U.S. quarterly macroeconomic VAR inputs through 2014 Q4",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/bayesian-model-comparison-for-timevarying-parameter-vars-with-stochastic-volatility",
+    "paperUrl": "https://doi.org/10.1002/jae.2617",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "bayesian inference",
+      "time series analysis"
+    ],
+    "bestFor": "Fitting Bayesian vector autoregressions with time-varying parameters and stochastic volatility.",
+    "note": "The public journal archive exposes USdata_2014Q4.csv; data bytes were retrieved."
+  },
+  {
+    "id": "denicolo-lucchetta-tail-risk",
+    "title": "Forecasting Tail Risks",
+    "authors": "Gianni De Nicolò, Marcella Lucchetta",
+    "year": 2017,
+    "citations": 76,
+    "dataset": "Monthly U.S. macroeconomic and financial indicators, 1973–2014",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/forecasting-tail-risks",
+    "paperUrl": "https://doi.org/10.1002/jae.2509",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "quantile regression",
+      "probabilistic time series forecasting",
+      "time series forecasting",
+      "time series analysis"
+    ],
+    "bestFor": "Forecasting downside macroeconomic and financial risk from large information sets.",
+    "note": "The ZBW archive exposes the study's assembled series and a separate data dictionary. Both CSV headers were verified."
+  },
+  {
+    "id": "lanne-luoto-noncausal-var",
+    "title": "Noncausal Bayesian Vector Autoregression",
+    "authors": "Markku Lanne, Jani Luoto",
+    "year": 2016,
+    "citations": 19,
+    "dataset": "U.S. real GDP and GDP deflator, 1955 Q1–2013 Q2",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/noncausal-bayesian-vector-autoregression",
+    "paperUrl": "https://doi.org/10.1002/jae.2497",
+    "access": "open",
+    "formats": [
+      "TXT",
+      "ZIP"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "bayesian inference",
+      "time series analysis"
+    ],
+    "bestFor": "Estimating and checking a noncausal Bayesian vector autoregression on bivariate quarterly data.",
+    "note": "The archive documentation identifies the two FRED columns. The public datancbvar.txt response contained numeric data rows."
+  },
+  {
+    "id": "steiner-steel-causal-iv-averaging",
+    "title": "Bayesian Model Averaging in Causal Instrumental Variable Models",
+    "authors": "Gregor Steiner, Mark F. J. Steel",
+    "year": 2026,
+    "citations": 4,
+    "dataset": "Instrumental variable replication data including the Card education and earnings application",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/bayesian-model-averaging-in-causal-instrumental-variable-models",
+    "paperUrl": "https://doi.org/10.1002/jae.70070",
+    "access": "open",
+    "formats": [
+      "CSV",
+      "ZIP"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "instrumental variables",
+      "bayesian inference",
+      "quasi-experimental designs",
+      "treatment effect estimation",
+      "causal inference"
+    ],
+    "bestFor": "Comparing causal instrumental-variable specifications under Bayesian averaging.",
+    "note": "The journal ZIP publicly exposes Applications/card.csv and documents the other empirical application."
+  },
+  {
+    "id": "huber-koop-nonparametric-var",
+    "title": "Fast and order‐invariant inference in Bayesian VARs with nonparametric shocks",
+    "authors": "Florian Huber, Gary M. Koop",
+    "year": 2024,
+    "citations": 9,
+    "dataset": "FRED-QD transformed macroeconomic VAR inputs",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/fast-and-order-invariant-inference-in-bayesian-vars-with-non-parametric-shocks-replication-data",
+    "paperUrl": "https://doi.org/10.1002/jae.3087",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "bayesian nonparametric methods",
+      "time series analysis",
+      "bayesian inference"
+    ],
+    "bestFor": "Fitting Bayesian vector autoregressions with flexible nonparametric shocks.",
+    "note": "The journal archive exposes dat.RData as the prepared data object; its binary header was verified."
+  },
+  {
+    "id": "huber-koop-subspace-shrinkage-var",
+    "title": "Subspace shrinkage in conjugate Bayesian vector autoregressions",
+    "authors": "Florian Huber, Gary M. Koop",
+    "year": 2023,
+    "citations": 13,
+    "dataset": "Quarterly U.S. macroeconomic series for large VAR forecasting",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/replication-files-for-subspace-shrinkage-in-conjugate-bayesian-vector-autoregressions",
+    "paperUrl": "https://doi.org/10.1002/jae.2966",
+    "access": "open",
+    "formats": [
+      "CSV",
+      "RData"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "bayesian inference",
+      "time series forecasting",
+      "high-dimensional statistics",
+      "time series analysis"
+    ],
+    "bestFor": "Comparing subspace shrinkage priors for large Bayesian vector autoregressions.",
+    "note": "The archive exposes makroUS_Q.csv and the transformed makroUS_Q_16.rda input; both files were reachable."
+  },
+  {
+    "id": "defondeville-davison-sihl-functional-extremes",
+    "title": "Functional Peaks-Over-Threshold Analysis",
+    "authors": "Raphaël de Fondeville, Anthony C. Davison",
+    "year": 2022,
+    "citations": 71,
+    "dataset": "MeteoSwiss CombiPrecip hourly precipitation grids for the Sihl basin",
+    "datasetUrl": "https://opendatadocs.meteoswiss.ch/d-radar-data/d1-precipitation-radar-products",
+    "paperUrl": "https://doi.org/10.1111/rssb.12498",
+    "access": "request",
+    "formats": [
+      "HDF5"
+    ],
+    "properties": [
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "extreme value analysis",
+      "functional data analysis",
+      "spatio-temporal models",
+      "high-dimensional statistics",
+      "spatial statistics",
+      "time series analysis"
+    ],
+    "bestFor": "Modeling spatial fields that exceed a regional rainfall threshold.",
+    "note": "MeteoSwiss documents historical archive requests for the 2013–2018 period. The public recent-data feed does not supply the authors' cropped and jittered analysis extract."
+  },
+  {
+    "id": "engelke-volgushev-extremal-currency-trees",
+    "title": "Structure Learning for Extremal Tree Models",
+    "authors": "Sebastian Engelke, Stanislav Volgushev",
+    "year": 2022,
+    "citations": 67,
+    "dataset": "Bank of England GBP spot exchange rates for 26 currencies",
+    "datasetUrl": "https://www.bankofengland.co.uk/boeapps/database/index.asp?C=DMY&ExtraInfo=true&HideNums=-1&Nodes=X3790X3791X3873X33940X3836&SectionRequired=I&Travel=NIxIRx&XNotes=Y&levels=2",
+    "paperUrl": "https://doi.org/10.1111/rssb.12556",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "extreme value analysis",
+      "graphical models",
+      "high-dimensional statistics"
+    ],
+    "bestFor": "Estimating extremal dependence trees from multivariate currency data.",
+    "note": "The public registry lists the daily series. A logged-out CSV query for XUDLUSS returned a data header. The authors' complete filtered matrix for 2005–2020 was not verified."
+  },
+  {
+    "id": "belzile-extreme-value-software-eskdalemuir",
+    "title": "A modeler’s guide to extreme value software",
+    "authors": "Léo R. Belzile, Christophe Dutang, Paul J. Northrop, Thomas Opitz",
+    "year": 2023,
+    "citations": 36,
+    "dataset": "Eskdalemuir daily rainfall exceedances above 30 mm",
+    "datasetUrl": "https://github.com/cran/mev/blob/a16dac20776db23c3c332ce1e4b9c2785e362213/data/eskrain.rda",
+    "paperUrl": "https://doi.org/10.1007/s10687-023-00475-9",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "extreme value analysis",
+      "bayesian inference"
+    ],
+    "bestFor": "Comparing tail estimation software on 93 observed rainfall exceedances.",
+    "note": "The mev package object stores exceedances from 1970–1986, not the complete daily rainfall series."
+  },
+  {
+    "id": "northrop-attalides-jonathan-storm-thresholds",
+    "title": "Cross-Validatory Extreme Value Threshold Selection and Uncertainty with Application to Ocean Storm Severity",
+    "authors": "Paul J. Northrop, Nicolas Attalides, Philip Jonathan",
+    "year": 2017,
+    "citations": 117,
+    "dataset": "Gulf of Mexico and North Sea storm-peak wave heights",
+    "datasetUrl": "https://github.com/cran/threshr/tree/41b24e351611cb250b2cffe5c17998b36ba773fd/data",
+    "paperUrl": "https://doi.org/10.1111/rssc.12159",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "extreme value analysis",
+      "bayesian inference"
+    ],
+    "bestFor": "Comparing extreme-value thresholds and propagating threshold uncertainty.",
+    "note": "The threshr documentation links the paper to gom.rda and ns.rda. Both serialized vectors were reachable; the observations are storm peaks, not continuous wave records."
+  },
+  {
+    "id": "northrop-newlyn-extremal-index",
+    "title": "An efficient semiparametric maxima estimator of the extremal index",
+    "authors": "Paul J. Northrop",
+    "year": 2015,
+    "citations": 60,
+    "dataset": "Newlyn sea-surge observations, 1971–1976",
+    "datasetUrl": "https://github.com/cran/revdbayes/blob/14ac5f5c4eb8c3a1c376f293a43162b716d86d3c/data/newlyn.rda",
+    "paperUrl": "https://doi.org/10.1007/s10687-015-0221-5",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "extreme value analysis",
+      "time series analysis"
+    ],
+    "bestFor": "Estimating an extremal index from clustered sea-surge extremes.",
+    "note": "The paper describes the series and the package supplies its 2,894-value input vector."
+  },
+  {
+    "id": "suveges-davison-maiquetia-thresholds",
+    "title": "Model misspecification in peaks over threshold analysis",
+    "authors": "Maria Süveges, Anthony C. Davison",
+    "year": 2010,
+    "citations": 74,
+    "dataset": "Maiquetia airport daily rainfall in Venezuela, 1961–1999",
+    "datasetUrl": "https://github.com/cran/mev/blob/a16dac20776db23c3c332ce1e4b9c2785e362213/data/maiquetia.rda",
+    "paperUrl": "https://doi.org/10.1214/09-aoas292",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "extreme value analysis",
+      "time series analysis"
+    ],
+    "bestFor": "Checking the fit of peaks-over-threshold models for daily rainfall.",
+    "note": "The mev package provides the rainfall series and documents its zero filling for some missing days. The separate temperature example was not checked."
+  },
+  {
+    "id": "viselli-gulf-maine-wave-wind-extremes",
+    "title": "Estimation of extreme wave and wind design parameters for offshore wind turbines in the Gulf of Maine using a POT method",
+    "authors": "Anthony M. Viselli, George Z. Forristall, Bryan R. Pearce, Habib J. Dagher",
+    "year": 2015,
+    "citations": 73,
+    "dataset": "NOAA Gulf of Maine buoy wave and wind observations",
+    "datasetUrl": "https://www.ndbc.noaa.gov/data/historical/stdmet/",
+    "paperUrl": "https://doi.org/10.1016/j.oceaneng.2015.04.086",
+    "access": "open",
+    "formats": [
+      "TXT",
+      "GZIP"
+    ],
+    "properties": [
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "extreme value analysis"
+    ],
+    "bestFor": "Estimating extreme wave and wind design conditions for offshore sites.",
+    "note": "The public NOAA archive returned data-file bytes for stations 44005 and 44007. Those cover two of the paper's five buoys; exact analysis extracts and university inputs were not checked."
   }
 ]

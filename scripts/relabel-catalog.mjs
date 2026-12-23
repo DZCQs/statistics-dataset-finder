@@ -45,7 +45,8 @@ const topicExclusions = new Map([
   ["wan-sun-xu-selective-panel-groups", new Set(["multiple testing"])],
   ["bian-yi-he-boosting-mnar", new Set(["longitudinal data analysis", "panel data methods"])],
   ["wang-graubard-katki-li-kernel-cohort-weights", new Set(["longitudinal data analysis"])],
-  ["mizui-latent-cluster-selective-inference", new Set(["multiple testing"])]
+  ["mizui-latent-cluster-selective-inference", new Set(["multiple testing"])],
+  ["zhu-gai-zhang-functional-selective-clustering", new Set(["multiple testing"])]
 ]);
 
 const parentRules = [

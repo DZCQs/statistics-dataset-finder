@@ -1357,7 +1357,8 @@ export const LABEL_CANDIDATES = [
       { paperId: "wan-sun-xu-selective-panel-groups" },
       { paperId: "mizui-latent-cluster-selective-inference" },
       { paperId: "freidling-hsic-lasso-student-evaluations" },
-      { paperId: "zhao-small-ertefaie-effect-modification" }
+      { paperId: "zhao-small-ertefaie-effect-modification" },
+      { paperId: "zhu-gai-zhang-functional-selective-clustering" }
     ],
     admissionConditions: [
       "Distinguish inference for data-selected targets from multiplicity adjustment for a fixed family. A single data-selected contrast need not be a multiple-testing problem; false discovery control alone is not evidence for this label.",
@@ -1404,7 +1405,8 @@ export const LABEL_CANDIDATES = [
       { paperId: "arxiv-talts-betancourt-simpson-vehtari-gelman-sbc" },
       { paperId: "bayesian-analysis-sbc-test-quantities" },
       { paperId: "neurips-yao-domke-discriminative-calibration" },
-      { paperId: "yao-etal-variational-diagnostics-eight-schools" }
+      { paperId: "yao-etal-variational-diagnostics-eight-schools" },
+      { paperId: "failenschmid-gp-state-space-sbc" }
     ],
     admissionConditions: [
       "Separate parameter-recovery calibration of posterior computation from posterior predictive checks for model fit and from forecast calibration on held-out observations.",
