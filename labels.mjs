@@ -1408,7 +1408,9 @@ export const LABEL_CANDIDATES = [
       { paperId: "bayesian-analysis-sbc-test-quantities" },
       { paperId: "neurips-yao-domke-discriminative-calibration" },
       { paperId: "yao-etal-variational-diagnostics-eight-schools" },
-      { paperId: "failenschmid-gp-state-space-sbc" }
+      { paperId: "failenschmid-gp-state-space-sbc" },
+      { paperId: "fazio-scholz-aguilar-burkner-primed-priors", note: "Methods evidence only; public empirical inputs, simulated inputs and ranks unverified." },
+      { paperId: "wee-stochastic-volatility-sbc", note: "Methods evidence only; public empirical inputs, simulated inputs and ranks unverified." }
     ],
     admissionConditions: [
       "Separate parameter-recovery calibration of posterior computation from posterior predictive checks for model fit and from forecast calibration on held-out observations.",

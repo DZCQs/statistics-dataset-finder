@@ -105021,5 +105021,846 @@
     ],
     "bestFor": "Estimating treatment effects under covariate-adaptive assignment when participants do not always comply.",
     "note": "The paper uses randomized assignment as an instrument for treatment received. The original experiment's deposit lists Chile, Malawi, and Uganda folders. Sign-in is required; the analysis extract was not verified."
+  },
+  {
+    "id": "grund-ludtke-robitzsch-pan-pirls",
+    "title": "Multiple Imputation of Multilevel Missing Data: An Introduction to the R Package pan",
+    "authors": "Simon Grund, Oliver Lüdtke, Alexander Robitzsch",
+    "year": 2016,
+    "citations": 146,
+    "dataset": "PIRLS 2001 German primary-school sample",
+    "datasetUrl": "https://www.iea.nl/data-tools/repository-direct/1970?cycle=198",
+    "paperUrl": "https://doi.org/10.1177/2158244016668220",
+    "access": "open-link",
+    "formats": [
+      "SPSS",
+      "SAS"
+    ],
+    "properties": [
+      "upstream-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "multiple imputation",
+      "multilevel modeling",
+      "missing data"
+    ],
+    "bestFor": "Using two-level joint imputation before random-intercept and random-slope analyses.",
+    "note": "The article identifies the German PIRLS sample. IEA documents the public upstream files; the prepared subset and the supplement's inputs were not verified."
+  },
+  {
+    "id": "weberpals-smdi-missing-confounders",
+    "title": "smdi: an R package to perform structural missing data investigations on partially observed confounders in real-world evidence studies",
+    "authors": "Janick G. Weberpals, Sudha R. Raman, Pamela A. Shaw, Hana Lee, Bradley G. Hammill, Sengwee Toh, John G. Connolly, Kimberly J. Dandreo, Fang Tian, Wei Liu, Jie Li, José J. Hernández‐Muñoz, Robert J. Glynn, Rishi J. Desai",
+    "year": 2024,
+    "citations": 16,
+    "dataset": "smdi simulated partially observed confounders",
+    "datasetUrl": "https://github.com/cran/smdi/blob/1f43b4b4664910321b01b6331a7b18526f328adb/data/smdi_data.rda",
+    "paperUrl": "https://doi.org/10.1093/jamiaopen/ooae008",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "simulation-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "missing data",
+      "nonignorable missing data"
+    ],
+    "bestFor": "Examining how patterns of missing confounders behave under different assumptions about the missingness mechanism.",
+    "note": "The paper describes two simulated package datasets. The linked object contains deliberately incomplete variables and returned a binary header; it is not patient data."
+  },
+  {
+    "id": "jia-yan-wide-latent-growth-imputation",
+    "title": "Multiple imputation and pooling strategies for handling wide-format missing data in latent growth curve modeling",
+    "authors": "Fan Jia, Yueqi Yan",
+    "year": 2026,
+    "citations": 1,
+    "dataset": "Example and simulation tables for incomplete latent growth trajectories",
+    "datasetUrl": "https://osf.io/3bswx/",
+    "paperUrl": "https://doi.org/10.3389/fpsyg.2026.1614844",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "multiple imputation",
+      "latent variable models",
+      "longitudinal data analysis",
+      "missing data"
+    ],
+    "bestFor": "Comparing wide- and long-format imputations before fitting latent growth curves.",
+    "note": "The authors' OSF deposit serves the worked example and two simulation tables. All three CSVs returned occasion columns and sample rows."
+  },
+  {
+    "id": "grund-ludtke-robitzsch-pls-imputation",
+    "title": "Multiple imputation of missing data in large studies with many variables: A fully conditional specification approach using partial least squares",
+    "authors": "Simon Grund, Oliver Lüdtke, Alexander Robitzsch",
+    "year": 2024,
+    "citations": 10,
+    "dataset": "PISA 2018 scale data and scripts for partial-least-squares imputation",
+    "datasetUrl": "https://osf.io/5wqz2/",
+    "paperUrl": "https://doi.org/10.1037/met0000694",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "multiple imputation",
+      "dimension reduction",
+      "missing data",
+      "high-dimensional statistics"
+    ],
+    "bestFor": "Using partial least squares to reduce many predictors in chained equations.",
+    "note": "The authors' example folder includes pisa_scales.rda, whose file header was verified. The readme documents how to download and construct the analysis data from PISA 2018."
+  },
+  {
+    "id": "grund-weiher-varol-longitudinal-imputation",
+    "title": "Multiple imputation of missing data in longitudinal organizational research: A step-by-step guide",
+    "authors": "Simon Grund, Gerald M. Weiher, Yasemin Z. Varol",
+    "year": 2024,
+    "citations": 1,
+    "dataset": "Three re-simulated organizational research examples",
+    "datasetUrl": "https://osf.io/cy83r/",
+    "paperUrl": "https://doi.org/10.31234/osf.io/9jvpz",
+    "access": "open",
+    "formats": [
+      "DAT"
+    ],
+    "properties": [
+      "simulation-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "multiple imputation",
+      "longitudinal data analysis",
+      "multilevel modeling",
+      "missing data"
+    ],
+    "bestFor": "Preparing and imputing repeated observations before fitting person-level and multilevel models.",
+    "note": "All three example data files returned rows. The authors state that the public files are re-simulated approximations and contain no original participant observations."
+  },
+  {
+    "id": "mansolf-jorgensen-enders-mi-score-test",
+    "title": "A Multiple Imputation Score Test for Model Modification in Structural Equation Models",
+    "authors": "Maxwell Mansolf, Terrence D. Jorgensen, Craig K. Enders",
+    "year": 2020,
+    "citations": 20,
+    "dataset": "Rosenberg self-esteem analysis tables with induced missingness and saved imputations",
+    "datasetUrl": "https://osf.io/m2gd8/",
+    "paperUrl": "https://doi.org/10.1037/met0000243",
+    "access": "open",
+    "formats": [
+      "CSV",
+      "TXT"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "multiple imputation",
+      "latent variable models",
+      "missing data"
+    ],
+    "bestFor": "Computing a pooled score test for model modification across multiple imputations.",
+    "note": "The author readme distinguishes complete-case, artificially incomplete, and 50-imputation tables. The artificially incomplete CSV returned data rows."
+  },
+  {
+    "id": "grund-ludtke-robitzsch-cross-classified-imputation",
+    "title": "Handling Missing Data in Cross-Classified Multilevel Analyses: An Evaluation of Different Multiple Imputation Approaches",
+    "authors": "Simon Grund, Oliver Lüdtke, Alexander Robitzsch",
+    "year": 2023,
+    "citations": 15,
+    "dataset": "ECLS-K 1998–99 kindergarten-to-eighth-grade public-use files",
+    "datasetUrl": "https://nces.ed.gov/ecls/dataproducts.asp",
+    "paperUrl": "https://doi.org/10.3102/10769986231151224",
+    "access": "open-link",
+    "formats": [
+      "DAT",
+      "ZIP"
+    ],
+    "properties": [
+      "upstream-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "multiple imputation",
+      "multilevel modeling",
+      "longitudinal data analysis",
+      "missing data"
+    ],
+    "bestFor": "Imputing missing measures for students cross-classified by their elementary and secondary schools.",
+    "note": "NCES lists the upstream multipart childk8p download. The authors' OSF project at https://osf.io/5em2d/ supplies Example Analysis/example_analysis.R for reconstructing the grades 5 and 8 extract. The exact analysis table was not checked."
+  },
+  {
+    "id": "blozis-bayesian-pattern-mixture-dropout",
+    "title": "Bayesian pattern-mixture models for dropout and intermittently missing data in longitudinal data analysis",
+    "authors": "Shelley A. Blozis",
+    "year": 2024,
+    "citations": 8,
+    "dataset": "Supplementary CSV of repeated schizophrenia symptom measurements",
+    "datasetUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10990982/#Sec13",
+    "paperUrl": "https://doi.org/10.3758/s13428-023-02128-y",
+    "access": "open-link",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "supplementary-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "nonignorable missing data",
+      "longitudinal data analysis",
+      "bayesian hierarchical models",
+      "missing data",
+      "bayesian inference",
+      "multilevel modeling"
+    ],
+    "bestFor": "Comparing random-effects pattern-mixture models for dropout and gaps between observed visits.",
+    "note": "Under Supplementary Information, ESM 1 is the CSV for the empirical analysis. The full text identifies the study and links separate simulation scripts. The CSV is listed, but its contents were not verified."
+  },
+  {
+    "id": "rai-imputing-covariates-nonlinear",
+    "title": "Imputing Missing Covariate Values in Nonlinear Models",
+    "authors": "Bhavna Rai",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "NLSY79 Child and Young Adult 1986–2020 public-use records",
+    "datasetUrl": "https://doi.org/10.15456/jae.2026156.1208665348",
+    "paperUrl": "https://doi.org/10.1002/jae.70089",
+    "access": "credentialed",
+    "formats": [
+      "survey microdata"
+    ],
+    "properties": [
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "missing data"
+    ],
+    "bestFor": "Estimating nonlinear models when covariates are missing using the paper's imputation estimator.",
+    "note": "The journal archive readme directs users to register for NLS Investigator and lists the extraction steps and Stata variable references. It does not include the prepared microdata."
+  },
+  {
+    "id": "zamanian-ahmidi-drton-pattern-graph-sensitivity",
+    "title": "Assessable and interpretable sensitivity analysis in the pattern graph framework for nonignorable missingness mechanisms",
+    "authors": "Alireza Zamanian, Narges Ahmidi, Mathias Drton",
+    "year": 2023,
+    "citations": 5,
+    "dataset": "MIMIC-III 1.4 lab-test observations for the pattern-graph application",
+    "datasetUrl": "https://physionet.org/content/mimiciii/1.4/",
+    "paperUrl": "https://doi.org/10.1002/sim.9920",
+    "access": "credentialed",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "upstream-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "nonignorable missing data",
+      "missing data"
+    ],
+    "bestFor": "Assessing how plausible nonignorable test-ordering mechanisms affect estimates with missing results.",
+    "note": "The article names MIMIC-III and lists the variables and filters in Appendix G. PhysioNet requires credentialing, training, and a data use agreement; the derived extract was not verified."
+  },
+  {
+    "id": "wand-yu-bayesian-density-engines",
+    "title": "Density estimation via Bayesian inference engines",
+    "authors": "Matt P. Wand, J. C. F. Yu",
+    "year": 2022,
+    "citations": 4,
+    "dataset": "Old Faithful 2011 eruption intervals and normalized 1975 UK incomes",
+    "datasetUrl": "https://github.com/cran/densEstBayes/tree/fe67eca347b459ddf961c6651d31f894f655535e/data",
+    "paperUrl": "https://doi.org/10.1007/s10182-021-00422-8",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "bayesian inference",
+      "density estimation",
+      "variational inference"
+    ],
+    "bestFor": "Estimating univariate densities and credible intervals with MCMC or variational inference.",
+    "note": "Both named package objects returned binary headers. The geyser data are the 2011 intervals, not the smaller base-R faithful table."
+  },
+  {
+    "id": "edwards-meyer-christensen-spectral-bsplines",
+    "title": "Bayesian nonparametric spectral density estimation using B-spline priors",
+    "authors": "Matthew C. Edwards, Renate Meyer, Nelson Christensen",
+    "year": 2019,
+    "citations": 49,
+    "dataset": "Annual sunspot observations for Bayesian spectral density estimation",
+    "datasetUrl": "https://github.com/wch/r-source/blob/780021752eb83a71e2198019acf069ba8741103b/src/library/datasets/data/sunspot.year.R",
+    "paperUrl": "https://doi.org/10.1007/s11222-017-9796-9",
+    "access": "open",
+    "formats": [
+      "R"
+    ],
+    "properties": [
+      "upstream-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "bayesian nonparametric methods",
+      "spectral time series analysis",
+      "bayesian inference",
+      "time series analysis"
+    ],
+    "bestFor": "Estimating the solar cycle from an annual series using B-spline priors on its spectrum.",
+    "note": "The paper takes square roots of 288 annual observations (1700-1987). The R source defines the public annual series, which has since been extended. The separate LIGO input is not linked here."
+  },
+  {
+    "id": "fazio-scholz-aguilar-burkner-primed-priors",
+    "title": "Primed Priors for Simulation-Based Validation of Bayesian Models",
+    "authors": "Luna Fazio, Maximilian Scholz, Javier Enrique Aguilar, Paul-Christian Bürkner",
+    "year": 2024,
+    "citations": 5,
+    "dataset": "Johnson body-fat measurements for the gamma model",
+    "datasetUrl": "https://github.com/cran/mfp/blob/7689cd7461ae63c99b6dcc025cd16b6f469621e1/data/bodyfat.rda",
+    "paperUrl": "https://arxiv.org/abs/2408.06504",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "upstream-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "bayesian inference",
+      "mcmc diagnostics",
+      "probabilistic programming"
+    ],
+    "bestFor": "Using body-measurement inputs to compare calibration diagnostics under different prior choices.",
+    "note": "The paper uses 250 observations after cleaning. The mfp package supplies the upstream 252-row Johnson data; the file header was verified. The separate simulation inputs and saved ranks were not verified."
+  },
+  {
+    "id": "wee-stochastic-volatility-sbc",
+    "title": "Comparing MCMC algorithms in Stochastic Volatility Models using Simulation Based Calibration",
+    "authors": "Benjamin Wee",
+    "year": 2024,
+    "citations": 1,
+    "dataset": "FRED S&P 500 daily closes for the paper's empirical return illustration",
+    "datasetUrl": "https://fred.stlouisfed.org/series/SP500",
+    "paperUrl": "https://arxiv.org/abs/2402.12384",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "upstream-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "bayesian inference",
+      "mcmc diagnostics",
+      "time series analysis"
+    ],
+    "bestFor": "Comparing posterior estimates from two stochastic-volatility samplers on a common daily return series.",
+    "note": "The empirical example uses demeaned log returns from January to September 2023. FRED serves the upstream index closes; the paper's exact extract and the separate simulated ranks were not verified."
+  },
+  {
+    "id": "kapetanios-marcellino-venditti-large-tv-var",
+    "title": "Large time‐varying parameter VARs: A nonparametric approach",
+    "authors": "George Kapetanios, Massimiliano Giuseppe Marcellino, Fabrizio Venditti",
+    "year": 2019,
+    "citations": 72,
+    "dataset": "U.S. monthly macroeconomic panels for time-varying VARs",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/large-timevarying-parameter-vars-a-nonparametric-approach",
+    "paperUrl": "https://doi.org/10.1002/jae.2722",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "XLS",
+      "MAT"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "time series forecasting",
+      "high-dimensional statistics",
+      "time series analysis"
+    ],
+    "bestFor": "Comparing forecasts across changing economic conditions with many predictors.",
+    "note": "The journal archive's ZIP contains largedataset_1.xls and data_20_78.mat, which provide the source and transformed panels for the 20- and 78-variable systems."
+  },
+  {
+    "id": "kim-wang-hidden-democracy-groups",
+    "title": "Hidden group patterns in democracy developments: Bayesian inference for grouped heterogeneity",
+    "authors": "Jaeho Kim, Le Wang",
+    "year": 2019,
+    "citations": 17,
+    "dataset": "Country-year democracy scores and lagged income",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/hidden-group-patterns-in-democracy-developments-bayesian-inference-for-grouped-heterogeneity",
+    "paperUrl": "https://doi.org/10.1002/jae.2734",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "CSV",
+      "MAT"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "bayesian nonparametric methods",
+      "panel data methods",
+      "clustering",
+      "bayesian inference",
+      "longitudinal data analysis"
+    ],
+    "bestFor": "Inferring groups of countries with different panel regression coefficients.",
+    "note": "The ZIP contains democracy_data.csv, covering 90 countries from 1970 to 2000 with Freedom House scores and lagged income."
+  },
+  {
+    "id": "jin-maheu-yang-realized-covariance",
+    "title": "Bayesian parametric and semiparametric factor models for large realized covariance matrices",
+    "authors": "Xin Jin, John M. Maheu, Qiao Yang",
+    "year": 2019,
+    "citations": 21,
+    "dataset": "Daily returns and realized covariance matrices for 10 assets",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/bayesian-parametric-and-semiparametric-factor-models-for-large-realized-covariance-matrices",
+    "paperUrl": "https://doi.org/10.1002/jae.2685",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "CSV",
+      "TXT"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "bayesian nonparametric methods",
+      "high-dimensional statistics",
+      "time series analysis",
+      "bayesian inference"
+    ],
+    "bestFor": "Comparing parametric and semiparametric factor models for realized covariance.",
+    "note": "The ZIP contains 10_dim_daily_return.csv, 10_dim_realized_covar.csv, and close-to-close returns. This link documents the 10-asset data; the paper also studies a larger system."
+  },
+  {
+    "id": "maneesoonthorn-forbes-martin-self-exciting-jumps",
+    "title": "Inference on Self‐Exciting Jumps in Prices and Volatility Using High‐Frequency Measures",
+    "authors": "Worapree Ole Maneesoonthorn, Catherine Scipione Forbes, Gael M. Martin",
+    "year": 2017,
+    "citations": 49,
+    "dataset": "S&P 500 returns, realized variance and jump measures",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/inference-on-selfexciting-jumps-in-prices-and-volatility-using-highfrequency-measures",
+    "paperUrl": "https://doi.org/10.1002/jae.2547",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "TXT"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "bayesian inference",
+      "time series analysis",
+      "latent variable models"
+    ],
+    "bestFor": "Fitting latent volatility and testing whether jumps cluster over time.",
+    "note": "The archive contains comma-separated mfm-data.txt with daily inputs for 1996-2014. The realized measures derive from five-minute observations; the link supplies the daily analysis file."
+  },
+  {
+    "id": "gu-koenker-empirical-bayesball-remixed",
+    "title": "Empirical Bayesball Remixed: Empirical Bayes Methods for Longitudinal Data",
+    "authors": "Jiaying Gu, Roger W. Koenker",
+    "year": 2017,
+    "citations": 48,
+    "dataset": "Longitudinal Major League Baseball batting records",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/empirical-bayesball-remixed-empirical-bayes-methods-for-longitudinal-data",
+    "paperUrl": "https://doi.org/10.1002/jae.2530",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "bayesian inference",
+      "longitudinal data analysis",
+      "mixture models"
+    ],
+    "bestFor": "Estimating player-specific batting ability from repeated seasons with empirical Bayes.",
+    "note": "The verified bball.csv contains season-level age, at-bats and hits for repeated players."
+  },
+  {
+    "id": "koop-poirier-tobias-semiparametric-equations",
+    "title": "Semiparametric Bayesian inference in multiple equation models",
+    "authors": "Gary M. Koop, Dale J. Poirier, Justin L. Tobias",
+    "year": 2005,
+    "citations": 35,
+    "dataset": "NLSY 1992 wage and education analysis inputs",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/semiparametric-bayesian-inference-in-multiple-equation-models",
+    "paperUrl": "https://doi.org/10.1002/jae.810",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "DAT"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "bayesian inference",
+      "bayesian nonparametric methods"
+    ],
+    "bestFor": "Fitting a semiparametric Bayesian system for wages and schooling.",
+    "note": "The archived kpt.dat contains the released analysis variables for 303 observations. The archive notes that it omits the restricted geocoded unemployment rate."
+  },
+  {
+    "id": "burda-harding-hausman-bayesian-competing-risk",
+    "title": "A Bayesian Semiparametric Competing Risk Model with Unobserved Heterogeneity",
+    "authors": "Martin Burda, Matthew C. Harding, Jerry A. Hausman",
+    "year": 2015,
+    "citations": 18,
+    "dataset": "Upjohn unemployment durations and exit types",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/a-bayesian-semiparametric-competing-risk-model-with-unobserved-heterogeneity",
+    "paperUrl": "https://doi.org/10.1002/jae.2368",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "TXT"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "competing risks",
+      "bayesian nonparametric methods",
+      "multi-state models",
+      "survival models",
+      "bayesian inference",
+      "survival analysis"
+    ],
+    "bestFor": "Estimating time to different unemployment exits while allowing unobserved heterogeneity.",
+    "note": "The ZIP includes comma-separated competing-risk and single-risk analysis inputs, datau_cr.txt and data_sr.txt."
+  },
+  {
+    "id": "smith-summers-business-cycle-synchronization",
+    "title": "How well do Markov switching models describe actual business cycles? The case of synchronization",
+    "authors": "Penelope Smith, Peter M. Summers",
+    "year": 2005,
+    "citations": 44,
+    "dataset": "Quarterly real GDP growth for six industrial economies",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/how-well-do-markov-switching-models-describe-actual-business-cycles-the-case-of-synchronization",
+    "paperUrl": "https://doi.org/10.1002/jae.845",
+    "access": "open",
+    "formats": [
+      "ZIP",
+      "TXT"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "bayesian inference",
+      "latent variable models",
+      "time series analysis"
+    ],
+    "bestFor": "Estimating business-cycle regimes and their synchronization across countries.",
+    "note": "The verified ZIP contains newgdpd.txt with observations from 1961Q1 through 2001Q4."
+  },
+  {
+    "id": "gilbert-browell-stephen-load-forecast-fusion",
+    "title": "Probabilistic load forecasting for the low voltage network: Forecast fusion and daily peaks",
+    "authors": "Ciaran Gilbert, Jethro Browell, Bruce Stephen",
+    "year": 2023,
+    "citations": 30,
+    "dataset": "Low Carbon London smart-meter data and saved forecast outputs",
+    "datasetUrl": "https://zenodo.org/records/7064279",
+    "paperUrl": "https://doi.org/10.1016/j.segan.2023.100998",
+    "access": "open",
+    "formats": [
+      "ZIP"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "probabilistic time series forecasting",
+      "hierarchical forecasting",
+      "time series forecasting",
+      "time series analysis"
+    ],
+    "bestFor": "Making half-hourly load distributions and daily peak forecasts consistent across an aggregation hierarchy.",
+    "note": "The article cites Zenodo version 2, which lists the 10.1 GB saved data and a separate outputs ZIP. The feeder and substation hierarchy is hypothetical."
+  },
+  {
+    "id": "pu-fan-tai-liu-yu-heftcom-wind-solar",
+    "title": "A hybrid strategy for probabilistic forecasting and trading of aggregated wind-solar power: Design and analysis in HEFTCom2024",
+    "authors": "Chuanqing Pu, Feilong Fan, Nengling Tai, Songyuan Liu, Jinming Yu",
+    "year": 2026,
+    "citations": 4,
+    "dataset": "HEFTCom2024 generation, weather, and forecast submissions",
+    "datasetUrl": "https://zenodo.org/records/13950764",
+    "paperUrl": "https://doi.org/10.1016/j.ijforecast.2025.11.008",
+    "access": "open",
+    "formats": [
+      "CSV",
+      "NetCDF"
+    ],
+    "properties": [
+      "benchmark-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "probabilistic time series forecasting",
+      "forecasting competitions",
+      "time series forecasting",
+      "time series analysis"
+    ],
+    "bestFor": "Combining wind and solar predictive distributions for day-ahead generation and evaluating trading decisions.",
+    "note": "The competition archive contains generation observations, weather inputs, and submitted forecasts; the energy CSV header was checked. The authors deposit their own replication code separately."
+  },
+  {
+    "id": "rombouts-ternes-wilms-cross-temporal-reconciliation",
+    "title": "Cross-temporal forecast reconciliation at digital platforms with machine learning",
+    "authors": "Jeroen Rombouts, Marie Ternes, Ines Wilms",
+    "year": 2025,
+    "citations": 23,
+    "dataset": "NYC Citi Bike regional rental series and reconciliation constraints",
+    "datasetUrl": "https://github.com/MarieTernes/ml-crosstemporal-reconciliation/blob/main/code_INTJOF/data/citibike.RData",
+    "paperUrl": "https://doi.org/10.1016/j.ijforecast.2024.05.008",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "hierarchical forecasting",
+      "time series forecasting",
+      "time series analysis"
+    ],
+    "bestFor": "Reconciling point forecasts across locations and temporal aggregation levels.",
+    "note": "The accompanying RData object contains six regional series, their aggregate, and the cross-sectional constraint matrix. The separate delivery-platform dataset is proprietary and omitted."
+  },
+  {
+    "id": "qian-et-al-traffic-forecast-uncertainty",
+    "title": "Towards a Unified Understanding of Uncertainty Quantification in Traffic Flow Forecasting",
+    "authors": "Weizhu Qian, Yan Zhao, Dalin Zhang, Bowei Chen, Kai Zheng, Xiaofang Zhou",
+    "year": 2024,
+    "citations": 43,
+    "dataset": "PeMS03, PeMS04, PeMS07, and PeMS08 traffic observations",
+    "datasetUrl": "https://www.kaggle.com/datasets/elmahy/pems-dataset",
+    "paperUrl": "https://doi.org/10.1109/TKDE.2023.3312261",
+    "access": "open-link",
+    "formats": [
+      "NPZ"
+    ],
+    "properties": [
+      "benchmark-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "probabilistic time series forecasting",
+      "conformal prediction",
+      "time series forecasting",
+      "time series analysis"
+    ],
+    "bestFor": "Evaluating multi-horizon prediction uncertainty and conformal calibration on traffic series.",
+    "note": "The authors' DeepSTUQ_Pytorch repository points to this PeMS bundle; its file listing contains all four NPZ benchmarks. The bundle does not contain the authors' calibrated forecasts."
+  },
+  {
+    "id": "xin-probabilistic-bike-sharing",
+    "title": "Probabilistic Bike-Sharing Demand Forecasting under Changing Weather and Seasonal Regimes with Transformer-Based Models",
+    "authors": "Qi Xin",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Hourly Capital Bikeshare and Seoul Bike Sharing Demand observations",
+    "datasetUrl": "https://github.com/bifoli/bike-demand-experiments",
+    "paperUrl": "https://doi.org/10.32866/001c.157499",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "benchmark-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "probabilistic time series forecasting",
+      "quantile regression",
+      "time series forecasting",
+      "time series analysis"
+    ],
+    "bestFor": "Evaluating one-hour-ahead quantile forecasts and interval coverage under changing weather and seasons.",
+    "note": "The author's readme links the two UCI datasets. Both upstream CSV headers were checked. The repository points to the data rather than bundling the raw CSVs."
+  },
+  {
+    "id": "liu-pelechrinis-excess-bike-demand",
+    "title": "Excess demand prediction for bike sharing systems",
+    "authors": "Xin Liu, Konstantinos Pelechrinis",
+    "year": 2021,
+    "citations": 19,
+    "dataset": "Chicago Divvy processed bike arrivals and departures",
+    "datasetUrl": "https://github.com/xinliupitt/skellam_regression",
+    "paperUrl": "https://doi.org/10.1371/journal.pone.0252894",
+    "access": "open",
+    "formats": [
+      "PKL"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "probabilistic time series forecasting",
+      "time series forecasting",
+      "time series analysis"
+    ],
+    "bestFor": "Predicting the distribution of net station demand with a model for the difference of two counts.",
+    "note": "The author repository lists processed training and held-out demand tables. Weather covariates from OpenWeather History Bulk require a separate subscription and are not included."
+  },
+  {
+    "id": "garron-rodriguez-caballero-ruiz-inflation-risks",
+    "title": "International factors and inflation risks",
+    "authors": "Ignacio Garrón, Vladimir Rodríguez-Caballero, Esther Ruiz",
+    "year": 2026,
+    "citations": 4,
+    "dataset": "Monthly CPI and factor inputs for 115 countries",
+    "datasetUrl": "https://github.com/IgnacioGarron/replication_ijf_int_inflation_factors_risks/tree/main/input",
+    "paperUrl": "https://doi.org/10.1016/j.ijforecast.2025.12.003",
+    "access": "open",
+    "formats": [
+      "XLSX"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "probabilistic time series forecasting",
+      "quantile regression",
+      "time series forecasting",
+      "time series analysis"
+    ],
+    "bestFor": "Forecasting asymmetric inflation risks with factor-augmented quantile regression.",
+    "note": "The input folder contains Data_complete_rev.xlsx and X.xlsx. The repository separately supplies saved model forecasts. The CPI input window is 1999-2022."
+  },
+  {
+    "id": "labonne-asymmetric-uncertainty-nowcasting",
+    "title": "Asymmetric uncertainty: Nowcasting using skewness in real-time data",
+    "authors": "Paul Labonne",
+    "year": 2025,
+    "citations": 12,
+    "dataset": "Real-time U.S. macroeconomic vintages for GDP-growth nowcasts",
+    "datasetUrl": "https://github.com/paullabonne/IJF_24/tree/main/data",
+    "paperUrl": "https://doi.org/10.1016/j.ijforecast.2024.05.003",
+    "access": "open",
+    "formats": [
+      "RData",
+      "ZIP"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "probabilistic time series forecasting",
+      "time series forecasting",
+      "time series analysis"
+    ],
+    "bestFor": "Estimating a skewed density nowcast under real-time data availability.",
+    "note": "The publisher-linked replication repository contains vintages.RData and a FRED source ZIP. The historical vintages preserve what was available at each forecast date."
+  },
+  {
+    "id": "gruber-kastner-bvar-sparse-dense",
+    "title": "Forecasting macroeconomic data with Bayesian VARs: Sparse or dense? It depends!",
+    "authors": "Luis Gruber, Gregor Kastner",
+    "year": 2025,
+    "citations": 18,
+    "dataset": "Transformed U.S. quarterly macroeconomic series for Bayesian VARs",
+    "datasetUrl": "https://github.com/luisgruber/GK-IJF-BVAR/tree/master/data",
+    "paperUrl": "https://doi.org/10.1016/j.ijforecast.2025.02.001",
+    "access": "open",
+    "formats": [
+      "RData",
+      "RDS"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "probabilistic time series forecasting",
+      "bayesian inference",
+      "high-dimensional statistics",
+      "time series forecasting",
+      "time series analysis"
+    ],
+    "bestFor": "Comparing sparse and dense Bayesian VAR priors using predictive densities.",
+    "note": "The authors' data folder contains data_growth.RData and NBER recession dates. The readme identifies the July 2021 FRED-QD vintage used to construct the 21 series."
   }
 ]
