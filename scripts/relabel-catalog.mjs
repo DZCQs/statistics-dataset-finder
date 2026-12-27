@@ -46,7 +46,11 @@ const topicExclusions = new Map([
   ["bian-yi-he-boosting-mnar", new Set(["longitudinal data analysis", "panel data methods"])],
   ["wang-graubard-katki-li-kernel-cohort-weights", new Set(["longitudinal data analysis"])],
   ["mizui-latent-cluster-selective-inference", new Set(["multiple testing"])],
-  ["zhu-gai-zhang-functional-selective-clustering", new Set(["multiple testing"])]
+  ["zhu-gai-zhang-functional-selective-clustering", new Set(["multiple testing"])],
+  // The linked empirical files support synthetic control; DiD is used in simulations.
+  ["shaikh-toulis-staggered-adoption-randomization", new Set(["difference-in-differences"])],
+  // The linked MSATB analysis uses logistic DIF effect sizes.
+  ["cichrova-hladka-martinkova-dif-effect-sizes", new Set(["item response theory"])]
 ]);
 
 const parentRules = [

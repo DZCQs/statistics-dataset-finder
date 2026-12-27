@@ -1385,7 +1385,9 @@ export const LABEL_CANDIDATES = [
       { paperId: "psychometrika-strobl-rasch-trees" },
       { paperId: "epm-bollmann-berger-tutz-diftree-pcm" },
       { paperId: "hladka-martinkova-difnlr" },
-      { paperId: "draxler-kurz-item-invariance" }
+      { paperId: "draxler-kurz-item-invariance" },
+      { paperId: "opitz-heene-fischer-scientific-reasoning-dif" },
+      { paperId: "cichrova-hladka-martinkova-dif-effect-sizes" }
     ],
     admissionConditions: [
       "Separate item-level group or covariate differences from overall ability differences, ordinary scale linking, and factor invariance without an item-level question.",
