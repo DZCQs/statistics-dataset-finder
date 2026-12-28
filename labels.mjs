@@ -1358,7 +1358,8 @@ export const LABEL_CANDIDATES = [
       { paperId: "mizui-latent-cluster-selective-inference" },
       { paperId: "freidling-hsic-lasso-student-evaluations" },
       { paperId: "zhao-small-ertefaie-effect-modification" },
-      { paperId: "zhu-gai-zhang-functional-selective-clustering" }
+      { paperId: "zhu-gai-zhang-functional-selective-clustering" },
+      { paperId: "neufeld-gao-witten-tree-values", note: "The Box Lunch Study file supports inference for a fitted tree, not a fixed family of pre-specified tests." }
     ],
     admissionConditions: [
       "Distinguish inference for data-selected targets from multiplicity adjustment for a fixed family. A single data-selected contrast need not be a multiple-testing problem; false discovery control alone is not evidence for this label.",
@@ -1387,7 +1388,8 @@ export const LABEL_CANDIDATES = [
       { paperId: "hladka-martinkova-difnlr" },
       { paperId: "draxler-kurz-item-invariance" },
       { paperId: "opitz-heene-fischer-scientific-reasoning-dif" },
-      { paperId: "cichrova-hladka-martinkova-dif-effect-sizes" }
+      { paperId: "cichrova-hladka-martinkova-dif-effect-sizes" },
+      { paperId: "courtney-et-al-autopsych-rasch-dif", note: "Public item-response and group columns for the Rasch-based analysis example." }
     ],
     admissionConditions: [
       "Separate item-level group or covariate differences from overall ability differences, ordinary scale linking, and factor invariance without an item-level question.",
