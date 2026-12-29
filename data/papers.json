@@ -106490,5 +106490,693 @@
     ],
     "bestFor": "Estimating how historical information flows affected sector-level productivity using instrumental variables.",
     "note": "The article archive's V2 lists analysis and raw-data folders. The earlier V1 lists a prepared Stata regression table. Sign-in is required; no authenticated download was tested."
+  },
+  {
+    "id": "mohseni-true-narmada-flood-extremes",
+    "title": "Non-stationary multi-covariate flood frequency analysis with TRUE: A tool for time-varying return levels of univariate extremes",
+    "authors": "Usman Mohseni, Mayank Gailakoti, R. Vinnarasi",
+    "year": 2026,
+    "citations": 1,
+    "dataset": "Narmada River flood peaks and covariates",
+    "datasetUrl": "https://github.com/UsmanMohseni/TRUE-Time-varying_Returnlevels_of_Univariate_Extremes/tree/c5e3eb73f62645e35f832134a3320c4e482068ca/Data",
+    "paperUrl": "https://doi.org/10.1016/j.envsoft.2026.106992",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "existing-dataset",
+      "replication-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "extreme value analysis",
+      "bayesian inference"
+    ],
+    "bestFor": "Estimating how flood return levels vary with meteorological covariates.",
+    "note": "The author repository contains annual peak-flow CSVs for Handia and Garudeshwar and separate meteorological and covariate files."
+  },
+  {
+    "id": "wong-sheets-2022-extreme-coastal-levels",
+    "title": "Evidence for Increasing Frequency of Extreme Coastal Sea Levels",
+    "authors": "Tony E. Wong, Hannah Sheets, Travis Torline, Mingxuan Zhang",
+    "year": 2022,
+    "citations": 15,
+    "dataset": "Annual maxima and threshold exceedances at 36 U.S. tide gauges",
+    "datasetUrl": "https://github.com/tonyewong/surge_comparison/tree/cfaa837a410dd98b2a7440f1e469477d626bc2f3/csv/data",
+    "paperUrl": "https://doi.org/10.3389/fclim.2022.796479",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "existing-dataset",
+      "replication-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "extreme value analysis",
+      "time series analysis"
+    ],
+    "bestFor": "Comparing block maxima and peaks-over-threshold analyses of changing coastal flood frequency.",
+    "note": "The authors supply annual maximum water levels and threshold excesses from East and Gulf Coast tide gauges; Boston CSVs were checked for both data structures."
+  },
+  {
+    "id": "wong-2018-sewells-point-storm-surge",
+    "title": "An integration and assessment of multiple covariates of nonstationary storm surge statistical behavior by Bayesian model averaging",
+    "authors": "Tony E. Wong",
+    "year": 2018,
+    "citations": 15,
+    "dataset": "Climate covariates for the Sewells Point storm-surge analysis",
+    "datasetUrl": "https://github.com/tonyewong/covariates/tree/3888048ebea42de73aa4cb1e2e4884131dd0a8be/data",
+    "paperUrl": "https://doi.org/10.5194/ascmo-4-53-2018",
+    "access": "open",
+    "formats": [
+      "CSV",
+      "DAT",
+      "NetCDF"
+    ],
+    "properties": [
+      "existing-dataset",
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "extreme value analysis",
+      "bayesian inference",
+      "time series analysis"
+    ],
+    "bestFor": "Comparing covariates for nonstationary storm-surge extremes with Bayesian model averaging.",
+    "note": "The paper-linked repository includes historical and projected covariate inputs, including temperature, the NAO index, and sea level. The article separately names NOAA Sewells Point station 8638610 for the local tide gauge and the UHSLC archive for stations used to construct priors."
+  },
+  {
+    "id": "white-evfuse-coastal-sea-levels",
+    "title": "Fusing Sparse Observations and Dense Simulations for Spatial Extreme Value Analysis: Application to U.S. Coastal Sea Levels",
+    "authors": "Brian N. White, Brian Blanton, Rick Luettich, Richard L. Smith",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "U.S. coastal sea-level maxima from 29 NOAA gauges and 100 ADCIRC sites",
+    "datasetUrl": "https://github.com/briannathanwhite/evfuse/blob/cadc54ff252c72f7cca7720b04987ae5facbd672/data/coast_data.rda",
+    "paperUrl": "https://arxiv.org/abs/2603.03247",
+    "access": "open",
+    "formats": [
+      "RDA"
+    ],
+    "properties": [
+      "replication-data",
+      "simulated-data",
+      "spatial-data",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "extreme value analysis",
+      "spatial statistics"
+    ],
+    "bestFor": "Fitting spatial extremes models that combine sparse observations with denser physical simulations.",
+    "note": "The author's evfuse package includes a processed annual-maxima object for 1979-2021 and a separate spatial prediction grid."
+  },
+  {
+    "id": "delloro-gaetan-flexible-space-time-extremes",
+    "title": "Flexible space–time models for extreme data",
+    "authors": "Lorenzo Dell’Oro, Carlo Gaetan",
+    "year": 2025,
+    "citations": 17,
+    "dataset": "Daily precipitation from 30 North Brabant stations",
+    "datasetUrl": "https://www.ecad.eu/dailydata/predefinedseries.php",
+    "paperUrl": "https://doi.org/10.1016/j.spasta.2025.100916",
+    "access": "open-link",
+    "formats": [
+      "TXT",
+      "ZIP"
+    ],
+    "properties": [
+      "existing-dataset",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "extreme value analysis",
+      "spatio-temporal models",
+      "spatial statistics",
+      "time series analysis"
+    ],
+    "bestFor": "Estimating joint spatial and temporal dependence in precipitation extremes.",
+    "note": "ECA&D publishes downloadable station precipitation series. The paper uses spring observations from 1999 to 2018 after screening out incomplete stations; the portal provides the upstream series, not the exact analysis extract."
+  },
+  {
+    "id": "hentschel-engelke-danube-logratio-extremes",
+    "title": "An Explicit Link between Extreme Value Theory and Compositional Data Analysis",
+    "authors": "Manuel Hentschel, Sebastian Engelke",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Danube River discharge exceedances",
+    "datasetUrl": "https://github.com/sebastian-engelke/graphicalExtremes/blob/ba40aec100826e54b36cc5c10d511a30e816f203/data/danube.rda",
+    "paperUrl": "https://arxiv.org/abs/2607.09567",
+    "access": "open",
+    "formats": [
+      "RDA"
+    ],
+    "properties": [
+      "existing-dataset",
+      "package-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "extreme value analysis",
+      "compositional data analysis",
+      "dimension reduction",
+      "high-dimensional statistics"
+    ],
+    "bestFor": "Exploring extremal dependence with weighted logratio biplots.",
+    "note": "The CRAN graphicalExtremes data object contains the river discharge example cited in the paper. The paper describes the transformations used for its biplot."
+  },
+  {
+    "id": "christensen-choi-graphical-model-extreme-regularization",
+    "title": "Adaptive Regularization via Extreme Value Distributions for Gaussian Graphical Models",
+    "authors": "Alexander P. Christensen, Jeongwon Choi, Haoyi Yang, Lingzhou Xue",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Processed empirical inputs and fits for adaptive regularization of Gaussian graphical models",
+    "datasetUrl": "https://osf.io/6hxkt/",
+    "paperUrl": "https://arxiv.org/abs/2609.05678",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "graphical models",
+      "variable selection",
+      "high-dimensional statistics"
+    ],
+    "bestFor": "Studying partial-correlation regularization with tail-based penalties.",
+    "note": "The OSF project supplies the wrangled empirical RData file and lists fitted models. The README identifies the separate aggregate results object as request-only; original participant-level inputs were not verified."
+  },
+  {
+    "id": "wood-greenacre-parthian-sasanian-glazes",
+    "title": "Making the most of expert knowledge to analyse archaeological data: a case study on Parthian and Sasanian glazed pottery",
+    "authors": "Jonathan R. Wood, Michael John Greenacre",
+    "year": 2021,
+    "citations": 22,
+    "dataset": "Elemental compositions of Parthian and Sasanian glazed pottery",
+    "datasetUrl": "https://github.com/michaelgreenacre/CODAinPractice/blob/90e65a70da3eaefde165a03f76e2debc8a115231/Wood%26Greenacre_CSV%20FILES.zip",
+    "paperUrl": "https://doi.org/10.1007/s12520-021-01341-0",
+    "access": "open",
+    "formats": [
+      "CSV",
+      "ZIP"
+    ],
+    "properties": [
+      "existing-dataset",
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "compositional data analysis",
+      "dimension reduction",
+      "high-dimensional statistics"
+    ],
+    "bestFor": "Relating low-dimensional summaries of glaze composition to interpretable elemental ratios.",
+    "note": "The linked author archive includes the AinSinu.csv and ParSas.csv tables used in the paper."
+  },
+  {
+    "id": "greenacre-wood-bronze-composition-workflow",
+    "title": "A comprehensive workflow for compositional data analysis in archaeometry, with code in R",
+    "authors": "Michael John Greenacre, Jonathan R. Wood",
+    "year": 2024,
+    "citations": 9,
+    "dataset": "Elemental composition of Chinese ritual bronzes",
+    "datasetUrl": "https://github.com/michaelgreenacre/CODAinPractice/blob/90e65a70da3eaefde165a03f76e2debc8a115231/Bronze.csv",
+    "paperUrl": "https://doi.org/10.1007/s12520-024-02070-w",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "existing-dataset",
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "compositional data analysis",
+      "dimension reduction",
+      "high-dimensional statistics"
+    ],
+    "bestFor": "Comparing logratio representations and biplots for chemical compositions with measurements below detection limits.",
+    "note": "The author CSV provides measured elements including copper, tin, and lead; the repository also supplies the article's R workflow."
+  },
+  {
+    "id": "graeve-greenacre-fatty-acid-ratios",
+    "title": "The selection and analysis of fatty acid ratios: A new approach for the univariate and multivariate analysis of fatty acid trophic markers in marine pelagic organisms",
+    "authors": "Martin Graeve, Michael John Greenacre",
+    "year": 2020,
+    "citations": 58,
+    "dataset": "Fatty acid compositions of amphipods and copepods",
+    "datasetUrl": "https://github.com/michaelgreenacre/CODAinPractice/tree/90e65a70da3eaefde165a03f76e2debc8a115231",
+    "paperUrl": "https://doi.org/10.1002/lom3.10360",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "existing-dataset",
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "compositional data analysis",
+      "dimension reduction",
+      "high-dimensional statistics"
+    ],
+    "bestFor": "Comparing logratio summaries of fatty acid profiles across marine organisms.",
+    "note": "The author repository identifies amphipods.csv and copepods.csv as inputs to the corresponding article's analysis script."
+  },
+  {
+    "id": "greenacre-grunsky-logratio-balances",
+    "title": "A comparison of isometric and amalgamation logratio balances in compositional data analysis",
+    "authors": "Michael John Greenacre, Eric Grunsky, John Bacon‐Shone",
+    "year": 2021,
+    "citations": 51,
+    "dataset": "Aar chemical oxide compositions",
+    "datasetUrl": "https://search.r-project.org/CRAN/refmans/compositions/html/Aar.html",
+    "paperUrl": "https://doi.org/10.1016/j.cageo.2020.104621",
+    "access": "open-link",
+    "formats": [
+      "R data frame"
+    ],
+    "properties": [
+      "existing-dataset",
+      "package-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "compositional data analysis",
+      "dimension reduction",
+      "high-dimensional statistics"
+    ],
+    "bestFor": "Comparing interpretable amalgamation and isometric logratio balances on geochemical compositions.",
+    "note": "The authors' analysis script loads the Aar data object from the CRAN compositions package and selects ten oxide concentration columns."
+  },
+  {
+    "id": "stanfill-rotations-nickel-orientations",
+    "title": "rotations: An R Package for SO(3) Data",
+    "authors": "Bryan Stanfill, Heike Hofmann, Ulrike Genschel",
+    "year": 2014,
+    "citations": 12,
+    "dataset": "Nickel crystal orientations and drill orientation measurements",
+    "datasetUrl": "https://github.com/cran/rotations/tree/318c5ee276eecc7d40879c423f22d8120e07ee3a/data",
+    "paperUrl": "https://doi.org/10.32614/RJ-2014-007",
+    "access": "open",
+    "formats": [
+      "RDA"
+    ],
+    "properties": [
+      "existing-dataset",
+      "package-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "directional statistics"
+    ],
+    "bestFor": "Fitting and comparing distributions for rotations in SO(3).",
+    "note": "The CRAN package includes drill.rda and nickel.rda. The worked nickel example uses crystal orientations derived from repeated diffraction scans."
+  },
+  {
+    "id": "wang-xu-gamma-carbon-film-resistors",
+    "title": "Lifetime prediction based on Gamma processes from accelerated degradation data",
+    "authors": "Haowei Wang, Tingxue Xu, Qiaoli Mi",
+    "year": 2015,
+    "citations": 88,
+    "dataset": "Carbon-film resistor trajectories at three test temperatures",
+    "datasetUrl": "https://search.r-project.org/CRAN/refmans/WeibullR.ALT/html/MeekerData.html",
+    "paperUrl": "https://doi.org/10.1016/j.cja.2014.12.015",
+    "access": "open-link",
+    "formats": [
+      "R data frame"
+    ],
+    "properties": [
+      "existing-dataset",
+      "package-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "degradation modeling",
+      "longitudinal data analysis"
+    ],
+    "bestFor": "Estimating resistor lifetimes from repeated resistance measurements with a gamma degradation process.",
+    "note": "The paper uses the Meeker and Escobar Table C.3 data at 83, 133, and 173 degrees Celsius. The package documentation identifies this table as MeekerData(3)."
+  },
+  {
+    "id": "parakulum-li-bivariate-cusum-cmapss",
+    "title": "Adaptive CUSUM chart for real-time monitoring of bivariate event data",
+    "authors": "Gokul Parakulum, Jun Li",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "NASA C-MAPSS FD001 simulated turbofan run-to-failure data",
+    "datasetUrl": "https://data.nasa.gov/docs/legacy/CMAPSSData.zip",
+    "paperUrl": "https://doi.org/10.1080/00224065.2026.2743211",
+    "access": "open",
+    "formats": [
+      "TXT",
+      "ZIP"
+    ],
+    "properties": [
+      "simulated-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "statistical process control",
+      "change point detection"
+    ],
+    "bestFor": "Evaluating a CUSUM chart for paired times to degradation thresholds in two sensor channels.",
+    "note": "The original NASA ZIP lists train_FD001.txt, the training file for the paper's worked example. The engine trajectories are simulated, not fleet observations."
+  },
+  {
+    "id": "chen-xiao-spread-skewness-kurtosis-wages",
+    "title": "Spread Regression, Skewness Regression, and Kurtosis Regression With an Application to the US Wage Structure",
+    "authors": "Qiang Chen, Zhijie Xiao",
+    "year": 2025,
+    "citations": 4,
+    "dataset": "Processed U.S. wage data for conditional spread, skewness, and kurtosis regression",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/spread-regression-skewness-regression-and-kurtosis-regression",
+    "paperUrl": "https://doi.org/10.1002/jae.3105",
+    "access": "open",
+    "formats": [
+      "DTA",
+      "RAR"
+    ],
+    "properties": [
+      "existing-dataset",
+      "replication-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "quantile regression",
+      "distributional regression"
+    ],
+    "bestFor": "Using conditional quantiles to compare different aspects of the wage distribution.",
+    "note": "The journal archive provides a replication RAR whose README documents twelve Stata datasets."
+  },
+  {
+    "id": "jin-factor-inverse-wishart-volatility",
+    "title": "The Autoregressive Inverse‐Wishart Multivariate Stochastic Volatility Model and Its Factor Extension",
+    "authors": "Xin Jin",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Asset returns for multivariate stochastic-volatility estimation",
+    "datasetUrl": "https://doi.org/10.15456/jae.2026185.0757780133",
+    "paperUrl": "https://doi.org/10.1002/jae.70084",
+    "access": "open-link",
+    "formats": [
+      "CSV",
+      "TXT",
+      "ZIP"
+    ],
+    "properties": [
+      "existing-dataset",
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "bayesian inference",
+      "high-dimensional statistics",
+      "time series analysis"
+    ],
+    "bestFor": "Estimating factor stochastic volatility as the number of asset returns increases.",
+    "note": "The journal README documents seven CSV or TXT inputs for panels of 10, 60, 355, and 1,000 assets. The archive is linked, but its ZIP contents were not independently verified."
+  },
+  {
+    "id": "conrad-engle-mf2garch-sp500",
+    "title": "Modelling Volatility Cycles: The MF2‐GARCH Model",
+    "authors": "Christian A. Conrad, Robert F. Engle",
+    "year": 2025,
+    "citations": 16,
+    "dataset": "S&P 500 daily returns, 1971-2023",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/mf2garch",
+    "paperUrl": "https://doi.org/10.1002/jae.3118",
+    "access": "open",
+    "formats": [
+      "XLS"
+    ],
+    "properties": [
+      "existing-dataset",
+      "replication-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "time series forecasting",
+      "time series analysis"
+    ],
+    "bestFor": "Forecasting volatility with separate short- and long-run components.",
+    "note": "The public journal archive exposes ret_sp500.xls as a standalone replication input."
+  },
+  {
+    "id": "hill-massey-mandallaz-forestinventory",
+    "title": "The R Package forestinventory: Design-Based Global and Small Area Estimations for Multiphase Forest Inventories",
+    "authors": "Andreas Hill, Alexander Massey, Daniel Mandallaz",
+    "year": 2021,
+    "citations": 21,
+    "dataset": "Swiss forest inventory examples: Grisons and Zurich",
+    "datasetUrl": "https://github.com/cran/forestinventory/tree/59bbcfc66e828376136f9fae0ec37c8f9115187a/data",
+    "paperUrl": "https://doi.org/10.18637/jss.v097.i04",
+    "access": "open",
+    "formats": [
+      "RDA"
+    ],
+    "properties": [
+      "existing-dataset",
+      "package-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "small area estimation",
+      "complex survey design",
+      "survey methodology"
+    ],
+    "bestFor": "Comparing design-based small-area and global estimators from multiphase forest samples.",
+    "note": "The CRAN package supplies the grisons and zberg worked-example objects. The paper explains that the third phase was added for demonstration."
+  },
+  {
+    "id": "moriarity-nhis-2019-sample-design",
+    "title": "Sample Design and Estimation Structures for the National Health Interview Survey, 2016–2025",
+    "authors": "Chris Moriarity, Van L. Parsons, Jonas Kimball, Bryan Schar, Jonaki Bose, Matthew D. Bramlett",
+    "year": 2022,
+    "citations": 54,
+    "dataset": "2019 National Health Interview Survey public-use files",
+    "datasetUrl": "https://www.cdc.gov/nchs/nhis/documentation/2019-nhis.html",
+    "paperUrl": "https://doi.org/10.15620/cdc:115394",
+    "access": "open-link",
+    "formats": [
+      "CSV",
+      "ZIP"
+    ],
+    "properties": [
+      "existing-dataset",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "complex survey design",
+      "survey weighting",
+      "nonresponse adjustment",
+      "survey methodology",
+      "missing data"
+    ],
+    "bestFor": "Studying variance estimation, weighting, and adjustment for nonresponse under the redesigned NHIS.",
+    "note": "CDC provides sample-adult, sample-child, and supporting public-use files with documentation. The sample-adult CSV archive was checked."
+  },
+  {
+    "id": "greenlund-cdc-places-small-area",
+    "title": "PLACES: Local Data for Better Health",
+    "authors": "Kurt J. Greenlund, Hua Lu, Yan Wang, Karen A. Matthews, Jennifer M. LeClercq, Benjamin Lee, Susan A. Carlson",
+    "year": 2022,
+    "citations": 133,
+    "dataset": "CDC PLACES 2021 county release",
+    "datasetUrl": "https://data.cdc.gov/500-Cities-Places/PLACES-County-Data-GIS-Friendly-Format-2021-releas/kmvs-jkvx",
+    "paperUrl": "https://doi.org/10.5888/pcd19.210459",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "spatial-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "small area estimation",
+      "survey methodology"
+    ],
+    "bestFor": "Comparing published small-area estimates and intervals across counties.",
+    "note": "The public county table provides modeled health indicators and associated intervals, not the respondent-level survey records used to produce them."
+  },
+  {
+    "id": "boo-drc-population-household-survey-footprints",
+    "title": "High-resolution population estimation using household survey data and building footprints",
+    "authors": "Gianluca Boo, Edith Darin, Douglas R. Leasure, Claire A. Dooley, Heather R. Chamberlain, Attila N. Lázár, Kevin Tschirhart, Cyrus Sinai, Nicole A. Hoff, Trevon Fuller, Kamy Musene, Arly Batumbo, Anne W. Rimoin, Andrew J. Tatem",
+    "year": 2022,
+    "citations": 105,
+    "dataset": "Democratic Republic of the Congo gridded population estimates, version 2",
+    "datasetUrl": "https://wpgp.github.io/bookworm/democratic-republic-of-congo---drc-v2.html",
+    "paperUrl": "https://doi.org/10.1038/s41467-022-29094-x",
+    "access": "open-link",
+    "formats": [
+      "GeoTIFF"
+    ],
+    "properties": [
+      "spatial-data",
+      "new-dataset",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "small area estimation",
+      "spatial statistics",
+      "survey methodology"
+    ],
+    "bestFor": "Comparing gridded small-area population estimates and their uncertainty across locations.",
+    "note": "The WorldPop project documents release v2 with gridded population estimates and uncertainty products. The link is for model outputs rather than confidential household observations."
+  },
+  {
+    "id": "paprotny-mengel-hanze-exposure-europe",
+    "title": "Population, land use and economic exposure estimates for Europe at 100 m resolution from 1870 to 2020",
+    "authors": "Dominik Paprotny, Matthias Mengel",
+    "year": 2023,
+    "citations": 45,
+    "dataset": "HANZE historical population, land use, and economic exposure grids",
+    "datasetUrl": "https://doi.org/10.5281/zenodo.7556909",
+    "paperUrl": "https://doi.org/10.1038/s41597-023-02282-0",
+    "access": "open-link",
+    "formats": [
+      "GeoTIFF"
+    ],
+    "properties": [
+      "spatial-data",
+      "new-dataset",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "spatial statistics"
+    ],
+    "bestFor": "Evaluating historical spatial disaggregation of population and economic exposure.",
+    "note": "The paper links to the HANZE v2.0 output deposit, which lists separate raster files by variable and year. The grids are reconstructed estimates."
+  },
+  {
+    "id": "liu-globpop-gridded-population",
+    "title": "A 31-year (1990–2020) global gridded population dataset generated by cluster analysis and statistical learning",
+    "authors": "Luling Liu, Xin Cao, Shijie Li, Na Jie",
+    "year": 2024,
+    "citations": 208,
+    "dataset": "GlobPOP country-level inputs and annual global population grids, 1990-2020",
+    "datasetUrl": "https://github.com/lulingliu/GlobPOP/tree/6d8208435c1f5649feaa302a9235da458a60b079",
+    "paperUrl": "https://doi.org/10.1038/s41597-024-02913-0",
+    "access": "open",
+    "formats": [
+      "XLSX",
+      "GeoTIFF"
+    ],
+    "properties": [
+      "spatial-data",
+      "new-dataset",
+      "replication-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "spatial statistics",
+      "clustering"
+    ],
+    "bestFor": "Reproducing the country-level clustering step before comparing the gridded population estimates.",
+    "note": "The author repository supplies the pop_3set_90to99.xlsx input read by Cluster_Analysis.R. The article's Data Records section links separately to the 1990-2020 GeoTIFF outputs at Zenodo (10.5281/zenodo.10088105)."
+  },
+  {
+    "id": "goerlich-hipgdac-spain-population",
+    "title": "HIPGDAC-ES: historical population grid data compilation for Spain (1900–2021)",
+    "authors": "Francisco José Goerlich Gisbert",
+    "year": 2025,
+    "citations": 6,
+    "dataset": "HIPGDAC-ES historical population grids for Spain, 1900-2021",
+    "datasetUrl": "https://doi.org/10.5281/zenodo.13916658",
+    "paperUrl": "https://doi.org/10.1038/s41597-025-04533-8",
+    "access": "open-link",
+    "formats": [
+      "GeoTIFF",
+      "GeoPackage",
+      "ZIP"
+    ],
+    "properties": [
+      "spatial-data",
+      "new-dataset",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "spatial statistics"
+    ],
+    "bestFor": "Studying spatial allocation of historical census counts onto a common grid.",
+    "note": "The paper identifies the v1.0.0 archive, which includes 100 m and 1 km population rasters, a 1 km GeoPackage, inputs, and scripts."
+  },
+  {
+    "id": "renzini-opinion-dynamics-bayesflow",
+    "title": "Assessing Parameter Identifiability in Agent-Based Models with Bayesian Amortized Inference",
+    "authors": "Francesco Renzini",
+    "year": 2026,
+    "citations": 1,
+    "dataset": "Synthetic opinion distributions and corresponding BayesFlow posterior draws",
+    "datasetUrl": "https://github.com/ceco51/Bayesian-Normalizing-Flows/tree/63a2e433be459ead74c01110f4056c0bb2f3a7bf/Bounded%20Confidence%20Model",
+    "paperUrl": "https://doi.org/10.18564/jasss.6393",
+    "access": "open",
+    "formats": [
+      "CSV",
+      "IPYNB"
+    ],
+    "properties": [
+      "simulated-data",
+      "posterior-samples",
+      "replication-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "simulation-based inference",
+      "bayesian inference"
+    ],
+    "bestFor": "Studying parameter recoverability and posterior rank diagnostics for amortized inference on an opinion dynamics simulator.",
+    "note": "The opinion-model archive supplies four simulated input tables and matching posterior draw tables. The notebook separately generates the calibration inputs and computes the rank diagnostic; the four published posterior tables are not that rank sample."
   }
 ]
