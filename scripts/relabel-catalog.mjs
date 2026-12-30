@@ -51,7 +51,8 @@ const topicExclusions = new Map([
   // The linked empirical files support synthetic control; DiD is used in simulations.
   ["shaikh-toulis-staggered-adoption-randomization", new Set(["difference-in-differences"])],
   // The linked MSATB analysis uses logistic DIF effect sizes.
-  ["cichrova-hladka-martinkova-dif-effect-sizes", new Set(["item response theory"])]
+  ["cichrova-hladka-martinkova-dif-effect-sizes", new Set(["item response theory"])],
+  ["liu-suesse-generalized-mantel-haenszel-pisa2012", new Set(["item response theory"])]
 ]);
 
 const parentRules = [

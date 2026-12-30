@@ -107178,5 +107178,909 @@
     ],
     "bestFor": "Studying parameter recoverability and posterior rank diagnostics for amortized inference on an opinion dynamics simulator.",
     "note": "The opinion-model archive supplies four simulated input tables and matching posterior draw tables. The notebook separately generates the calibration inputs and computes the rank diagnostic; the four published posterior tables are not that rank sample."
+  },
+  {
+    "id": "hansen-tong-dynamic-factor-correlations",
+    "title": "Dynamic Factor Correlations",
+    "authors": "Chen Tong, Peter Reinhard Hansen",
+    "year": 2026,
+    "citations": 3,
+    "dataset": "Standardized daily returns for 323 U.S. stocks and 15 factors",
+    "datasetUrl": "https://doi.org/10.15456/jae.2026101.0102476035",
+    "paperUrl": "https://doi.org/10.1002/jae.70062",
+    "access": "open",
+    "formats": [
+      "CSV",
+      "ZIP"
+    ],
+    "properties": [
+      "replication-data",
+      "time-series-data",
+      "high-dimensional-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "dimension reduction",
+      "time series analysis",
+      "high-dimensional statistics"
+    ],
+    "bestFor": "Estimating large dynamic correlation matrices with a factor structure and sparse residual correlations.",
+    "note": "The journal ZIP contains DailyStandarizedReturns.csv. The README identifies the 2007-2023 series as filtered returns, not raw CRSP prices."
+  },
+  {
+    "id": "muller-watson-forecasting-related-series",
+    "title": "Forecasting Related Time Series",
+    "authors": "Ulrich K. Müller, Mark W. Watson",
+    "year": 2026,
+    "citations": 6,
+    "dataset": "State employment, European industrial production, and U.S. PCE inflation series",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/replication-files-for-forecasting-related-time-series",
+    "paperUrl": "https://doi.org/10.1002/jae.70050",
+    "access": "open",
+    "formats": [
+      "XLSX",
+      "CSV",
+      "MAT",
+      "ZIP"
+    ],
+    "properties": [
+      "replication-data",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "probabilistic time series forecasting",
+      "bayesian hierarchical models",
+      "time series forecasting",
+      "bayesian inference",
+      "multilevel modeling",
+      "time series analysis"
+    ],
+    "bestFor": "Pooling information across related time series to construct predictive distributions.",
+    "note": "The README separates state employment, European industrial production, and PCE sources. The ZIP includes European industrial production CSVs and MATLAB input or output arrays."
+  },
+  {
+    "id": "almuzara-audoly-melcangi-wage-inflation",
+    "title": "A Measure of Trend Wage Inflation",
+    "authors": "Martín Almuzara, Richard Audoly, Davide Melcangi",
+    "year": 2025,
+    "citations": 2,
+    "dataset": "U.S. wage growth and labor market panels",
+    "datasetUrl": "https://doi.org/10.15456/jae.2025063.1717036120",
+    "paperUrl": "https://doi.org/10.1002/jae.3126",
+    "access": "open",
+    "formats": [
+      "CSV",
+      "XLSX",
+      "ZIP"
+    ],
+    "properties": [
+      "replication-data",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "time series forecasting",
+      "latent variable models",
+      "time series analysis"
+    ],
+    "bestFor": "Extracting a persistent wage-growth factor and evaluating its predictive value.",
+    "note": "The journal ZIP contains grouped wage-inflation series, weights, and CES inputs. It contains aggregated analysis tables and scripts for processing individual-level data, not the original individual records."
+  },
+  {
+    "id": "goulet-coulombe-macroeconomic-random-forest",
+    "title": "The macroeconomy as a random forest",
+    "authors": "Philippe Goulet Coulombe",
+    "year": 2024,
+    "citations": 146,
+    "dataset": "FRED-MD and FRED-QD macroeconomic forecast inputs",
+    "datasetUrl": "https://doi.org/10.15456/jae.2023321.0115060814",
+    "paperUrl": "https://doi.org/10.1002/jae.3030",
+    "access": "open-link",
+    "formats": [
+      "CSV",
+      "ZIP"
+    ],
+    "properties": [
+      "replication-data",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "time series forecasting",
+      "time series analysis"
+    ],
+    "bestFor": "Forecasting U.S. macroeconomic series with data-adaptive time-varying coefficients.",
+    "note": "The journal README identifies the January 2018 FRED-MD vintage and the corresponding use of FRED-QD; the paper documents transformations. The ZIP contents were not independently checked."
+  },
+  {
+    "id": "goto-jacobs-sinclair-vannorden-employment-nowcasting",
+    "title": "Employment reconciliation and nowcasting",
+    "authors": "Eiji Goto, Jan P. A. M. Jacobs, Tara M. Sinclair, Simon van Norden",
+    "year": 2023,
+    "citations": 3,
+    "dataset": "U.S. monthly employment changes from household and payroll releases",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/employment-reconciliation-and-nowcasting",
+    "paperUrl": "https://doi.org/10.1002/jae.2995",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "time series forecasting",
+      "latent variable models",
+      "time series analysis"
+    ],
+    "bestFor": "Reconciling payroll and household employment series for real-time nowcasts.",
+    "note": "The public GJSvN_data.csv contains seasonally adjusted monthly changes from the first household release and the first three payroll vintages."
+  },
+  {
+    "id": "kachour-bakouch-mohammadi-signed-inar",
+    "title": "A New INAR(1) Model for ℤ-Valued Time Series Using the Relative Binomial Thinning Operator",
+    "authors": "Maher Kachour, Hassan S. Bakouch, Zohreh Mohammadi",
+    "year": 2023,
+    "citations": 6,
+    "dataset": "First differences of Saudi Telecom closing prices",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/data-application-code-r",
+    "paperUrl": "https://doi.org/10.1515/jbnst-2022-0059",
+    "access": "open",
+    "formats": [
+      "TXT"
+    ],
+    "properties": [
+      "replication-data",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "time series analysis"
+    ],
+    "bestFor": "Fitting signed integer-valued autoregressions to changes that can be negative, zero, or positive.",
+    "note": "The journal archive supplies the differenced series as data.txt and the analysis script as Traitement.txt."
+  },
+  {
+    "id": "piger-stockwell-local-projection-differencing",
+    "title": "Differences From Differencing: Should Local Projections With Observed Shocks Be Estimated in Levels or Differences?",
+    "authors": "Jeremy Max Piger, Thomas Stockwell",
+    "year": 2025,
+    "citations": 36,
+    "dataset": "U.S. output, financial variables, and identified macroeconomic shocks",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/differences-from-differencing-replication-code-and-data",
+    "paperUrl": "https://doi.org/10.1002/jae.70003",
+    "access": "open",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "instrumental variables",
+      "quasi-experimental designs",
+      "treatment effect estimation",
+      "causal inference"
+    ],
+    "bestFor": "Comparing levels and long-differenced local projections for impulse-response estimation.",
+    "note": "The public archive supplies real GDP and monthly macroeconomic series for the observed-shock application. LPIV_MonteCarlo_Final.m supplies the separate instrumental-variable simulation design."
+  },
+  {
+    "id": "budrys-porqueddu-sokol-wage-bargaining-shocks",
+    "title": "Striking a Bargain: Narrative Identification of Wage Bargaining Shocks",
+    "authors": "Žymantas Budrys, Mario Porqueddu, Andrej Sokol",
+    "year": 2026,
+    "citations": 3,
+    "dataset": "German wage bargaining and macroeconomic replication data",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/striking-a-bargain-narrative-identification-of-wage-bargaining-shocks-replication-data",
+    "paperUrl": "https://doi.org/10.1002/jae.70086",
+    "access": "open",
+    "formats": [
+      "XLSX"
+    ],
+    "properties": [
+      "replication-data",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "bayesian inference",
+      "time series analysis"
+    ],
+    "bestFor": "Studying how narrative shock restrictions affect estimated responses in a macroeconomic VAR.",
+    "note": "The journal archive provides the replication.bps.xlsx workbook and accompanying documentation for the German application."
+  },
+  {
+    "id": "smith-timmermann-wright-phillips-breaks",
+    "title": "Breaks in the Phillips Curve: Evidence From Panel Data",
+    "authors": "Simon C. Smith, Allan Timmermann, Jonathan H. Wright",
+    "year": 2025,
+    "citations": 31,
+    "dataset": "U.S. and European inflation, wage, and unemployment panels",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/breaks-in-the-phillips-curve-evidence-from-panel-data",
+    "paperUrl": "https://doi.org/10.1002/jae.3102",
+    "access": "open",
+    "formats": [
+      "CSV",
+      "ZIP"
+    ],
+    "properties": [
+      "replication-data",
+      "panel-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "change point detection",
+      "panel data methods",
+      "bayesian inference",
+      "longitudinal data analysis"
+    ],
+    "bestFor": "Estimating when Phillips-curve relationships change across regions and industries.",
+    "note": "The journal ZIP contains separate series for EU inflation and unemployment, U.S. industry and metropolitan inflation, and U.S. state wages and unemployment."
+  },
+  {
+    "id": "caetano-escanciano-multivalued-rd",
+    "title": "Regression discontinuity design with multivalued treatments",
+    "authors": "Carolina Caetano, Gregorio Caetano, Juan Carlos Escanciano",
+    "year": 2023,
+    "citations": 11,
+    "dataset": "Medicare eligibility, insurance coverage, and health care utilization",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/regression-discontinuity-design-with-multivalued-treatments-replication-data",
+    "paperUrl": "https://doi.org/10.1002/jae.2982",
+    "access": "open",
+    "formats": [
+      "DTA",
+      "ZIP"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "regression discontinuity designs",
+      "quasi-experimental designs",
+      "treatment effect estimation",
+      "causal inference"
+    ],
+    "bestFor": "Separating the effects of different levels of insurance coverage near the age-65 cutoff.",
+    "note": "The journal ZIP contains medicare.dta, a prepared analysis file for the paper's 1999-2003 NHIS example."
+  },
+  {
+    "id": "gonzalezrivera-rodriguezcaballero-ruiz-stressed-growth",
+    "title": "Expecting the unexpected: Stressed scenarios for economic growth",
+    "authors": "Gloria González-Rivera, C. Vladimir Rodríguez-Caballero, Esther Ruiz",
+    "year": 2024,
+    "citations": 15,
+    "dataset": "International and U.S. macroeconomic and financial series for growth stress scenarios",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/expecting-the-unexpected-stressed-scenarios-for-economic-growth-replication-data",
+    "paperUrl": "https://doi.org/10.1002/jae.3060",
+    "access": "open",
+    "formats": [
+      "XLSX",
+      "ZIP"
+    ],
+    "properties": [
+      "replication-data",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "probabilistic time series forecasting",
+      "dimension reduction",
+      "time series forecasting",
+      "high-dimensional statistics",
+      "time series analysis"
+    ],
+    "bestFor": "Constructing conditional GDP-growth densities using stresses to estimated dynamic factors.",
+    "note": "The journal ZIP includes Data_IMF.xlsx and ECB.xlsx among the inputs, and AllFactors.xlsx among the fitted factor outputs."
+  },
+  {
+    "id": "metzger-franck-slgf-grouped-variance",
+    "title": "Bayesian Model Selection with Latent Group-Based Effects and Variances with the R Package slgf",
+    "authors": "Thomas A. Metzger, Christopher T. Franck",
+    "year": 2024,
+    "citations": 0,
+    "dataset": "Textile, locknut torque, and bottle production experiment data",
+    "datasetUrl": "https://github.com/cran/slgf/tree/01b44d0bf1508b2e9a7572c8d5a704be7c3dde05/data",
+    "paperUrl": "https://doi.org/10.32614/rj-2024-010",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "experimental-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "bayesian inference",
+      "latent variable models",
+      "factorial experimental design"
+    ],
+    "bestFor": "Comparing Bayesian ANOVA variants with latent groups of factor levels and unequal variances.",
+    "note": "The package files textile.RData, torque.RData, and bottles.RData correspond to worked examples in the paper."
+  },
+  {
+    "id": "msmix-mallows-partial-rankings",
+    "title": "MSmix: An R Package for clustering partial rankings via mixtures of Mallows Models with Spearman distance",
+    "authors": "Marta Crispino, Cristina Mollica, Lucia Modugno",
+    "year": 2025,
+    "citations": 0,
+    "dataset": "Partial beer preference rankings and complete organizational-practice rankings",
+    "datasetUrl": "https://github.com/cran/MSmix/tree/0142159cb2ee7f65df519577e60f976d40596411/data",
+    "paperUrl": "https://doi.org/10.32614/rj-2025-020",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "mixture models",
+      "clustering",
+      "missing data"
+    ],
+    "bestFor": "Fitting mixtures of Mallows models to rankings with unobserved positions.",
+    "note": "The package includes ranks_beers and ranks_antifragility, the partial and complete ranking examples in the article."
+  },
+  {
+    "id": "sorensen-crispino-bayesmallows-rank-data",
+    "title": "BayesMallows: An R Package for the Bayesian Mallows Model",
+    "authors": "Øystein Sørensen, Marta Crispino, Qinghua Liu, Valeria Vitelli",
+    "year": 2020,
+    "citations": 26,
+    "dataset": "Potato weight rankings, paired beach preferences, and sushi rankings",
+    "datasetUrl": "https://github.com/cran/BayesMallows/tree/d8e1dfb0e0b5d3d677d78b0d953d40029a2bf90f/data",
+    "paperUrl": "https://doi.org/10.32614/rj-2020-026",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "bayesian inference",
+      "missing data",
+      "clustering"
+    ],
+    "bestFor": "Estimating consensus rankings and preference groups from complete or partial rank information.",
+    "note": "The CRAN package includes potato_visual, beach_preferences, and sushi_rankings as worked datasets."
+  },
+  {
+    "id": "hem-fuglstad-riebler-makemyprior",
+    "title": "makemyprior: Intuitive Construction of Joint Priors for Variance Parameters in R",
+    "authors": "Ingeborg Gullikstad Hem, Geir‐Arne Fuglstad, Andrea Ingeborg Riebler",
+    "year": 2024,
+    "citations": 12,
+    "dataset": "Wheat yields and Latin-square observations for variance-prior examples",
+    "datasetUrl": "https://github.com/cran/makemyprior/tree/01db9856102e63e30973a672adc85e7daea2b75c/data",
+    "paperUrl": "https://doi.org/10.18637/jss.v110.i03",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "experimental-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "bayesian hierarchical models",
+      "factorial experimental design",
+      "bayesian inference",
+      "multilevel modeling"
+    ],
+    "bestFor": "Studying how joint priors over variance components affect hierarchical model fits.",
+    "note": "The package provides wheat_data and latin_data used in the article. No fit or external code was run."
+  },
+  {
+    "id": "francom-sanso-bass-sensitivity",
+    "title": "BASS: An R Package for Fitting and Performing Sensitivity Analysis of Bayesian Adaptive Spline Surfaces",
+    "authors": "Devin Francom, Bruno Sansó",
+    "year": 2020,
+    "citations": 68,
+    "dataset": "Airfoil self-noise wind tunnel measurements",
+    "datasetUrl": "https://www.jstatsoft.org/article/download/v094i08/3994",
+    "paperUrl": "https://doi.org/10.18637/jss.v094.i08",
+    "access": "open",
+    "formats": [
+      "TXT"
+    ],
+    "properties": [
+      "replication-data",
+      "existing-dataset",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "bayesian inference",
+      "global sensitivity analysis"
+    ],
+    "bestFor": "Estimating input sensitivity for an adaptive spline model of airfoil noise.",
+    "note": "The publisher serves the numeric airfoil_self_noise.dat table read by the R replication script."
+  },
+  {
+    "id": "wei-kien-chaudhuri-elhmc-fertility-table",
+    "title": "elhmc: An R Package for Hamiltonian Monte Carlo Sampling in Bayesian Empirical Likelihood",
+    "authors": "Neo Han Wei, Dang Trung Kien, Sanjay Chaudhuri",
+    "year": 2025,
+    "citations": 0,
+    "dataset": "Grouped binary fertility outcomes for constrained logistic regression",
+    "datasetUrl": "https://journal.r-project.org/articles/RJ-2025-041/#tab:bhps",
+    "paperUrl": "https://doi.org/10.32614/rj-2025-041",
+    "access": "open-link",
+    "formats": [
+      "HTML"
+    ],
+    "properties": [
+      "worked-examples",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "bayesian inference",
+      "mcmc diagnostics"
+    ],
+    "bestFor": "Sampling an empirical-likelihood posterior with a fixed population outcome rate.",
+    "note": "Table 4 contains the four observed cell counts for the worked example. The article explains how the grouped data enter the estimating equations."
+  },
+  {
+    "id": "sickert-karam-eindhoven-waiting-point-patterns",
+    "title": "Modeling inhomogeneous spatial point configurations with applications to replicated patterns in real-life waiting crowds",
+    "authors": "Lars Sickert Karam, Rui M. Castro, Maarten Schoukens, Alessandro Corbetta",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Replicated pedestrian point patterns at Eindhoven Centraal station",
+    "datasetUrl": "https://doi.org/10.5281/zenodo.23060582",
+    "paperUrl": "https://doi.org/10.1088/1742-5468/aec699",
+    "access": "open-link",
+    "formats": [
+      "Parquet"
+    ],
+    "properties": [
+      "replication-data",
+      "spatial-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "spatial point processes",
+      "spatial statistics"
+    ],
+    "bestFor": "Fitting inhomogeneous point process models to repeated train-platform snapshots.",
+    "note": "The author deposit lists Eindhoven_Centraal_snapshots.parquet with translated coordinates, snapshot occupancy, and waiting-versus-walking indicators."
+  },
+  {
+    "id": "pouw-eindhoven-pedestrian-trajectories",
+    "title": "Data-driven physics-based modeling of pedestrian dynamics",
+    "authors": "Caspar A. S. Pouw, Geert G. M. van der Vleuten, Alessandro Corbetta, Federico Toschi",
+    "year": 2024,
+    "citations": 18,
+    "dataset": "Observed pedestrian trajectories at Eindhoven Centraal station",
+    "datasetUrl": "https://doi.org/10.5281/zenodo.13784588",
+    "paperUrl": "https://doi.org/10.1103/physreve.110.064102",
+    "access": "open-link",
+    "formats": [
+      "Parquet"
+    ],
+    "properties": [
+      "spatial-data",
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "spatio-temporal models",
+      "spatial statistics",
+      "time series analysis"
+    ],
+    "bestFor": "Checking stochastic models of pedestrian movement against observed paths and velocity distributions.",
+    "note": "The paper links parquet files in ten-day blocks containing measured positions and observation times."
+  },
+  {
+    "id": "scheurer-reiser-ua-sabi-carbon-storage",
+    "title": "Uncertainty-Aware Surrogate-based Amortized Bayesian Inference for Computationally Expensive Models",
+    "authors": "Stefania Scheurer, Philipp Reiser, Tim Brünnette, Wolfgang Nowak, Anneli Guthke, Paul‐Christian Bürkner",
+    "year": 2026,
+    "citations": 3,
+    "dataset": "Carbon dioxide storage benchmark input parameters and simulated responses",
+    "datasetUrl": "https://doi.org/10.5281/zenodo.933827",
+    "paperUrl": "https://openreview.net/forum?id=aVSoQXbfy1",
+    "access": "open-link",
+    "formats": [
+      "Data archive"
+    ],
+    "properties": [
+      "simulated-data",
+      "upstream-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "simulation-based inference",
+      "mcmc diagnostics",
+      "bayesian inference"
+    ],
+    "bestFor": "Comparing surrogate-based posterior approximations against simulation and MCMC references.",
+    "note": "The paper identifies the upstream carbon storage benchmark. Its separate DaRUS replication package, 10.18419/DARUS-5670, supplies diagnostics and instructions for using the external simulator data."
+  },
+  {
+    "id": "koppel-carbon-storage-uncertainty-benchmark",
+    "title": "Comparison of data-driven uncertainty quantification methods for a carbon dioxide storage benchmark scenario",
+    "authors": "Markus Köppel, Fabian Franzelin, Ilja Kröker, Sergey Oladyshkin, Gabriele Santin, Dominik Wittwar, Andrea Barth, Bernard Haasdonk, Wolfgang Nowak, Dirk Pflüger, Ch. Rohde",
+    "year": 2019,
+    "citations": 43,
+    "dataset": "Reference simulation ensembles for a carbon dioxide storage benchmark",
+    "datasetUrl": "https://doi.org/10.5281/zenodo.933827",
+    "paperUrl": "https://doi.org/10.1007/s10596-018-9785-x",
+    "access": "open-link",
+    "formats": [
+      "Data archive"
+    ],
+    "properties": [
+      "simulated-data",
+      "replication-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [],
+    "bestFor": "Comparing uncertainty propagation methods against a Monte Carlo reference for simulated saturation.",
+    "note": "The paper's archived benchmark contains input and output data and executables. These are simulator results, not measurements from a carbon storage site."
+  },
+  {
+    "id": "helske-kfas-finnish-exposure-counts",
+    "title": "KFAS: Exponential Family State Space Models in R",
+    "authors": "Jouni Helske",
+    "year": 2017,
+    "citations": 158,
+    "dataset": "Finnish alcohol-related death counts with population exposures",
+    "datasetUrl": "https://github.com/helske/KFAS/blob/02a9c3c94360fd6a4e1c274d9485b7d5975d5734/data/alcohol.rda",
+    "paperUrl": "https://doi.org/10.18637/jss.v078.i10",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "probabilistic time series forecasting",
+      "latent variable models",
+      "time series forecasting",
+      "time series analysis"
+    ],
+    "bestFor": "Forecasting non-Gaussian counts from a state space model with known exposures.",
+    "note": "The package alcohol object contains annual counts and population exposures in four age groups from 1969 to 2012."
+  },
+  {
+    "id": "chang-levinson-fed-weekly-forecasts",
+    "title": "Raiders of the lost high‐frequency forecasts: New data and evidence on the efficiency of the Fed's forecasting",
+    "authors": "Andrew C. Chang, Trace J. Levinson",
+    "year": 2023,
+    "citations": 3,
+    "dataset": "High-frequency Federal Reserve staff GDP and core inflation forecasts",
+    "datasetUrl": "https://www.federalreserve.gov/econres/feds/raiders-of-the-lost-high-frequency-forecasts-new-data-and-evidence-on-the-efficiency-of-the-feds-forecasting.htm",
+    "paperUrl": "https://doi.org/10.1002/jae.2938",
+    "access": "open",
+    "formats": [
+      "CSV",
+      "DTA",
+      "ZIP"
+    ],
+    "properties": [
+      "replication-data",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "time series forecasting",
+      "time series analysis"
+    ],
+    "bestFor": "Studying information use and forecast revisions with roughly weekly vintages.",
+    "note": "The Federal Reserve replication ZIP for the working-paper version has a public data folder with all-observation and time-between-forecasts subsets in CSV and Stata formats."
+  },
+  {
+    "id": "vasilopoulos-exuber-house-price-vintage",
+    "title": "exuber: Recursive Right-Tailed Unit Root Testing with R",
+    "authors": "Kostas Vasilopoulos, Efthymios G. Pavlidis, Enrique Martínez‐García",
+    "year": 2022,
+    "citations": 45,
+    "dataset": "International real house-price indexes, 2015 Q1 vintage",
+    "datasetUrl": "https://www.dallasfed.org/~/media/documents/research/international/houseprice/hp1501.xlsx",
+    "paperUrl": "https://doi.org/10.18637/jss.v103.i10",
+    "access": "open",
+    "formats": [
+      "XLSX"
+    ],
+    "properties": [
+      "existing-dataset",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "change point detection"
+    ],
+    "bestFor": "Dating episodes of explosive behavior in real house prices with recursive unit-root tests.",
+    "note": "The Dallas Fed workbook is the 1501 vintage specified in the paper. Its application excludes the aggregate series."
+  },
+  {
+    "id": "camposmartins-sucarrat-tvgarch-markets",
+    "title": "Modeling Nonstationary Financial Volatility with the R Package tvgarch",
+    "authors": "Susana Campos-Martins, Genaro Sucarrat",
+    "year": 2024,
+    "citations": 6,
+    "dataset": "FTSE 100, S&P 500, and Nasdaq Composite closing prices",
+    "datasetUrl": "https://github.com/cran/dccmidas/tree/c6ae84e5df4cab784a839bb74ac691ac0d560b61/data",
+    "paperUrl": "https://doi.org/10.18637/jss.v108.i09",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "time series analysis"
+    ],
+    "bestFor": "Fitting multiplicative GARCH models with nonstationary unconditional volatility.",
+    "note": "The tvgarch paper uses the dccmidas package series ftse100, sp500, and nasdaq, selecting observations from late 2003 to late 2013."
+  },
+  {
+    "id": "casas-fernandezcasal-tvreg-factor-returns",
+    "title": "tvReg: Time-varying Coefficients in Multi-Equation Regression in R",
+    "authors": "Isabel Casas, Rubén Fernández‐Casal",
+    "year": 2022,
+    "citations": 22,
+    "dataset": "Monthly Fama-French factors and regional stock portfolio returns",
+    "datasetUrl": "https://github.com/cran/tvReg/blob/65e9b0997ddc421ee8016b38226255785dc4f311/data/FF5F.rda",
+    "paperUrl": "https://doi.org/10.32614/rj-2022-002",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "time series analysis"
+    ],
+    "bestFor": "Estimating smooth time-varying coefficients in multi-equation portfolio regressions.",
+    "note": "The FF5F package file covers July 1990 through August 2016 and supplies the paper's financial example."
+  },
+  {
+    "id": "ardia-boudt-catania-gas-dowjones",
+    "title": "Downside Risk Evaluation with the R Package GAS",
+    "authors": "David Ardia, Kris Boudt, Leopoldo Catania",
+    "year": 2018,
+    "citations": 24,
+    "dataset": "Dow Jones constituent returns, including General Electric",
+    "datasetUrl": "https://github.com/cran/GAS/blob/910d21e1fb51b66584002aa0edb9e73506f7c83b/data/dji30ret.rda",
+    "paperUrl": "https://doi.org/10.32614/rj-2018-064",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "probabilistic time series forecasting",
+      "time series forecasting",
+      "time series analysis"
+    ],
+    "bestFor": "Comparing Value-at-Risk and expected shortfall forecasts from score-driven models.",
+    "note": "The example uses the last 2,500 General Electric returns from the GAS package's dji30ret object."
+  },
+  {
+    "id": "wang-cts-ocean-core-isotopes",
+    "title": "cts: An R Package for Continuous Time Autoregressive Models via Kalman Filter",
+    "authors": "Zhu Wang",
+    "year": 2013,
+    "citations": 26,
+    "dataset": "Ocean-core oxygen isotope series with irregular sampling intervals",
+    "datasetUrl": "https://github.com/cran/cts/blob/0157c0fe1693249feb431eff9f39b9100a970a7c/data/V22174.rda",
+    "paperUrl": "https://doi.org/10.18637/jss.v053.i05",
+    "access": "open",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "latent variable models"
+    ],
+    "bestFor": "Fitting continuous-time autoregressions with Kalman filtering when sampling times are irregular.",
+    "note": "The cts package provides V22174, the ocean-core series used in a worked example."
+  },
+  {
+    "id": "bokde-psf-nottingham-sunspots",
+    "title": "PSF: Introduction to R Package for Pattern Sequence Based Forecasting Algorithm",
+    "authors": "Neeraj Bokde, Gualberto Asencio-Cortés, Francisco Martínez-Álvarez, Kishore Kulat",
+    "year": 2017,
+    "citations": 42,
+    "dataset": "Nottingham monthly temperatures and Zurich monthly sunspots",
+    "datasetUrl": "https://search.r-project.org/R/refmans/datasets/html/sunspots.html",
+    "paperUrl": "https://doi.org/10.32614/rj-2017-021",
+    "access": "open-link",
+    "formats": [
+      "R time series"
+    ],
+    "properties": [
+      "package-data",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "time series forecasting",
+      "time series analysis"
+    ],
+    "bestFor": "Studying pattern-sequence forecasting on seasonal and cyclical example series.",
+    "note": "The linked base R sunspots object and the companion nottem object are both used in the paper's held-out forecasting examples."
+  },
+  {
+    "id": "mcleod-zhang-subset-ar-sunspots",
+    "title": "Improved Subset Autoregression: With R Package",
+    "authors": "A. Ian McLeod, Ying Zhang",
+    "year": 2008,
+    "citations": 32,
+    "dataset": "Zurich monthly sunspot counts, 1749-1983",
+    "datasetUrl": "https://search.r-project.org/R/refmans/datasets/html/sunspots.html",
+    "paperUrl": "https://doi.org/10.18637/jss.v028.i02",
+    "access": "open-link",
+    "formats": [
+      "R time series"
+    ],
+    "properties": [
+      "package-data",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "variable selection",
+      "high-dimensional statistics"
+    ],
+    "bestFor": "Selecting lags and fitting parsimonious subset autoregressions.",
+    "note": "The base R sunspots object is the series used in the paper's worked example."
+  },
+  {
+    "id": "ferreira-speranza-costa-bets-sarima",
+    "title": "SARIMA Analysis and Automated Model Reports with BETS, an R Package",
+    "authors": "Pedro C. Ferreira, Talitha F. Speranza, Jonatha A. da Costa",
+    "year": 2018,
+    "citations": 2,
+    "dataset": "Brazilian intermediate-goods industrial production index",
+    "datasetUrl": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.21864/dados?formato=csv",
+    "paperUrl": "https://doi.org/10.32614/rj-2018-070",
+    "access": "open-link",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "existing-dataset",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "time series forecasting",
+      "time series analysis"
+    ],
+    "bestFor": "Fitting and validating a seasonal ARIMA model for monthly production.",
+    "note": "The paper calls BETSget(21864). The central bank's live SGS series serves CSV data, but the historical vintage used in the paper was not independently verified."
+  },
+  {
+    "id": "liu-suesse-generalized-mantel-haenszel-pisa2012",
+    "title": "Generalized Mantel-Haenszel Estimators for Simultaneous Differential Item Functioning Tests",
+    "authors": "Ivy Liu, Thomas Suesse, Samuel Harvey, Peter Yongqi Gu, Daniel Fernández, John Randal",
+    "year": 2023,
+    "citations": 7,
+    "dataset": "PISA 2012 paper-based cognitive item responses",
+    "datasetUrl": "https://www.oecd.org/en/data/datasets/pisa-2012-database.html",
+    "paperUrl": "https://doi.org/10.1177/00131644221128341",
+    "access": "open-link",
+    "formats": [
+      "TXT",
+      "ZIP"
+    ],
+    "properties": [
+      "existing-dataset",
+      "item-response-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [],
+    "bestFor": "Testing several items jointly for differential functioning while accounting for dependence between estimated odds ratios.",
+    "note": "The paper subsets the public PISA 2012 responses to an Australian science booklet. OECD supplies the raw cognitive response files and codebooks. The paper also cites a processed Kaggle release (10.34740/KAGGLE/DSV/2329039), which was not independently verified."
+  },
+  {
+    "id": "neufeld-perry-witten-conditional-selection-review",
+    "title": "Inference conditional on selection: a review",
+    "authors": "Anna Neufeld, Ronan Perry, Daniela Witten",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Zhengmix4eq single-cell counts for positive and negative clustering controls",
+    "datasetUrl": "https://csoneson.github.io/DuoClustering2018/reference/sce_full_Zhengmix.html",
+    "paperUrl": "https://arxiv.org/abs/2604.09779",
+    "access": "open-link",
+    "formats": [
+      "RDS"
+    ],
+    "properties": [
+      "package-data",
+      "high-dimensional-data",
+      "auto-discovered",
+      "needs-review",
+      "preprint",
+      "needs-label-review"
+    ],
+    "topics": [
+      "high-dimensional statistics",
+      "clustering"
+    ],
+    "bestFor": "Comparing inference on expression differences after the same observations are used to form clusters.",
+    "note": "Both figure scripts load sce_full_Zhengmix4eq from DuoClustering2018 and then select CD14+ monocytes or a mixture of monocytes and B cells. The package documents the input obtainable through ExperimentHub."
   }
 ]

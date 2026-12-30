@@ -1359,7 +1359,8 @@ export const LABEL_CANDIDATES = [
       { paperId: "freidling-hsic-lasso-student-evaluations" },
       { paperId: "zhao-small-ertefaie-effect-modification" },
       { paperId: "zhu-gai-zhang-functional-selective-clustering" },
-      { paperId: "neufeld-gao-witten-tree-values", note: "The Box Lunch Study file supports inference for a fitted tree, not a fixed family of pre-specified tests." }
+      { paperId: "neufeld-gao-witten-tree-values", note: "The Box Lunch Study file supports inference for a fitted tree, not a fixed family of pre-specified tests." },
+      { paperId: "neufeld-perry-witten-conditional-selection-review", note: "The published figure workflows use a shared ExperimentHub count matrix to study inference after clustering, where the data determine the groups being compared." }
     ],
     admissionConditions: [
       "Distinguish inference for data-selected targets from multiplicity adjustment for a fixed family. A single data-selected contrast need not be a multiple-testing problem; false discovery control alone is not evidence for this label.",
@@ -1389,7 +1390,8 @@ export const LABEL_CANDIDATES = [
       { paperId: "draxler-kurz-item-invariance" },
       { paperId: "opitz-heene-fischer-scientific-reasoning-dif" },
       { paperId: "cichrova-hladka-martinkova-dif-effect-sizes" },
-      { paperId: "courtney-et-al-autopsych-rasch-dif", note: "Public item-response and group columns for the Rasch-based analysis example." }
+      { paperId: "courtney-et-al-autopsych-rasch-dif", note: "Public item-response and group columns for the Rasch-based analysis example." },
+      { paperId: "liu-suesse-generalized-mantel-haenszel-pisa2012", note: "Paper-linked PISA cognitive item responses support a joint Mantel-Haenszel test that does not require an item response model. This is evidence against making item response theory a required parent for all DIF." }
     ],
     admissionConditions: [
       "Separate item-level group or covariate differences from overall ability differences, ordinary scale linking, and factor invariance without an item-level question.",
@@ -1413,7 +1415,8 @@ export const LABEL_CANDIDATES = [
       { paperId: "failenschmid-gp-state-space-sbc" },
       { paperId: "fazio-scholz-aguilar-burkner-primed-priors", note: "Methods evidence only; public empirical inputs, simulated inputs and ranks unverified." },
       { paperId: "wee-stochastic-volatility-sbc", note: "Methods evidence only; public empirical inputs, simulated inputs and ranks unverified." },
-      { paperId: "renzini-opinion-dynamics-bayesflow", note: "The opinion-model notebook generates calibration inputs and computes an ECDF of posterior ranks for amortized inference. The archived example posteriors are separate from the calibration ranks." }
+      { paperId: "renzini-opinion-dynamics-bayesflow", note: "The opinion-model notebook generates calibration inputs and computes an ECDF of posterior ranks for amortized inference. The archived example posteriors are separate from the calibration ranks." },
+      { paperId: "scheurer-reiser-ua-sabi-carbon-storage", note: "The linked DaRUS archive includes the analytic log-sine simulator, configs, and a log-sine notebook that computes calibration plots from repeated simulations and posterior draws. No saved rank table was verified." }
     ],
     admissionConditions: [
       "Separate parameter-recovery calibration of posterior computation from posterior predictive checks for model fit and from forecast calibration on held-out observations.",
