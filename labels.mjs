@@ -1423,6 +1423,42 @@ export const LABEL_CANDIDATES = [
       "Confirm standalone examples across approximate inference and MCMC, so the proposed child of bayesian inference is useful beyond existing mcmc diagnostics and is not confused with likelihood-free simulation-based inference.",
       "Verify which existing records expose calibration inputs or saved ranks rather than only mentioning the diagnostic."
     ]
+  },
+  {
+    name: "sample selection models",
+    status: "candidate",
+    proposedLevel: "low",
+    proposedParents: ["missing data"],
+    definition: "Datasets used to model or bound estimates when an observed selection indicator governs which outcomes are measured.",
+    evidenceTerms: ["sample selection model", "sample selection bias", "under sample selection", "heckman selection", "heckman-type"],
+    currentEvidence: [
+      { paperId: "carlson-joshi-linear-panel-sample-selection", note: "The replication panel illustrates joint outcome and selection modeling with heterogeneous coefficients." },
+      { paperId: "brewer-carlson-addressing-sample-selection-bias", note: "The empirical archive provides public covariate inputs for the sample-selection correction, but not the county election outcomes." },
+      { paperId: "jss-ssmrob-sample-selection", note: "The paper provides reproducible Heckman-type worked examples and selectivity tests." },
+      { paperId: "jae-christelis-messina-pisa-selection-bounds", note: "Separate in-school and out-of-school data support bounding under selective outcome observation." }
+    ],
+    admissionConditions: [
+      "Separate structural outcome selection from ordinary covariate shift, treatment assignment, and generic attrition.",
+      "Audit older nonignorable missing data and survey nonresponse records to verify that a new filter retrieves distinct examples."
+    ]
+  },
+  {
+    name: "joint recurrent and terminal event models",
+    status: "candidate",
+    proposedLevel: "low",
+    proposedParents: ["survival models"],
+    definition: "Datasets used to study repeated events together with a terminal event that stops recurrence and is modeled rather than treated as independent censoring.",
+    evidenceTerms: ["joint recurrent and terminal", "informative terminal event", "recurrent events with a terminal event", "joint frailty models"],
+    currentEvidence: [
+      { paperId: "masci-spreafico-ieva-discrete-frailty", note: "Public synthetic tables reproduce the linked recurrent-event and terminal-event data structure." },
+      { paperId: "murris-et-al-recurrent-event-forests", note: "The readmission example includes death as a terminal event in a recurrent-event prediction method." },
+      { paperId: "jss-rereg-recurrent-terminal-events", note: "The worked examples cover recurrent lesions and an informative terminal event." },
+      { paperId: "jss-frailtypack-correlated-survival", note: "The paper and package examples include joint frailty models for recurrence and death." }
+    ],
+    admissionConditions: [
+      "Distinguish modeled terminal-event dependence from right censoring, first-event competing risks, and joint longitudinal-survival models.",
+      "Determine whether recurrent event analysis should contain the new label, and check how the two filters would differ on older recurrent-event records."
+    ]
   }
 ];
 

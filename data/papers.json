@@ -108082,5 +108082,846 @@
     ],
     "bestFor": "Comparing inference on expression differences after the same observations are used to form clusters.",
     "note": "Both figure scripts load sce_full_Zhengmix4eq from DuoClustering2018 and then select CD14+ monocytes or a mixture of monocytes and B cells. The package documents the input obtainable through ExperimentHub."
+  },
+  {
+    "id": "huang-song-smooth-propensity-score-test",
+    "title": "A Smooth Specification Test for the Propensity Score",
+    "authors": "Shiyao Huang, Xiaojun Song",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Soviet 156 Program and US Job Corps study workbooks",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/a-smooth-specification-test-for-the-propensity-score-replication-data",
+    "paperUrl": "https://doi.org/10.1002/jae.70077",
+    "access": "open-link",
+    "formats": [
+      "ZIP",
+      "XLSX"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "propensity score methods",
+      "treatment effect estimation",
+      "causal inference"
+    ],
+    "bestFor": "Testing propensity-score specifications in two empirical program datasets with different covariate sets.",
+    "note": "The replication ZIP contains Soviet156Program.xlsx and USJobCorpsProgram.xlsx. Both workbooks include a treatment indicator and the prepared covariates."
+  },
+  {
+    "id": "henderson-mccloud-parmeter-partially-parametric-bandwidth",
+    "title": "Joint Estimation and Bandwidth Selection in Partially Parametric Models",
+    "authors": "Daniel J. Henderson, Nadine McCloud, Christopher F. Parmeter",
+    "year": 2026,
+    "citations": 3,
+    "dataset": "Penn World Table and World Bank production-function data",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/hmp_ppm",
+    "paperUrl": "https://doi.org/10.1002/jae.70034",
+    "access": "open-link",
+    "formats": [
+      "ZIP",
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "panel-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "panel data methods",
+      "longitudinal data analysis"
+    ],
+    "bestFor": "Estimating regression parameters and selecting smoothing bandwidths jointly in a partially parametric model.",
+    "note": "The ZBW archive bundles newapp_data.csv with the analysis scripts. The file records output, capital, labor, human capital, and additional country-level variables."
+  },
+  {
+    "id": "carlson-joshi-linear-panel-sample-selection",
+    "title": "Sample selection in linear panel data models with heterogeneous coefficients",
+    "authors": "Alyssa Carlson, Riju Joshi",
+    "year": 2024,
+    "citations": 11,
+    "dataset": "JEB_Data panel for the empirical application",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/sample-selection-in-linear-panel-data-models-with-heterogeneous-coefficients",
+    "paperUrl": "https://doi.org/10.1002/jae.3022",
+    "access": "open-link",
+    "formats": [
+      "ZIP",
+      "DTA"
+    ],
+    "properties": [
+      "replication-data",
+      "panel-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "panel data methods",
+      "missing data",
+      "nonignorable missing data",
+      "longitudinal data analysis"
+    ],
+    "bestFor": "Estimating heterogeneous coefficients in panel models when the observed outcome sample is selected.",
+    "note": "The archive includes JEB_Data.dta in the empirical application ZIP. The separate simulation download is not the source of the empirical panel."
+  },
+  {
+    "id": "brewer-carlson-addressing-sample-selection-bias",
+    "title": "Addressing sample selection bias for machine learning methods",
+    "authors": "Dylan Brewer, Alyssa Carlson",
+    "year": 2024,
+    "citations": 11,
+    "dataset": "Regional U.S. income data in the sample-selection replication package",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/addressing-sample-selection-bias-for-machine-learning-methods-replication-data",
+    "paperUrl": "https://doi.org/10.1002/jae.3029",
+    "access": "open-link",
+    "formats": [
+      "ZIP",
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "missing data",
+      "nonignorable missing data"
+    ],
+    "bestFor": "Comparing methods that account for selective observation when fitting predictions.",
+    "note": "The ZIP provides BEA local-area income, BLS consumer prices, and Klarner Governors data. The county election outcomes and open-seat records used in the application are not included."
+  },
+  {
+    "id": "harvey-leybourne-zu-equal-forecast-accuracy",
+    "title": "Tests for equal forecast accuracy under heteroskedasticity",
+    "authors": "David I. Harvey, Stephen J. Leybourne, Yang Zu",
+    "year": 2024,
+    "citations": 12,
+    "dataset": "Bank of England USD/GBP spot and forward rates with forecast loss differentials",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/tests-for-equal-forecast-accuracy-under-heteroskedasticity-replication-data",
+    "paperUrl": "https://doi.org/10.1002/jae.3050",
+    "access": "open-link",
+    "formats": [
+      "ZIP",
+      "XLSX",
+      "TXT"
+    ],
+    "properties": [
+      "replication-data",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "time series forecasting",
+      "robust statistics",
+      "time series analysis"
+    ],
+    "bestFor": "Testing whether competing exchange-rate forecasts have equal expected accuracy under changing variance.",
+    "note": "The archive provides raw daily spot and forward rates and monthly loss differentials at 1-, 3-, 6-, and 12-month horizons."
+  },
+  {
+    "id": "nguyen-tran-kohn-recurrent-conditional-heteroskedasticity",
+    "title": "Recurrent conditional heteroskedasticity",
+    "authors": "Trong‐Nghia Nguyen, Minh‐Ngoc Tran, Robert Kohn",
+    "year": 2022,
+    "citations": 21,
+    "dataset": "Realized volatility and returns from the Oxford-Man Realized Library",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/recurrent-conditional-heteroskedasticity",
+    "paperUrl": "https://doi.org/10.1002/jae.2902",
+    "access": "open-link",
+    "formats": [
+      "CSV",
+      "XLSX"
+    ],
+    "properties": [
+      "replication-data",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "time series forecasting",
+      "bayesian inference",
+      "time series analysis"
+    ],
+    "bestFor": "Estimating financial-volatility dynamics and evaluating out-of-sample forecasts from fitted models.",
+    "note": "The replication page provides per-index CSVs, including GDAXI.csv and N225.csv, with source and cleaning details in the README."
+  },
+  {
+    "id": "demetrescu-hanck-kruse-robust-forecaster-evaluation",
+    "title": "Robust inference under time-varying volatility: A real-time evaluation of professional forecasters",
+    "authors": "Matei Demetrescu, Christoph Hanck, Robinson Kruse",
+    "year": 2022,
+    "citations": 11,
+    "dataset": "Real-time forecast evaluation series including Survey of Professional Forecasters data",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/robust-inference-under-timevarying-volatility-a-realtime-evaluation-of-professional-forecasters",
+    "paperUrl": "https://doi.org/10.1002/jae.2906",
+    "access": "open-link",
+    "formats": [
+      "ZIP",
+      "TXT"
+    ],
+    "properties": [
+      "replication-data",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "time series forecasting",
+      "robust statistics",
+      "resampling methods",
+      "time series analysis"
+    ],
+    "bestFor": "Comparing forecast tests based on fixed-bandwidth asymptotics and wild bootstrap inference under time-varying volatility.",
+    "note": "The ZBW archive provides 12 text data files for the forecast evaluation, including real GDP growth, inflation, term-spread, and unemployment series."
+  },
+  {
+    "id": "balboa-rodrigues-rubia-taylor-fractional-integration",
+    "title": "Multivariate fractional integration tests allowing for conditional heteroskedasticity with an application to return volatility and trading volume",
+    "authors": "Marina Balboa, Paulo M. M. Rodrigues, Antonio Rubia, A. M. Robert Taylor",
+    "year": 2021,
+    "citations": 1,
+    "dataset": "Apple return-volatility and trading-volume time series",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/multivariate-fractional-integration-tests-allowing-for-conditional-heteroskedasticity-with-an-appli",
+    "paperUrl": "https://doi.org/10.1002/jae.2829",
+    "access": "open-link",
+    "formats": [
+      "CSV",
+      "XLSX"
+    ],
+    "properties": [
+      "replication-data",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "robust statistics"
+    ],
+    "bestFor": "Testing joint fractional integration in a multivariate time series with conditional heteroskedasticity.",
+    "note": "The replication archive contains a dated Apple series with ticker, log range-based volatility, and trading volume."
+  },
+  {
+    "id": "harvey-leybourne-sollis-taylor-equity-premium-regimes",
+    "title": "Real-time detection of regimes of predictability in the US equity premium",
+    "authors": "David I. Harvey, Stephen J. Leybourne, Robert Sollis, A. M. Robert Taylor",
+    "year": 2021,
+    "citations": 18,
+    "dataset": "U.S. equity premium and macroeconomic, financial, and technical predictors",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/realtime-detection-of-regimes-of-predictability-in-the-us-equity-premium",
+    "paperUrl": "https://doi.org/10.1002/jae.2794",
+    "access": "open-link",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "change point detection",
+      "time series analysis"
+    ],
+    "bestFor": "Detecting and monitoring episodes of equity-premium predictability with predictors observed over time.",
+    "note": "The archive separates macro-financial and technical analysis predictor panels in mfvdata.csv and taidata.csv."
+  },
+  {
+    "id": "jochmans-error-component-correlation-test",
+    "title": "Testing for correlation in error-component models",
+    "authors": "Koen Jochmans",
+    "year": 2020,
+    "citations": 11,
+    "dataset": "Abrevaya's matched birth panel for within-mother dependence tests",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/testing-for-correlation-in-errorcomponent-models",
+    "paperUrl": "https://doi.org/10.1002/jae.2796",
+    "access": "open-link",
+    "formats": [
+      "TXT"
+    ],
+    "properties": [
+      "replication-data",
+      "panel-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "panel data methods",
+      "longitudinal data analysis",
+      "robust statistics"
+    ],
+    "bestFor": "Testing for residual within-unit dependence in a short panel with individual effects.",
+    "note": "ZBW supplies Abrevaya's birpanel.txt and identifies the analysis subset of 12,360 mothers with three births."
+  },
+  {
+    "id": "conrad-kleen-volatility-garch-midas",
+    "title": "Two are better than one: Volatility forecasting using multiplicative component GARCH-MIDAS models",
+    "authors": "Christian A. Conrad, Onno Kleen",
+    "year": 2020,
+    "citations": 196,
+    "dataset": "Mixed-frequency market volatility and macroeconomic release data",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/two-are-better-than-one-volatility-forecasting-using-multiplicative-component-garchmidas-models",
+    "paperUrl": "https://doi.org/10.1002/jae.2742",
+    "access": "open-link",
+    "formats": [
+      "ZIP",
+      "CSV",
+      "RDS"
+    ],
+    "properties": [
+      "replication-data",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "time series forecasting",
+      "time series analysis"
+    ],
+    "bestFor": "Forecasting volatility with separate short- and long-run components and mixed-frequency predictors.",
+    "note": "The verified ZIP contains CSV and RDS inputs, including macroeconomic releases and industrial production series."
+  },
+  {
+    "id": "huang-peng-yao-housing-tail-dependence",
+    "title": "Comovements and asymmetric tail dependence in state housing prices in the USA: A nonparametric approach",
+    "authors": "Haitao Huang, Liang Peng, Vincent Wenxiong Yao",
+    "year": 2019,
+    "citations": 4,
+    "dataset": "Quarterly house-price index changes in California, Florida, Nevada, and Arizona",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/comovements-and-asymmetric-tail-dependence-in-state-housing-prices-in-the-usa-a-nonparametric-appro",
+    "paperUrl": "https://doi.org/10.1002/jae.2703",
+    "access": "open-link",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "extreme value analysis",
+      "time series analysis",
+      "resampling methods"
+    ],
+    "bestFor": "Estimating asymmetric housing-price tail dependence with bootstrap inference for time series.",
+    "note": "The archive provides the Zimmer-derived housing_data.csv with 136 quarterly observations and the Federal Housing Finance Agency file HPI_AT_state.csv."
+  },
+  {
+    "id": "hsiao-zhou-panel-treatment-effects",
+    "title": "Panel treatment effects measurement: Factor or linear projection modelling?",
+    "authors": "Chêng Hsiao, Qiankun Zhou",
+    "year": 2024,
+    "citations": 3,
+    "dataset": "German reunification and comparison-country panel",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/panel-treatment-effects-measurement-factor-or-linear-projection-modelling-replication-data",
+    "paperUrl": "https://doi.org/10.1002/jae.3081",
+    "access": "open-link",
+    "formats": [
+      "ZIP",
+      "DTA",
+      "XLSX"
+    ],
+    "properties": [
+      "replication-data",
+      "panel-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "panel data methods",
+      "treatment effect estimation",
+      "longitudinal data analysis",
+      "causal inference"
+    ],
+    "bestFor": "Comparing factor and linear-projection estimators of panel treatment effects.",
+    "note": "ZBW provides repgermany.dta and repgermany.xlsx for the paper's German reunification application."
+  },
+  {
+    "id": "todorov-zhang-short-dated-options-volatility",
+    "title": "Information gains from using short-dated options for measuring and forecasting volatility",
+    "authors": "Viktor Todorov, Yang Zhang",
+    "year": 2022,
+    "citations": 20,
+    "dataset": "Six S&P 500 volatility estimators for 2008–2018",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/information-gains-from-using-shortdated-options-for-measuring-and-forecasting-volatility",
+    "paperUrl": "https://doi.org/10.1002/jae.2864",
+    "access": "open-link",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "time series forecasting",
+      "time series analysis"
+    ],
+    "bestFor": "Comparing option-based and return-based volatility measures as forecast inputs.",
+    "note": "The public CSV supplies the processed input series for Tables 2–4. The underlying proprietary option and trade records are not included."
+  },
+  {
+    "id": "zhou-refining-workhorse-oil-market",
+    "title": "Refining the Workhorse Oil Market Model",
+    "authors": "Xiaoqing Zhou",
+    "year": 2020,
+    "citations": 101,
+    "dataset": "Global monthly oil production, activity, price, and inventory series",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/refining-the-workhorse-oil-market-model",
+    "paperUrl": "https://doi.org/10.1002/jae.2743",
+    "access": "open-link",
+    "formats": [
+      "TXT"
+    ],
+    "properties": [
+      "replication-data",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "time series analysis"
+    ],
+    "bestFor": "Comparing alternative inputs and sample windows in structural vector autoregressions for oil-market dynamics.",
+    "note": "The first two monthly datasets use the corrected Kilian activity index; the third substitutes detrended industrial production from the OECD plus six other economies."
+  },
+  {
+    "id": "huber-oess-joint-unconfoundedness-common-trends",
+    "title": "A Joint Test of Unconfoundedness and Common Trends",
+    "authors": "Martin Huber, Eva-Maria Oeß",
+    "year": 2026,
+    "citations": 3,
+    "dataset": "Job Corps, NHEFS, and Chinese collectivization replication inputs",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/a-joint-test-of-unconfoundedness-and-common-trends-replication-data",
+    "paperUrl": "https://doi.org/10.1002/jae.70068",
+    "access": "open-link",
+    "formats": [
+      "ZIP",
+      "DTA",
+      "RData"
+    ],
+    "properties": [
+      "replication-data",
+      "panel-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "difference-in-differences",
+      "treatment effect estimation",
+      "panel data methods",
+      "quasi-experimental designs",
+      "causal inference",
+      "longitudinal data analysis"
+    ],
+    "bestFor": "Testing unconfoundedness and parallel trends jointly using pre- and post-treatment outcomes.",
+    "note": "The replication instructions point to causalweight::JC and causaldata::nhefs. The ZIP also contains killing_aej_5257.dta for the collectivization analysis."
+  },
+  {
+    "id": "raymaekers-rousseeuw-challenges-cellwise-outliers",
+    "title": "Challenges of cellwise outliers",
+    "authors": "Jakob Raymaekers, Peter J. Rousseeuw",
+    "year": 2026,
+    "citations": 56,
+    "dataset": "Clothing trade and car-brand perception contingency tables",
+    "datasetUrl": "https://github.com/cran/cellWise/tree/f6e62abd20123dcfead7ce59b22bb2a623541fcd/data",
+    "paperUrl": "https://doi.org/10.1016/j.ecosta.2024.02.002",
+    "access": "open-link",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "robust statistics"
+    ],
+    "bestFor": "Comparing classical and cellwise-robust correspondence analysis for tables with anomalous entries.",
+    "note": "The paper's correspondence-analysis examples use data_clothes and data_brands. Both R objects and the reproduction vignette are in cellWise."
+  },
+  {
+    "id": "tian-feng-rase-variable-screening",
+    "title": "RaSE: A Variable Screening Framework via Random Subspace Ensembles",
+    "authors": "Ye Tian, Yang Feng",
+    "year": 2023,
+    "citations": 19,
+    "dataset": "Alon colon-tissue gene expression matrix",
+    "datasetUrl": "https://github.com/cran/RaSEn/blob/eba0e58f31cd5a451880db9f714d9c9d797dc9d6/data/colon.rda",
+    "paperUrl": "https://doi.org/10.1080/01621459.2021.1938084",
+    "access": "open-link",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "variable selection",
+      "high-dimensional statistics"
+    ],
+    "bestFor": "Comparing high-dimensional variable screening before classifying colon tissue from gene expression.",
+    "note": "The paper's colon analysis uses 2,000 expression measurements per sample for 62 specimens. RaSEn packages the predictor matrix and class indicators."
+  },
+  {
+    "id": "fidino-autoocc-opossum-detections",
+    "title": "Estimating species occupancy across multiple sampling seasons with autologistic occupancy models via the autoOcc R package",
+    "authors": "Mason Fidino",
+    "year": 2025,
+    "citations": 3,
+    "dataset": "Chicago-area opossum camera-trap histories and occupancy covariates",
+    "datasetUrl": "https://github.com/mfidino/autoOcc/tree/c217d1759c3cc23152fc270ef88c190e9d959629/data",
+    "paperUrl": "https://doi.org/10.1111/1365-2656.70184",
+    "access": "open-link",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "occupancy models",
+      "longitudinal data analysis",
+      "latent variable models"
+    ],
+    "bestFor": "Estimating occupancy and persistence over repeated sampling seasons while modeling imperfect detection.",
+    "note": "The autoOcc package provides opossum_det_hist and opossum_covariates for the urban camera-trap worked example."
+  },
+  {
+    "id": "hepler-erhardt-multiocc-swiss-birds",
+    "title": "multiocc: An R Package for Spatio-Temporal Occupancy Models for Multiple Species",
+    "authors": "Staci A. Hepler, Robert J. Erhardt",
+    "year": 2023,
+    "citations": 3,
+    "dataset": "Swiss Breeding Bird Survey detection histories for six species",
+    "datasetUrl": "https://github.com/cran/multiocc/tree/63d63adee610e903e25085c1ea898384448668a1/data",
+    "paperUrl": "https://doi.org/10.32614/rj-2023-082",
+    "access": "open-link",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "occupancy models",
+      "spatio-temporal models",
+      "bayesian inference",
+      "latent variable models",
+      "spatial statistics",
+      "time series analysis"
+    ],
+    "bestFor": "Estimating joint occupancy of multiple species across locations and seasons with imperfect detection.",
+    "note": "The paper uses the SwissTits data for 267 sites from 2004 to 2013. multiocc supplies prepared detection, initial occupancy, and coordinate objects."
+  },
+  {
+    "id": "fukaya-hasebe-occumb",
+    "title": "occumb: An R package for site occupancy modeling of eDNA metabarcoding data",
+    "authors": "Keiichi Fukaya, Yuta Hasebe",
+    "year": 2025,
+    "citations": 0,
+    "dataset": "Sagami and Sakawa River aquatic-insect detection counts",
+    "datasetUrl": "https://github.com/fukayak/eDNA_aquatic_insects/blob/main/data_raw.RData",
+    "paperUrl": "https://doi.org/10.1002/1438-390X.12219",
+    "access": "open-link",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "repository-data",
+      "count-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "occupancy models",
+      "bayesian hierarchical models",
+      "latent variable models",
+      "bayesian inference",
+      "multilevel modeling"
+    ],
+    "bestFor": "Separating occurrence from imperfect detection with replicated river samples.",
+    "note": "The author repository links this exact paper and identifies data_raw.RData as the worked example's dataset object. The file is accessible directly."
+  },
+  {
+    "id": "murris-et-al-recurrent-event-forests",
+    "title": "Random survival forests for the analysis of recurrent events for right-censored data, with or without a terminal event",
+    "authors": "Juliette Murris, Olivier Bouaziz, Michal Jakubczak, Sandrine Katsahian, Audrey Lavenu",
+    "year": 2025,
+    "citations": 0,
+    "dataset": "Colorectal surgery readmissions and deaths for 403 patients",
+    "datasetUrl": "https://search.r-project.org/CRAN/refmans/frailtypack/html/readmission.html",
+    "paperUrl": "https://doi.org/10.1186/s12874-025-02678-z",
+    "access": "open-link",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "survival-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "recurrent event analysis",
+      "survival models",
+      "survival analysis",
+      "risk prediction"
+    ],
+    "bestFor": "Predicting future readmission counts with survival forests that account for censoring and death.",
+    "note": "The paper analyzes the readmission object in frailtypack. This is distinct from the package's colorectal lesion-recurrence dataset."
+  },
+  {
+    "id": "pena-strawderman-hollander-recurrent-event-estimation",
+    "title": "Nonparametric Estimation With Recurrent Event Data",
+    "authors": "Edsel A. Peña, Robert L. Strawderman, Myles Hollander",
+    "year": 2001,
+    "citations": 0,
+    "dataset": "Migratory motor complex gap times for 19 participants",
+    "datasetUrl": "https://cran.rstudio.com/web/packages/survrec/vignettes/survrec.html#the-data",
+    "paperUrl": "https://doi.org/10.1198/016214501753381922",
+    "access": "open-link",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "survival-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "recurrent event analysis",
+      "survival models",
+      "survival analysis"
+    ],
+    "bestFor": "Estimating interevent-time survival distributions from recurrent observations.",
+    "note": "The paper's Section 6 analyzes the gap times packaged as survrec::MMC. The package vignette documents the data structure and source."
+  },
+  {
+    "id": "masci-spreafico-ieva-discrete-frailty",
+    "title": "Joint Modeling of Recurrent and Terminal Events With Discretely-Distributed Non-Parametric Frailty: Application on Re-Hospitalizations and Death in Heart Failure Patients",
+    "authors": "Chiara Masci, Marta Spreafico, Francesca Ieva",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Synthetic heart-failure rehospitalization and death example",
+    "datasetUrl": "https://github.com/mspreafico/JMDF#description-of-repository-content",
+    "paperUrl": "https://doi.org/10.1002/bimj.70206",
+    "access": "open-link",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "repository-data",
+      "synthetic-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "recurrent event analysis",
+      "survival models",
+      "survival analysis",
+      "mixture models"
+    ],
+    "bestFor": "Fitting shared-frailty models with latent frailty groups to linked recurrent-event and terminal-event tables.",
+    "note": "The paper links the repository, which supplies data/fake_dataRD.Rdata with the synthetic dataR and dataD tables. The original administrative records are confidential."
+  },
+  {
+    "id": "park-bakoyannis-yiannoutsos-intccr",
+    "title": "Semiparametric competing risks regression under interval censoring using the R package intccr",
+    "authors": "Jun Park, Giorgos Bakoyannis, Constantin T. Yiannoutsos",
+    "year": 2019,
+    "citations": 0,
+    "dataset": "Interval-censored competing-risk package examples",
+    "datasetUrl": "https://cran.r-project.org/web/packages/intccr/refman/intccr.html",
+    "paperUrl": "https://doi.org/10.1016/j.cmpb.2019.03.002",
+    "access": "open-link",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "simulated-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "competing risks",
+      "multi-state models",
+      "survival models",
+      "survival analysis"
+    ],
+    "bestFor": "Preparing visit-level records and estimating competing-risk regressions when onset is interval censored.",
+    "note": "The paper uses the simulated longdata and simdata objects distributed with intccr, in visit-level and model-ready formats."
+  },
+  {
+    "id": "bonneville-et-al-fine-gray-imputation",
+    "title": "Multiple Imputation of Missing Covariates When Using the Fine–Gray Model",
+    "authors": "Edouard F. Bonneville, Jan Beyersmann, Ruth H. Keogh, Jonathan W. Bartlett, Tim P. Morris, Nicola Polverelli, Liesbeth C. de Wreede, Hein Putter",
+    "year": 2025,
+    "citations": 0,
+    "dataset": "Simulated Fine–Gray example with missing covariates",
+    "datasetUrl": "https://search.r-project.org/CRAN/refmans/smcfcs/html/smcfcs.finegray.html",
+    "paperUrl": "https://doi.org/10.1002/sim.70166",
+    "access": "open-link",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "simulated-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "multiple imputation",
+      "competing risks",
+      "missing data",
+      "multi-state models",
+      "survival models",
+      "survival analysis"
+    ],
+    "bestFor": "Running the paper's substantive-model-compatible multiple imputation method for competing risks.",
+    "note": "The paper links smcfcs, whose worked example uses the bundled 1,000-row ex_finegray object. This is not the paper's clinical transplant dataset."
+  },
+  {
+    "id": "li-et-al-fastjm-joint-competing-risk",
+    "title": "Efficient Algorithms and Implementation of a Semiparametric Joint Model for Longitudinal and Competing Risk Data: With Applications to Massive Biobank Data",
+    "authors": "Shanpeng Li, Ning Li, Hong Wang, Jin Zhou, Hua Zhou, Gang Li",
+    "year": 2022,
+    "citations": 0,
+    "dataset": "Simulated FastJM longitudinal markers and competing endpoints",
+    "datasetUrl": "https://github.com/shanpengli/FastJM",
+    "paperUrl": "https://doi.org/10.1155/2022/1362913",
+    "access": "open-link",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "simulated-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "joint models",
+      "competing risks",
+      "longitudinal data analysis",
+      "survival models",
+      "multi-state models",
+      "survival analysis"
+    ],
+    "bestFor": "Fitting the paper's joint model to repeated biomarker measurements and two competing event types.",
+    "note": "The paper links FastJM. The authors' worked example uses ydata and cdata for 1,000 simulated subjects, rather than the underlying clinical cohorts."
+  },
+  {
+    "id": "alvares-et-al-bayesian-survival-inla",
+    "title": "Bayesian survival analysis with INLA",
+    "authors": "Danilo Alvares, Janet van Niekerk, Elias Teixeira Krainski, Håvard Rue, Denis Rustand",
+    "year": 2024,
+    "citations": 0,
+    "dataset": "ONKO-KISS post-transplant competing risks subset",
+    "datasetUrl": "https://cran.r-project.org/src/contrib/Archive/compeir/compeir_1.0.tar.gz",
+    "paperUrl": "https://doi.org/10.1002/sim.10160",
+    "access": "open-link",
+    "formats": [
+      "RData",
+      "tar.gz archive"
+    ],
+    "properties": [
+      "package-data",
+      "survival-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "competing risks",
+      "bayesian inference",
+      "multi-state models",
+      "survival models",
+      "survival analysis"
+    ],
+    "bestFor": "Fitting Bayesian competing-risk models for events after transplantation.",
+    "note": "The archived compeir source includes data/okiss.rda, the 1,000-patient subset analyzed in Section 6.1."
+  },
+  {
+    "id": "meira-machado-roca-pardinas-p3state-msm",
+    "title": "p3state.msm: Analyzing Survival Data from an Illness-Death Model",
+    "authors": "Luís Filipe Meira Machado, Javier Roca-Pardiñas",
+    "year": 2011,
+    "citations": 0,
+    "dataset": "Stanford Heart Transplant Study illness-death table",
+    "datasetUrl": "https://cran.r-project.org/web/packages/p3state.msm/p3state.msm.pdf#page=4",
+    "paperUrl": "https://doi.org/10.18637/jss.v038.i03",
+    "access": "open-link",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "survival-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "multi-state models",
+      "survival models",
+      "survival analysis"
+    ],
+    "bestFor": "Estimating transition probabilities in a three-state illness-death model.",
+    "note": "The package provides heart2, the article's 103-patient example with times to transplant and death in model input format."
+  },
+  {
+    "id": "cai-et-al-smcure-mixture-cure",
+    "title": "smcure: An R-package for estimating semiparametric mixture cure models",
+    "authors": "Chao Cai, Yubo Zou, Yingwei Peng, Jiajia Zhang",
+    "year": 2012,
+    "citations": 0,
+    "dataset": "ECOG E1684 melanoma trial follow-up",
+    "datasetUrl": "https://github.com/cran/smcure/blob/master/data/e1684.rda",
+    "paperUrl": "https://doi.org/10.1016/j.cmpb.2012.08.013",
+    "access": "open-link",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "clinical-trial-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "survival models",
+      "mixture models",
+      "survival analysis"
+    ],
+    "bestFor": "Comparing proportional-hazards and accelerated-failure-time mixture cure models in trial follow-up.",
+    "note": "smcure ships e1684.rda. The paper's worked proportional-hazards example uses the 284 complete records."
   }
 ]
