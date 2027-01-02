@@ -108923,5 +108923,935 @@
     ],
     "bestFor": "Comparing proportional-hazards and accelerated-failure-time mixture cure models in trial follow-up.",
     "note": "smcure ships e1684.rda. The paper's worked proportional-hazards example uses the 284 complete records."
+  },
+  {
+    "id": "kilian-plante-richter-macroeconomic-shocks",
+    "title": "Estimating Macroeconomic News and Surprise Shocks",
+    "authors": "Lutz Kilian, Michael D. Plante, Alexander W. Richter",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "U.S. macroeconomic time series and productivity vintages for structural VAR estimation",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/estimating-macroeconomic-news-and-surprise-shocks",
+    "paperUrl": "https://doi.org/10.1002/jae.70059",
+    "access": "open-link",
+    "formats": [
+      "ZIP",
+      "XLSX",
+      "MAT"
+    ],
+    "properties": [
+      "replication-data",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "measurement error models"
+    ],
+    "bestFor": "Distinguishing anticipated and surprise technology shocks in dynamic models with measurement error.",
+    "note": "The replication ZIP contains KPR-VAR-Data.xlsx and data.mat, with code and documentation for the observed series and vintage comparisons."
+  },
+  {
+    "id": "kaufmann-deflation-historical-classification",
+    "title": "Is deflation costly after all? The perils of erroneous historical classifications",
+    "authors": "Daniel Kaufmann",
+    "year": 2020,
+    "citations": 0,
+    "dataset": "Historical price measures and activity series from multiple countries",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/is-deflation-costly-after-all-the-perils-of-erroneous-historical-classifications",
+    "paperUrl": "https://doi.org/10.1002/jae.2762",
+    "access": "open-link",
+    "formats": [
+      "ZIP",
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "measurement error models"
+    ],
+    "bestFor": "Comparing inflation and deflation classifications when historical price indicators are mismeasured.",
+    "note": "The archive contains country-specific raw CSVs, composite CPI series, and a README describing the alternative measures."
+  },
+  {
+    "id": "rossi-santucci-de-magistris-indirect-inference",
+    "title": "Indirect inference with time series observed with error",
+    "authors": "Eduardo Rossi, Paolo Santucci de Magistris",
+    "year": 2018,
+    "citations": 8,
+    "dataset": "JPMorgan realized variance at 5-second and 5-minute sampling frequencies",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/indirect-inference-with-time-series-observed-with-error",
+    "paperUrl": "https://doi.org/10.1002/jae.2639",
+    "access": "open-link",
+    "formats": [
+      "ZIP",
+      "MAT",
+      "TXT"
+    ],
+    "properties": [
+      "replication-data",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "time series analysis",
+      "measurement error models"
+    ],
+    "bestFor": "Studying indirect inference for stochastic-volatility models using noisy proxies sampled at different frequencies.",
+    "note": "Data.mat and Data.txt contain the same 1,008 daily observations at each of two sampling frequencies."
+  },
+  {
+    "id": "lee-ridder-strauss-poverty-transitions",
+    "title": "Estimation of Poverty Transition Matrices with Noisy Data",
+    "authors": "Nayoung Lee, Geert Ridder, John Strauss",
+    "year": 2017,
+    "citations": 44,
+    "dataset": "Korean Labor and Income Panel Study household-consumption analysis tables",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/estimation-of-poverty-transition-matrices-with-noisy-data",
+    "paperUrl": "https://doi.org/10.1002/jae.2506",
+    "access": "open-link",
+    "formats": [
+      "ZIP",
+      "TXT"
+    ],
+    "properties": [
+      "replication-data",
+      "panel-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "panel data methods",
+      "measurement error models",
+      "longitudinal data analysis"
+    ],
+    "bestFor": "Estimating entry into and exit from poverty when survey consumption is observed with error.",
+    "note": "The ZIP contains a household consumption and covariate table, Data_1999_2007.txt, and two household-ID lists for analysis subsets."
+  },
+  {
+    "id": "grassi-nonejad-santucci-standardized-kalman",
+    "title": "Forecasting With the Standardized Self-Perturbed Kalman Filter",
+    "authors": "Stefano Grassi, Nima Nonejad, Paolo Santucci de Magistris",
+    "year": 2017,
+    "citations": 24,
+    "dataset": "U.S. equity-premium forecasting inputs with financial and macroeconomic predictors",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/forecasting-with-the-standardized-selfperturbed-kalman-filter",
+    "paperUrl": "https://doi.org/10.1002/jae.2522",
+    "access": "open-link",
+    "formats": [
+      "ZIP",
+      "MAT",
+      "TXT"
+    ],
+    "properties": [
+      "replication-data",
+      "time-series-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "time series forecasting",
+      "time series analysis"
+    ],
+    "bestFor": "Estimating time-varying predictive coefficients with a self-perturbed Kalman filter.",
+    "note": "The empirical folder contains Database.mat and its text counterpart, Database-forecasting.txt, separately from fitted output files."
+  },
+  {
+    "id": "semykina-wooldridge-binary-panel-selection",
+    "title": "Binary response panel data models with sample selection and self-selection",
+    "authors": "Anastasia Semykina, Jeffrey M. Wooldridge",
+    "year": 2018,
+    "citations": 69,
+    "dataset": "NLSY79 five-year panel of employment and pension outcomes",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/binary-response-panel-data-models-with-sample-selection-and-selfselection",
+    "paperUrl": "https://doi.org/10.1002/jae.2592",
+    "access": "open-link",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "panel-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "panel data methods",
+      "nonignorable missing data",
+      "longitudinal data analysis",
+      "missing data"
+    ],
+    "bestFor": "Estimating binary panel outcomes when employment determines whether pension status is observed.",
+    "note": "The replication CSV contains 8,340 observations on 1,668 survey participants. The README distinguishes unobserved pension status from complete-case exclusions."
+  },
+  {
+    "id": "semykina-self-employment-selection",
+    "title": "Self-employment among women: Do children matter more than we previously thought?",
+    "authors": "Anastasia Semykina",
+    "year": 2018,
+    "citations": 52,
+    "dataset": "Public NLSY79 and March CPS extracts for self-employment analysis",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/selfemployment-among-women-do-children-matter-more-than-we-previously-thought",
+    "paperUrl": "https://doi.org/10.1002/jae.2596",
+    "access": "open-link",
+    "formats": [
+      "CSV",
+      "DTA"
+    ],
+    "properties": [
+      "replication-data",
+      "panel-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "panel data methods",
+      "nonignorable missing data",
+      "longitudinal data analysis",
+      "missing data"
+    ],
+    "bestFor": "Evaluating employment-based selection when self-employment status is unobserved for people not working.",
+    "note": "ZBW publishes separate NLSY79 tables for women and men and a March CPS extract for women. The README documents the eligibility conditions."
+  },
+  {
+    "id": "blevins-sequential-monte-carlo-bus-engine",
+    "title": "Sequential Monte Carlo Methods for Estimating Dynamic Microeconomic Models",
+    "authors": "Jason R. Blevins",
+    "year": 2016,
+    "citations": 0,
+    "dataset": "Rust bus odometer and engine-replacement histories",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/sequential-monte-carlo-methods-for-estimating-dynamic-microeconomic-models",
+    "paperUrl": "https://doi.org/10.1002/jae.2470",
+    "access": "open-link",
+    "formats": [
+      "ASCII"
+    ],
+    "properties": [
+      "replication-data",
+      "longitudinal-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "panel data methods",
+      "latent variable models",
+      "longitudinal data analysis"
+    ],
+    "bestFor": "Evaluating particle-based likelihood estimators for a dynamic replacement model with persistent unobserved states.",
+    "note": "The replication archive provides Rust's vectorized ASCII fleet files and links the documentation for interpreting the data."
+  },
+  {
+    "id": "semykina-wooldridge-dynamic-panel-selection",
+    "title": "Estimation of dynamic panel data models with sample selection",
+    "authors": "Anastasia Semykina, Jeffrey M. Wooldridge",
+    "year": 2013,
+    "citations": 0,
+    "dataset": "Panel Study of Income Dynamics earnings panel, 1981–1992",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/estimation-of-dynamic-panel-data-models-with-sample-selection",
+    "paperUrl": "https://doi.org/10.1002/jae.1266",
+    "access": "open-link",
+    "formats": [
+      "TXT"
+    ],
+    "properties": [
+      "replication-data",
+      "panel-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "panel data methods",
+      "nonignorable missing data",
+      "longitudinal data analysis",
+      "missing data"
+    ],
+    "bestFor": "Estimating dynamic earnings equations with lagged outcomes and nonrandom sample selection.",
+    "note": "The public sw-data.txt has 6,948 person-year observations for 579 participants, including earnings history and work-related covariates."
+  },
+  {
+    "id": "huber-melly-conditional-independence-selection",
+    "title": "A Test of the Conditional Independence Assumption in Sample Selection Models",
+    "authors": "Martin Huber, Blaise Melly",
+    "year": 2015,
+    "citations": 0,
+    "dataset": "2011 Current Population Survey wage application and simulation inputs",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/a-test-of-the-conditional-independence-assumption-in-sample-selection-models",
+    "paperUrl": "https://doi.org/10.1002/jae.2431",
+    "access": "open-link",
+    "formats": [
+      "DTA",
+      "TXT"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "quantile regression",
+      "nonignorable missing data",
+      "missing data"
+    ],
+    "bestFor": "Testing a selection-model independence assumption by comparing conditional wage quantile coefficients.",
+    "note": "ZBW supplies the paper's empirical and simulation datasets as separate Stata and text pairs."
+  },
+  {
+    "id": "flores-lagunes-schnier-spatial-sample-selection",
+    "title": "Estimation of sample selection models with spatial dependence",
+    "authors": "Alfonso Flores-Lagunes, Kurt E. Schnier",
+    "year": 2012,
+    "citations": 65,
+    "dataset": "Empirical catch-per-unit-effort table and corresponding spatial weights",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/estimation-of-sample-selection-models-with-spatial-dependence",
+    "paperUrl": "https://doi.org/10.1002/jae.1189",
+    "access": "open-link",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "spatial-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "spatial statistics",
+      "nonignorable missing data",
+      "missing data"
+    ],
+    "bestFor": "Correcting sample selection in econometric models with spatially autoregressive errors.",
+    "note": "The public datafile-fls.csv includes outcomes and selection variables. W7.csv gives the spatial weights in matching observation order."
+  },
+  {
+    "id": "francesconi-nicoletti-intergenerational-selection",
+    "title": "Intergenerational mobility and sample selection in short panels",
+    "authors": "Marco Francesconi, Cheti Nicoletti",
+    "year": 2006,
+    "citations": 99,
+    "dataset": "British Household Panel Survey occupational mobility replication extracts",
+    "datasetUrl": "https://journaldata.zbw.eu/dataset/intergenerational-mobility-and-sample-selection-in-short-panels",
+    "paperUrl": "https://doi.org/10.1002/jae.910",
+    "access": "open-link",
+    "formats": [
+      "DAT"
+    ],
+    "properties": [
+      "replication-data",
+      "panel-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "panel data methods",
+      "missing data",
+      "measurement error models",
+      "longitudinal data analysis"
+    ],
+    "bestFor": "Comparing parental occupational mobility estimates under different co-residence and record-matching rules.",
+    "note": "The archive contains full.dat and supple.dat. The supplementary sample helps assess error in proxies for fathers' long-run occupational prestige."
+  },
+  {
+    "id": "rusch-mair-de-leeuw-hornik-smacofx",
+    "title": "Flexible Multidimensional Scaling with the R Package smacofx",
+    "authors": "Thomas Rusch, Patrick Mair, Jan de Leeuw, Kurt Hornik",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Koller questionnaire responses and 32 vectorized grayscale images",
+    "datasetUrl": "https://github.com/cran/smacofx/tree/0577f83df734b7000cd496a215af16170d1e011a/data",
+    "paperUrl": "https://doi.org/10.18637/jss.v117.i07",
+    "access": "open-link",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "high-dimensional-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "dimension reduction",
+      "high-dimensional statistics"
+    ],
+    "bestFor": "Comparing stress transformations and local distance preservation for multidimensional scaling.",
+    "note": "The journal replication script loads koller and corpsepaint. Both objects are included in smacofx."
+  },
+  {
+    "id": "sharabiani-bottle-mahani-ogboost",
+    "title": "OGBoost: A Python Package for Ordinal Regression Gradient Boosting",
+    "authors": "Mansour T. A. Sharabiani, Alex Bottle, Alireza S. Mahani",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "UCI red and white wine physicochemical measurements and ordinal quality scores",
+    "datasetUrl": "https://archive.ics.uci.edu/dataset/186/wine+quality",
+    "paperUrl": "https://doi.org/10.18637/jss.v117.i05",
+    "access": "open-link",
+    "formats": [
+      "ZIP",
+      "CSV"
+    ],
+    "properties": [
+      "existing-dataset",
+      "benchmark-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [],
+    "bestFor": "Evaluating ordinal regression methods on ordered ratings with uneven class frequencies.",
+    "note": "Appendix B.1 names both UCI Wine Quality tables among the 17 data sources. UCI distributes the measurements and original ratings as CSV."
+  },
+  {
+    "id": "wu-qin-zhang-pc-leanqr",
+    "title": "PC-LeanQR: Partially Collapsed Lean Gibbs Sampling for High-Dimensional Quantile Regression",
+    "authors": "Jiahao Wu, Shanshan Qin, Archer Gong Zhang",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "GSE5680 rat eye microarray matrix for TRIM32 quantile regression",
+    "datasetUrl": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE5nnn/GSE5680/matrix/",
+    "paperUrl": "https://arxiv.org/abs/2612.40790",
+    "access": "open-link",
+    "formats": [
+      "TXT",
+      "GZIP"
+    ],
+    "properties": [
+      "existing-dataset",
+      "high-dimensional-data",
+      "preprint",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "quantile regression",
+      "variable selection",
+      "bayesian inference",
+      "mcmc diagnostics",
+      "high-dimensional statistics"
+    ],
+    "bestFor": "Evaluating quantile-specific variable selection and posterior sampling in a high-dimensional regression.",
+    "note": "Section 5 uses 120 expression profiles and explains how the authors retain 300 predictors and choose the TRIM32 response. GEO serves the upstream series matrix."
+  },
+  {
+    "id": "porcu-et-al-gaussian-covariance-mixture",
+    "title": "Gaussian approximation for covariance-mixture posteriors",
+    "authors": "Emilio Porcu, Mohammed El-Amine Azz, Antonello Maruotti, Marcos López De Prado",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Sleepstudy reaction times measured repeatedly across days",
+    "datasetUrl": "https://github.com/meazz2/gaussian-cov-mixtures/blob/e9058a1631a7c28a08dacff2115d8eeea9445c92/data/sleepstudy.csv",
+    "paperUrl": "https://arxiv.org/abs/2612.50244",
+    "access": "open-link",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "repository-data",
+      "longitudinal-data",
+      "preprint",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "bayesian hierarchical models",
+      "longitudinal data analysis",
+      "bayesian inference",
+      "multilevel modeling"
+    ],
+    "bestFor": "Comparing posterior approximations and credible regions when covariance scales are uncertain.",
+    "note": "The authors' repository includes the full 180-row lme4 sleepstudy CSV. The paper analyzes the 144 observations on days 2–9."
+  },
+  {
+    "id": "prates-matias-leonardi-generalized-latent-space",
+    "title": "H-likelihood inference for the generalized latent space model",
+    "authors": "Lucas Prates, Catherine Matias, Florencia Leonardi",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Cora citation graph, text features, and article subject labels",
+    "datasetUrl": "https://github.com/kimiyoung/planetoid/tree/master/data",
+    "paperUrl": "https://arxiv.org/abs/2612.31174",
+    "access": "open-link",
+    "formats": [
+      "PKL"
+    ],
+    "properties": [
+      "existing-dataset",
+      "network-data",
+      "preprint",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "statistical network models",
+      "latent variable models"
+    ],
+    "bestFor": "Estimating network homophily while accounting for latent node effects.",
+    "note": "Section 5.1 names the 2,708-node Cora dataset. This repository supplies the documented Planetoid representation of Cora, not the paper's prepared pairwise covariates."
+  },
+  {
+    "id": "gautier-slgp-fiji-earthquakes",
+    "title": "SLGP: An R Package for Spatial Conditional Density Estimation",
+    "authors": "Athénaïs Gautier",
+    "year": 2026,
+    "citations": 1,
+    "dataset": "Fiji–Tonga earthquake depth, magnitude, and location measurements",
+    "datasetUrl": "https://search.r-project.org/R/refmans/datasets/html/quakes.html",
+    "paperUrl": "https://arxiv.org/abs/2609.33827",
+    "access": "open-link",
+    "formats": [
+      "R data frame"
+    ],
+    "properties": [
+      "package-data",
+      "spatial-data",
+      "preprint",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "density estimation",
+      "spatial statistics",
+      "bayesian inference"
+    ],
+    "bestFor": "Estimating an entire conditional distribution of seismic depth as location changes.",
+    "note": "Both the paper and its reproducibility vignette load the base R quakes object, which contains 1,000 observations."
+  },
+  {
+    "id": "weinstein-nevo-misspecified-network-interference",
+    "title": "Causal inference with misspecified network interference structure",
+    "authors": "Bar Weinstein, Daniel Nevo",
+    "year": 2026,
+    "citations": 20,
+    "dataset": "School network experiment data and prepared adjacency objects",
+    "datasetUrl": "https://github.com/barwein/CI-MIS/tree/a93864d7318ce8bd08f87df1ee0d672515239627/Reproducibility/Data_analyses/Palluck_et_al",
+    "paperUrl": "https://doi.org/10.1093/biomtc/ujag023",
+    "access": "open-link",
+    "formats": [
+      "RData",
+      "RDS"
+    ],
+    "properties": [
+      "replication-data",
+      "network-data",
+      "experimental-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "treatment effect estimation",
+      "randomized experiments",
+      "causal inference"
+    ],
+    "bestFor": "Comparing treatment-effect estimators when the observed network may not represent the true spillover paths.",
+    "note": "The public replication folder provides the Paluck study object and a separate RDS of prepared network inputs."
+  },
+  {
+    "id": "hoshino-yanagi-noncompliance-interference",
+    "title": "Causal Inference with Noncompliance and Unknown Interference",
+    "authors": "Tadao Hoshino, Takahide Yanagi",
+    "year": 2024,
+    "citations": 25,
+    "dataset": "ICPSR 37070 school conflict intervention and social network study",
+    "datasetUrl": "https://www.icpsr.umich.edu/web/ICPSR/studies/37070/summary",
+    "paperUrl": "https://doi.org/10.1080/01621459.2023.2284413",
+    "access": "open-link",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "existing-dataset",
+      "network-data",
+      "experimental-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "randomized experiments",
+      "treatment effect estimation",
+      "causal inference"
+    ],
+    "bestFor": "Estimating local effects when participants can ignore their assigned treatment and influence connected peers.",
+    "note": "The paper credits the Paluck–Shepherd–Aronow deposit, which documents school and student assignments and network measurements."
+  },
+  {
+    "id": "duembgen-rufibach-logcondens-jss",
+    "title": "logcondens: Computations Related to Univariate Log-Concave Density Estimation",
+    "authors": "Lutz Dümbgen, Kaspar Rufibach",
+    "year": 2011,
+    "citations": 0,
+    "dataset": "Reliability observations and Bright Star Catalog velocities",
+    "datasetUrl": "https://github.com/cran/logcondens/tree/f66768e84d644bd27b64ab6f7f018aa986433aee/data",
+    "paperUrl": "https://doi.org/10.18637/jss.v039.i06",
+    "access": "open-link",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "density estimation"
+    ],
+    "bestFor": "Fitting and comparing log-concave density estimates and calculating fitted distribution summaries.",
+    "note": "The package described in the article distributes reliability.rda and brightstar.rda. Its reference manual identifies their source studies."
+  },
+  {
+    "id": "duembgen-rufibach-log-concave-bernoulli",
+    "title": "Maximum likelihood estimation of a log-concave density and its distribution function: Basic properties and uniform consistency",
+    "authors": "Lutz Dümbgen, Kaspar Rufibach",
+    "year": 2009,
+    "citations": 0,
+    "dataset": "Reliability measurements used in the empirical density comparison",
+    "datasetUrl": "https://github.com/cran/logcondens/blob/f66768e84d644bd27b64ab6f7f018aa986433aee/data/reliability.rda",
+    "paperUrl": "https://doi.org/10.3150/08-BEJ141",
+    "access": "open-link",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "density estimation"
+    ],
+    "bestFor": "Comparing Gaussian, kernel-smoothed, and shape-constrained density fits.",
+    "note": "The logcondens documentation identifies the 786-value reliability object as the data plotted in Figure 2."
+  },
+  {
+    "id": "koenker-mizera-quasi-concave-density",
+    "title": "Quasi-concave density estimation",
+    "authors": "Roger Koenker, Ivan Mizera",
+    "year": 2010,
+    "citations": 0,
+    "dataset": "Radial and rotational velocities from the Bright Star Catalog",
+    "datasetUrl": "https://github.com/cran/logcondens/blob/f66768e84d644bd27b64ab6f7f018aa986433aee/data/brightstar.rda",
+    "paperUrl": "https://doi.org/10.1214/10-AOS814",
+    "access": "open-link",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "density estimation"
+    ],
+    "bestFor": "Comparing density estimates with different shape constraints on stellar velocity measurements.",
+    "note": "The logcondens documentation ties the 9,092-row brightstar table to the paper's empirical example."
+  },
+  {
+    "id": "rufibach-smooth-log-concave-roc",
+    "title": "A Smooth ROC Curve Estimator Based on Log-Concave Density Estimates",
+    "authors": "Kaspar Rufibach",
+    "year": 2012,
+    "citations": 0,
+    "dataset": "Pancreatic biomarker measurements for 90 cases and 51 controls",
+    "datasetUrl": "https://github.com/cran/logcondens/blob/f66768e84d644bd27b64ab6f7f018aa986433aee/data/pancreas.rda",
+    "paperUrl": "https://doi.org/10.1515/1557-4679.1378",
+    "access": "open-link",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "density estimation",
+      "resampling methods"
+    ],
+    "bestFor": "Estimating a smooth diagnostic ROC curve and bootstrapping sensitivity at a specified false-positive fraction.",
+    "note": "The contemporaneous logcondens example identifies the bundled pancreas object with case status and two serum markers."
+  },
+  {
+    "id": "finch-french-test-level-dif-effects",
+    "title": "Effect Sizes for Estimating Differential Item Functioning Influence at the Test Level",
+    "authors": "W. Holmes Finch, Brian F. French",
+    "year": 2023,
+    "citations": 0,
+    "dataset": "Verbal Aggression binary item responses and group membership",
+    "datasetUrl": "https://cran.r-project.org/web/packages/difR/refman/difR.html#verbal",
+    "paperUrl": "https://doi.org/10.3390/psych5010013",
+    "access": "open-link",
+    "formats": [
+      "TSV"
+    ],
+    "properties": [
+      "package-data",
+      "item-response-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [],
+    "bestFor": "Estimating how item-level Mantel–Haenszel effects aggregate to the total test score.",
+    "note": "The paper analyzes difR::verbal, with 316 respondents and 24 binary items. The package data are public; the paper's analysis code is available by request."
+  },
+  {
+    "id": "stenhaug-frank-domingue-agnostic-dif",
+    "title": "Treading Carefully: Agnostic Identification as the First Step of Detecting Differential Item Functioning",
+    "authors": "Ben Stenhaug, Michael C. Frank, Ben Domingue",
+    "year": 2021,
+    "citations": 0,
+    "dataset": "Prepared Verbal Aggression responses for the anchor-selection analyses",
+    "datasetUrl": "https://github.com/stenhaug/agnostic-identification/blob/master/data/verbal.rds",
+    "paperUrl": "https://doi.org/10.31234/osf.io/974vw",
+    "access": "open-link",
+    "formats": [
+      "RDS"
+    ],
+    "properties": [
+      "repository-data",
+      "item-response-data",
+      "preprint",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "item response theory",
+      "latent variable models"
+    ],
+    "bestFor": "Comparing identification choices for detecting differential item functioning in latent-trait models.",
+    "note": "The author's preprint links the repository, which provides verbal.rds and separate anchor-item and anchor-point analyses."
+  },
+  {
+    "id": "hladka-martinkova-kernel-smoothed-dif",
+    "title": "A novel nonparametric framework for DIF detection using kernel-smoothed item response curves",
+    "authors": "Adéla Hladká, Patrícia Martinková",
+    "year": 2025,
+    "citations": 0,
+    "dataset": "Verbal Aggression item-level responses for nonparametric DIF tests",
+    "datasetUrl": "https://cran.r-project.org/web/packages/difR/refman/difR.html#verbal",
+    "paperUrl": "https://arxiv.org/abs/2511.18963",
+    "access": "open-link",
+    "formats": [
+      "TSV"
+    ],
+    "properties": [
+      "package-data",
+      "item-response-data",
+      "preprint",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "resampling methods"
+    ],
+    "bestFor": "Using wild-bootstrap tests to compare kernel-smoothed response curves between groups.",
+    "note": "The preprint's application names the 316-respondent Verbal Aggression data and cites the source that packages them in difR."
+  },
+  {
+    "id": "liu-huang-modal-regression-covariate-error",
+    "title": "Parametric modal regression with error in covariates",
+    "authors": "Qingyang Liu, Xianzheng Huang",
+    "year": 2024,
+    "citations": 0,
+    "dataset": "Dietary study and ADNI case-study analysis tables",
+    "datasetUrl": "https://github.com/rh8liuqy/Modal_regression_with_measurement_error",
+    "paperUrl": "https://doi.org/10.1002/bimj.202200348",
+    "access": "open-link",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "measurement error models"
+    ],
+    "bestFor": "Estimating conditional modes when covariates have measurement error.",
+    "note": "The paper-linked repository names wishreg.csv and BJadni.csv as the inputs for its dietary and neuroimaging examples."
+  },
+  {
+    "id": "he-shi-song-modal-regression-contaminated-covariates",
+    "title": "Parametric Modal Regression With Error Contaminated Covariates",
+    "authors": "Yanfei He, Jianhong Shi, Weixing Song",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Dietary and ADNI application inputs for gamma-based modal regression",
+    "datasetUrl": "https://github.com/weixingsong/parametric-modal-regression-with-error/tree/HEAD/case_study",
+    "paperUrl": "https://doi.org/10.1002/bimj.70124",
+    "access": "open-link",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "replication-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "measurement error models"
+    ],
+    "bestFor": "Fitting a gamma conditional-mode model with measurement error in multiple covariates.",
+    "note": "The linked case-study folders provide wishreg.csv and BJadni.csv. The studies overlap with a previous modal-regression paper, but this deposit contains its own prepared files."
+  },
+  {
+    "id": "chen-et-al-functional-iv-measurement-error",
+    "title": "Least squares-based bias adjustment methods for scalar-on-function linear errors-in-variables models using a functional instrumental variable",
+    "authors": "Xiwei Chen, Ufuk Beyaztas, Caihong Qin, Heyang Ji, Gilson Honvoh, Roger S. Zoh, Lan Xue, Carmen D. Tekwe",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "NHANES 2005–2006 accelerometry and linked examination and questionnaire tables",
+    "datasetUrl": "https://wwwn.cdc.gov/nchs/nhanes/continuousnhanes/default.aspx?BeginYear=2005",
+    "paperUrl": "https://doi.org/10.1080/02664763.2026.2762511",
+    "access": "open-link",
+    "formats": [
+      "XPT",
+      "ZIP"
+    ],
+    "properties": [
+      "existing-dataset",
+      "functional-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "measurement error models",
+      "functional data analysis",
+      "high-dimensional statistics"
+    ],
+    "bestFor": "Evaluating instrumental-variable corrections for noisy curves in scalar-on-function regression.",
+    "note": "The authors' data-preparation script names PAXRAW_D, DEMO_D, DIQ_D, and BMX_D and constructs the analysis R object from the CDC files."
+  },
+  {
+    "id": "shaw-shepherd-outcome-covariate-error",
+    "title": "Methods to address measurement error in both Outcome and Covariates",
+    "authors": "Pamela A. Shaw, Bryan E. Shepherd",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Study-linked synthetic mother–child records with measurement error",
+    "datasetUrl": "https://github.com/PamelaShaw/ErrorCorrectionReview/blob/HEAD/synthetic-mother-child-data-2025-03-18.csv",
+    "paperUrl": "https://arxiv.org/abs/2606.28810",
+    "access": "open-link",
+    "formats": [
+      "CSV"
+    ],
+    "properties": [
+      "repository-data",
+      "synthetic-data",
+      "preprint",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "measurement error models"
+    ],
+    "bestFor": "Comparing measurement-error corrections for continuous, binary, and time-to-event outcomes.",
+    "note": "The paper and author repository identify the same synthetic CSV for their worked examples. It is not a release of the original clinical data."
+  },
+  {
+    "id": "sherlock-et-al-timing-measurement-error",
+    "title": "Does Timing Matter? Exploring the Effects of Measurement Error on Models",
+    "authors": "Brock D. Sherlock, Marko A. A. Boon, Maria Vlasiou, Adelle C. F. Coster",
+    "year": 2026,
+    "citations": 0,
+    "dataset": "Paper-specific simulation generators and configurations for observation-time errors",
+    "datasetUrl": "https://github.com/brocksherlockmaths/Does-Timing-Matter/tree/HEAD/source",
+    "paperUrl": "https://doi.org/10.1007/s11538-026-01649-9",
+    "access": "open-link",
+    "formats": [
+      "MATLAB source"
+    ],
+    "properties": [
+      "data-generator",
+      "simulated-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "measurement error models"
+    ],
+    "bestFor": "Recreating case-study inputs to examine how timing errors affect parameter estimation.",
+    "note": "The Data Availability statement points to generators and case-study scripts that recreate the analyzed datasets. The repository does not provide saved response tables."
+  },
+  {
+    "id": "ribatet-spatial-extremes-dutch-wind",
+    "title": "Spatial extremes: Max-stable processes at work",
+    "authors": "Mathieu Ribatet",
+    "year": 2013,
+    "citations": 117,
+    "dataset": "Annual maximum wind gusts at 35 weather stations in the Netherlands",
+    "datasetUrl": "https://cran.r-project.org/web/packages/SpatialExtremes/refman/SpatialExtremes.html#wind",
+    "paperUrl": "https://www.numdam.org/item/JSFS_2013__154_2_156_0/",
+    "access": "open-link",
+    "formats": [
+      "RData"
+    ],
+    "properties": [
+      "package-data",
+      "spatio-temporal-data",
+      "auto-discovered",
+      "needs-review",
+      "needs-label-review"
+    ],
+    "topics": [
+      "extreme value analysis",
+      "spatial statistics"
+    ],
+    "bestFor": "Comparing fitted max-stable spatial models and estimated wind-gust return levels.",
+    "note": "The article's 1971–2012 station-by-year matrix and station coordinates are documented as the wind and coord objects in SpatialExtremes."
+  },
+  {
+    "id": "reich-shaby-hierarchical-max-stable-precipitation",
+    "title": "A hierarchical max-stable spatial model for extreme precipitation",
+    "authors": "Brian J. Reich, Benjamin A. Shaby",
+    "year": 2012,
+    "citations": 0,
+    "dataset": "NARCCAP GFDL AM2.1 historical and future three-hour precipitation fields",
+    "datasetUrl": "https://gdex.ucar.edu/datasets/d316015/dataaccess/",
+    "paperUrl": "https://doi.org/10.1214/12-AOAS591",
+    "access": "open-link",
+    "formats": [
+      "NetCDF"
+    ],
+    "properties": [
+      "existing-dataset",
+      "spatio-temporal-data",
+      "simulated-data",
+      "auto-discovered",
+      "needs-review"
+    ],
+    "topics": [
+      "extreme value analysis",
+      "spatial statistics",
+      "bayesian hierarchical models",
+      "bayesian inference",
+      "multilevel modeling"
+    ],
+    "bestFor": "Fitting a Bayesian max-stable model to annual precipitation maxima on a spatial grid.",
+    "note": "The NCAR catalog lists pr_TMSL_gfdl NetCDF files under Table 2 for both periods. Section 5 describes how the authors aggregate these climate-model outputs to annual maxima at 697 grid cells."
   }
 ]

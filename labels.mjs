@@ -1391,7 +1391,10 @@ export const LABEL_CANDIDATES = [
       { paperId: "opitz-heene-fischer-scientific-reasoning-dif" },
       { paperId: "cichrova-hladka-martinkova-dif-effect-sizes" },
       { paperId: "courtney-et-al-autopsych-rasch-dif", note: "Public item-response and group columns for the Rasch-based analysis example." },
-      { paperId: "liu-suesse-generalized-mantel-haenszel-pisa2012", note: "Paper-linked PISA cognitive item responses support a joint Mantel-Haenszel test that does not require an item response model. This is evidence against making item response theory a required parent for all DIF." }
+      { paperId: "liu-suesse-generalized-mantel-haenszel-pisa2012", note: "Paper-linked PISA cognitive item responses support a joint Mantel-Haenszel test that does not require an item response model. This is evidence against making item response theory a required parent for all DIF." },
+      { paperId: "finch-french-test-level-dif-effects", note: "Public Verbal Aggression responses support aggregating score-matched Mantel-Haenszel DIF effects without a fitted IRT model." },
+      { paperId: "stenhaug-frank-domingue-agnostic-dif", note: "The prepared object and analysis code document alternative identification rules for DIF on the same Verbal Aggression responses." },
+      { paperId: "hladka-martinkova-kernel-smoothed-dif", note: "The same Verbal Aggression study supports a bootstrap comparison of kernel-smoothed curves rather than a parametric item model." }
     ],
     admissionConditions: [
       "Separate item-level group or covariate differences from overall ability differences, ordinary scale linking, and factor invariance without an item-level question.",
@@ -1435,10 +1438,15 @@ export const LABEL_CANDIDATES = [
       { paperId: "carlson-joshi-linear-panel-sample-selection", note: "The replication panel illustrates joint outcome and selection modeling with heterogeneous coefficients." },
       { paperId: "brewer-carlson-addressing-sample-selection-bias", note: "The empirical archive provides public covariate inputs for the sample-selection correction, but not the county election outcomes." },
       { paperId: "jss-ssmrob-sample-selection", note: "The paper provides reproducible Heckman-type worked examples and selectivity tests." },
-      { paperId: "jae-christelis-messina-pisa-selection-bounds", note: "Separate in-school and out-of-school data support bounding under selective outcome observation." }
+      { paperId: "jae-christelis-messina-pisa-selection-bounds", note: "Separate in-school and out-of-school data support bounding under selective outcome observation." },
+      { paperId: "semykina-wooldridge-binary-panel-selection", note: "The NLSY79 panel distinguishes unobserved pension outcomes from observed employment status." },
+      { paperId: "semykina-self-employment-selection", note: "The NLSY79 and CPS files support selection correction for self-employment outcomes observed only among workers." },
+      { paperId: "semykina-wooldridge-dynamic-panel-selection", note: "An independent PSID earnings panel supports the dynamic outcome model and its selection correction." },
+      { paperId: "huber-melly-conditional-independence-selection", note: "The CPS application observes hourly wages only for workers and uses the observed employment indicator to test an identifying assumption." },
+      { paperId: "flores-lagunes-schnier-spatial-sample-selection", note: "The outcome and selection file and its spatial weight matrix support selection correction with spatially dependent errors." }
     ],
     admissionConditions: [
-      "Separate structural outcome selection from ordinary covariate shift, treatment assignment, and generic attrition.",
+      "Separate structural outcome selection from ordinary covariate shift, treatment assignment, generic attrition, and record-matching restrictions when outcome data are already observed.",
       "Audit older nonignorable missing data and survey nonresponse records to verify that a new filter retrieves distinct examples."
     ]
   },

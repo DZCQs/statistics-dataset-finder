@@ -52,7 +52,12 @@ const topicExclusions = new Map([
   ["shaikh-toulis-staggered-adoption-randomization", new Set(["difference-in-differences"])],
   // The linked MSATB analysis uses logistic DIF effect sizes.
   ["cichrova-hladka-martinkova-dif-effect-sizes", new Set(["item response theory"])],
-  ["liu-suesse-generalized-mantel-haenszel-pisa2012", new Set(["item response theory"])]
+  ["liu-suesse-generalized-mantel-haenszel-pisa2012", new Set(["item response theory"])],
+  // These empirical examples use score-matched or nonparametric DIF tests.
+  ["finch-french-test-level-dif-effects", new Set(["item response theory"])],
+  ["hladka-martinkova-kernel-smoothed-dif", new Set(["item response theory"])],
+  // The functional instrument corrects covariate error, not treatment assignment.
+  ["chen-et-al-functional-iv-measurement-error", new Set(["instrumental variables"])]
 ]);
 
 const parentRules = [
